@@ -88,6 +88,16 @@ export async function buildServer() {
     return ok({});
   });
 
+  /** Voice agent telemetry for the timeline (call connected, claim blocked, …). Restricted to voice.* types. */
+  app.post("/incidents/:id/voice-event", async (req, reply) => {
+    const { id } = req.params as { id: string };
+    const b = z.object({ type: z.string().regex(/^voice\.[a-z_]+$/), message: z.string().min(1).max(400) }).safeParse(req.body);
+    if (!b.success) return fail(reply, 400, b.error.message);
+    if (!(await getIncidentRow(id))) return fail(reply, 404, "not found");
+    await appendEvent(id, b.data.type === "voice.claim_blocked" ? "ai" : "system", b.data.type, b.data.message, {}, "voice");
+    return ok({});
+  });
+
   app.post("/incidents/:id/takeover", async (req, reply) => {
     const { id } = req.params as { id: string };
     const b = z.object({ operator: z.string(), active: z.boolean() }).parse(req.body);

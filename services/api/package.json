@@ -10,10 +10,12 @@
     "db:seed": "tsx --env-file=../../.env src/db/seed.ts",
     "db:create": "echo database is created by setup",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "db:start": "tsx src/db/pgserver.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
+    "embedded-postgres": "^17.12.0-beta.19",
     "socket.io-client": "^4.8.4",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2",
@@ -21,11 +23,11 @@
   },
   "dependencies": {
     "@fastify/cors": "^11.4.3",
+    "@pranrekha/shared": "*",
     "fastify": "^5.12.10",
     "postgres": "^4.3.0",
     "socket.io": "^4.8.4",
     "ulid": "^3.0.2",
-    "zod": "^4.6.7",
-    "@pranrekha/shared": "*"
+    "zod": "^4.6.7"
   }
 }

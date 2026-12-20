@@ -13,6 +13,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+import os
 import osmnx as ox
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -27,7 +28,7 @@ BBOX = (84.10, 19.05, 85.25, 20.20)
 ox.settings.use_cache = True
 ox.settings.cache_folder = str(CACHE / "osmnx")
 ox.settings.requests_timeout = 300
-ox.settings.overpass_url = "https://overpass-api.de/api"
+ox.settings.overpass_url = os.environ.get("OVERPASS_URL", "https://overpass-api.de/api")
 
 ROAD_FILTER = (
     '["highway"~"motorway|motorway_link|trunk|trunk_link|primary|primary_link|'

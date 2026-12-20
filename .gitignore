@@ -9,3 +9,4 @@ data/cache/
 test-results/
 playwright-report/
 .expo/
+data/pg/
