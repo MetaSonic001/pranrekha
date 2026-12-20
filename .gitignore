@@ -11,3 +11,9 @@ playwright-report/
 .expo/
 data/pg/
 video/out/
+deck/fix/img/*.png
+deck/fix/chk*.jpg
+deck/fix/sheet.jpg
+deck/fix/quad.jpg
+deck/fix/m.png
+deck/fix/out.pdf

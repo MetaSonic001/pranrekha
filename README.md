@@ -214,7 +214,7 @@ These numbers come from synthetic logs and a scripted demo, **not field data**. 
   - After the pilot: Exotel/SIP telephony (Pipecat serializer), Odia ASR, real eDAR/TMS IDs.
 - **Pilot hosts:** Ganjam District Road Safety Committee, NHM Odisha / the 108 operator, Odisha 112 ERSS, NHAI Bhubaneswar RO / 1033, MKCG and empanelled hospitals, IIT Madras CoERS.
 - **Rough cost (estimates):** ₹0 rider hardware; ~₹4–9k a month hosting per district; Whisper ≈ $0.11 per audio-hour; under ₹1 lakh a year software running cost per district.
-- **Team:** _add names and roles here before submission._
+- **Team Enigma Trio:** Susan Fernandes, Shaun Mendes, Sharian Dabre.
 - **Licence:** MIT for this repository's code. Third-party licences apply (edge-tts LGPL-3; OSM data ODbL: © OpenStreetMap contributors).
 
 ### Repository layout
