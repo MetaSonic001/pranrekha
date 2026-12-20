@@ -51,7 +51,7 @@ export async function startLeg(incidentId: string, ambulanceId: string, leg: Leg
     dest = { lat: h.lat as number, lng: h.lng as number };
   }
   const r = await route({ lat: amb.lat as number, lng: amb.lng as number }, dest, "ambulance");
-  const simDuration = Math.max(env.SIM_MIN_LEG_S, (r.duration_min * 60) / env.SIM_SPEEDUP);
+  const simDuration = Math.min(env.SIM_MAX_LEG_S, Math.max(env.SIM_MIN_LEG_S, (r.duration_min * 60) / env.SIM_SPEEDUP));
   await sql`
     INSERT INTO ambulance_tracks (incident_id, ambulance_id, leg, coords, duration_s, started_at)
     VALUES (${incidentId}, ${ambulanceId}, ${leg}, ${sql.json(r.coords as never)}, ${simDuration}, now())

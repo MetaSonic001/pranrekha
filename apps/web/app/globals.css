@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+/* PranRekha tokens — see context/ui-context.md */
+:root {
+  --brand: #ff6b35;
+  --brand-ink: #c2410c;
+  --teal: #14b8a6;
+  --p1: #d55e00;
+  --p2: #e69f00;
+  --p3: #f0e442;
+  --p4: #56b4e9;
+  --ok: #009e73;
+  --bad: #cc79a7;
+  --cov-10: #009e73;
+  --cov-20: #f0e442;
+  --cov-30: #e69f00;
+  --cov-max: #d55e00;
+
+  --background: #fafaf9;
+  --foreground: #0c0a09;
+  --card: #ffffff;
+  --muted: #f5f5f4;
+  --muted-foreground: #57534e;
+  --border: #e7e5e4;
+  --ring: #ff6b35;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: #0b0d12;
+  --foreground: #e7e9ee;
+  --card: #12151c;
+  --muted: #1a1e27;
+  --muted-foreground: #8b93a5;
+  --border: #252a36;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-teal: var(--teal);
+  --color-p1: var(--p1);
+  --color-p2: var(--p2);
+  --color-p3: var(--p3);
+  --color-p4: var(--p4);
+  --color-ok: var(--ok);
+  --color-bad: var(--bad);
+  --font-sans: var(--font-geist-sans), "Noto Sans Devanagari", "Noto Sans Oriya", system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --radius-lg: var(--radius);
+}
+
+* {
+  border-color: var(--border);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.shimmer {
+  background: linear-gradient(90deg, transparent, color-mix(in oklab, var(--foreground) 12%, transparent), transparent);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s linear infinite;
+}
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+.pulse-ring {
+  animation: pulse-ring 1.8s cubic-bezier(0.2, 0.6, 0.4, 1) infinite;
+}
+@keyframes pulse-ring {
+  0% { transform: scale(0.9); opacity: 0.6; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+.lifeline {
+  stroke-dasharray: 6 10;
+  animation: dash 1.2s linear infinite;
+}
+@keyframes dash {
+  to { stroke-dashoffset: -32; }
+}
+
+.maplibregl-popup-content {
+  background: var(--card) !important;
+  color: var(--foreground) !important;
+  border: 1px solid var(--border);
+  border-radius: 10px !important;
+  font-size: 12px;
+}
+.maplibregl-popup-tip { display: none; }
+.maplibregl-ctrl-attrib { font-size: 10px; }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: color-mix(in oklab, var(--muted-foreground) 35%, transparent); border-radius: 8px; }

@@ -36,3 +36,9 @@ def test_edge_tts_streams_pcm(voice, text):
     assert total > 24000 * 2 * 0.8  # > 0.8 s of 24 kHz s16 audio
     assert first < 3.0
     print(f"{voice}: first audio {first:.2f}s, {total / 48000:.1f}s audio")
+
+
+def test_offer_body_accepts_js_and_python_shapes():
+    assert bot.offer_body({"requestData": {"incident_id": "A" * 26, "language": "en"}}, {}) == {"incident_id": "A" * 26, "language": "en"}
+    assert bot.offer_body({"request_data": {"incident_id": "B" * 26}}, {"language": "hi"}) == {"incident_id": "B" * 26, "language": "hi"}
+    assert bot.offer_body({}, {"incident_id": "C" * 26, "language": "hi"}) == {"incident_id": "C" * 26, "language": "hi"}

@@ -27,7 +27,7 @@ const fail = (reply: FastifyReply, code: number, error: string) => reply.code(co
 
 export async function buildServer() {
   const app = Fastify({ logger: false });
-  await app.register(cors, { origin: true });
+  await app.register(cors, { origin: true, methods: ["GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"] });
 
   app.get("/health", async () => ok({ service: "api", time: new Date().toISOString() }));
 

@@ -124,7 +124,7 @@ async function locationAgent(inc: IncidentRow): Promise<void> {
   const confidence = acc != null && acc <= 50 ? "high" : acc != null && acc <= 300 ? "medium" : loc?.highway || loc?.landmark ? "medium" : "medium";
   if (inc.location_label && inc.location_confidence === confidence) return;
   const s = await snap({ lat: inc.lat, lng: inc.lng });
-  const parts = [s?.label, loc?.direction ? `towards ${loc.direction}` : null, loc?.landmark ? `near ${loc.landmark}` : null].filter(Boolean);
+  const parts = [s?.label, loc?.direction ? `towards ${loc.direction.replace(/^towards\s+/i, "")}` : null, loc?.landmark ? `near ${loc.landmark}` : null].filter(Boolean);
   const label = parts.join(" · ") || `${inc.lat.toFixed(5)}, ${inc.lng.toFixed(5)}`;
   await sql`UPDATE incidents SET location_label=${label}, location_confidence=${confidence} WHERE id=${inc.id}`;
   await appendEvent(inc.id, "ai", "location.resolved", `Location ${confidence} confidence: ${label}`, { label, confidence, snap: s }, "location");
@@ -313,6 +313,8 @@ async function documentationAgent(inc: IncidentRow, t: TriageResult): Promise<vo
   const key = JSON.stringify([inc.fields, t.priority, inc.location_label]);
   if (lastDoc.get(inc.id) === key) return;
   lastDoc.set(inc.id, key);
+  // Keep open hospital requests in sync with what the caller has since told us (no stale "Breathing: unknown").
+  await sql`UPDATE hospital_requests SET summary=${preArrivalSummary(inc, t)} WHERE incident_id=${inc.id} AND status IN ('sent','acknowledged')`;
   const template = preArrivalSummary(inc, t).replace(" Can your emergency department receive this patient?", "");
   const llm = await groqChat({
     model: env.LLM_MODEL_SMART,

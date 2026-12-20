@@ -25,7 +25,7 @@ from typing import Any
 import httpx
 import uvicorn
 from dotenv import load_dotenv
-from fastapi import BackgroundTasks, FastAPI
+from fastapi import BackgroundTasks, FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from loguru import logger
 from pipecat.adapters.llm.schemas.function_schema import FunctionSchema
@@ -376,9 +376,21 @@ async def sessions():
     return {k: {"lang": v.lang, "takeover": v.takeover, "turns": v.turns, "allowed": sorted(v.allowed)} for k, v in SESSIONS.items()}
 
 
+def offer_body(raw: dict[str, Any], query: dict[str, str]) -> dict[str, Any]:
+    """The JS client sends requestData (camelCase); Python clients send request_data; the web also puts it on the query."""
+    data = raw.get("request_data") or raw.get("requestData") or {}
+    body = dict(data) if isinstance(data, dict) else {}
+    for k in ("incident_id", "language"):
+        if not body.get(k) and query.get(k):
+            body[k] = query[k]
+    return body
+
+
 @app.post("/api/offer")
-async def offer(req: SmallWebRTCRequest, bg: BackgroundTasks):
-    body = req.request_data if isinstance(req.request_data, dict) else {}
+async def offer(request: Request, bg: BackgroundTasks):
+    raw = await request.json()
+    body = offer_body(raw, dict(request.query_params))
+    req = SmallWebRTCRequest(sdp=raw["sdp"], type=raw["type"], pc_id=raw.get("pc_id") or raw.get("pcId"), restart_pc=raw.get("restart_pc") or raw.get("restartPc"), request_data=body)
 
     async def on_conn(conn: SmallWebRTCConnection):
         bg.add_task(run_session, conn, body)

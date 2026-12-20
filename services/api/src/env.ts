@@ -11,6 +11,7 @@ const Env = z.object({
   HOSPITAL_TIMEOUT_S: z.coerce.number().default(90),
   SIM_SPEEDUP: z.coerce.number().default(8), // ambulance animation time compression for demos
   SIM_MIN_LEG_S: z.coerce.number().default(20),
+  SIM_MAX_LEG_S: z.coerce.number().default(3600), // cap a simulated leg (demo videos use ~40 s)
   PRANREKHA_DISABLE_LLM: z.string().optional(),
 });
 
