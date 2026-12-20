@@ -134,6 +134,19 @@ npm run demo -- --scenario all --auto     # five staggered incidents: busy contr
 
 The live voice path works like this: open `/sos`, hold SOS, then **Talk**. Speak Hindi or English; the agent fills in the incident fields live in `/control`. Press **Take over** in `/control` to speak through the bot.
 
+### Demo video (reproducible)
+
+`submission/PranRekha_demo.mp4` (118.7 s, 1080p) is recorded from the **running apps**, not mock-ups. To rebuild it:
+
+```powershell
+npm run video:build -- audio     # Edge TTS voiceover + Hindi call lines
+npm run video:record             # Playwright records /control, /hospital?h=mkcg and the rider app; writes marks.json
+npm run video:build -- cards     # title and stat cards (video/cards.html)
+npm run video:build -- assemble  # ffmpeg cut → video/out/PranRekha_demo.mp4
+```
+
+`video/storyboard.json` drives all four steps (narration, call lines, captions, which marks to cut). The voice call in the video is scripted: the Hindi lines are posted to the real API and voiced with Edge TTS. The live agent still needs `GROQ_API_KEY`. The crash point resolves to **SH-30** on real OSM roads.
+
 ## 5. Datasets and components
 
 | Data | Source | Licence | Status |

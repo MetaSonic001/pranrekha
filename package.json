@@ -19,10 +19,15 @@
     "db:start": "npm -w services/api run db:start",
     "demo": "tsx --env-file=.env scripts/demo.ts",
     "dev:mobile": "cd apps/mobile && npx expo start --web --port 8081",
-    "eval:detector": "tsx scripts/eval-detector.ts"
+    "eval:detector": "tsx scripts/eval-detector.ts",
+    "video:record": "tsx video/record.ts",
+    "video:build": "cd services/voice && uv run python ../../video/build.py"
   },
   "allowScripts": {
     "esbuild@0.28.2": true,
     "@embedded-postgres/windows-x64@17.12.0-beta.19": true
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
   }
 }

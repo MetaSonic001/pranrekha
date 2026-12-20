@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --brand:#FF6B35; --teal:#14B8A6; --p1:#D55E00; --ok:#009E73; }
+  html,body { margin:0; width:1920px; height:1080px; overflow:hidden; }
+  body { font-family: Inter, "Segoe UI", sans-serif; color:#fff; background: radial-gradient(120% 90% at 85% 0%, #1E293B 0%, #0B1220 55%, #070B14 100%); }
+  .card { display:none; position:absolute; inset:0; padding:120px 140px; box-sizing:border-box; }
+  .card.on { display:block; }
+  .eyebrow { font-size:26px; letter-spacing:.18em; text-transform:uppercase; color:#94A3B8; font-weight:700; }
+  .big { font-size:150px; font-weight:900; letter-spacing:-.03em; line-height:1; margin-top:40px; }
+  .big span { color:var(--brand); }
+  .lead { font-size:52px; font-weight:600; color:#E2E8F0; margin-top:34px; max-width:1500px; line-height:1.25; }
+  .src { position:absolute; left:140px; bottom:90px; font-size:24px; color:#64748B; }
+  .ecg { position:absolute; left:0; right:0; bottom:230px; height:160px; opacity:.9; }
+  .chain { display:flex; align-items:center; gap:0; margin-top:90px; }
+  .node { width:250px; text-align:center; }
+  .dot { width:150px; height:150px; margin:0 auto; border-radius:50%; border:6px solid var(--brand); display:grid; place-items:center; font-size:64px; background:#0F172A; }
+  .node .t { font-size:34px; font-weight:800; margin-top:20px; }
+  .link { flex:1; height:8px; background:linear-gradient(90deg,var(--brand),var(--brand)); border-radius:8px; position:relative; }
+  .link.broken { background: repeating-linear-gradient(90deg, #D55E00 0 26px, transparent 26px 44px); }
+  .link.broken::after { content:"✕"; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); font-size:64px; color:#F87171; font-weight:900; background:#0B1220; padding:0 10px; }
+  .stats2 { display:grid; grid-template-columns:1fr 1fr; gap:40px; margin-top:80px; }
+  .st { background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.1); border-radius:28px; padding:40px 44px; }
+  .st .n { font-size:84px; font-weight:900; color:var(--brand); line-height:1; }
+  .st .l { font-size:34px; color:#CBD5E1; margin-top:16px; line-height:1.3; font-weight:500; }
+  .quote { font-size:110px; font-weight:900; line-height:1.05; letter-spacing:-.02em; margin-top:60px; }
+  .quote em { font-style:normal; color:var(--brand); }
+  .brand { text-align:center; padding-top:280px; }
+  .brand h1 { font-size:200px; font-weight:900; margin:0; letter-spacing:-.04em; }
+  .brand h1 span { color:var(--brand); }
+  .brand .dev { font-family:"Noto Sans Devanagari",sans-serif; font-size:64px; color:#94A3B8; margin-top:10px; }
+  .brand .tag { font-size:54px; color:#E2E8F0; margin-top:34px; font-weight:500; }
+  .brand .tag em { font-style:normal; color:var(--brand); }
+  .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:34px; margin-top:70px; }
+  .res { background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.1); border-radius:26px; padding:36px; }
+  .res .n { font-size:76px; font-weight:900; color:var(--teal); line-height:1; }
+  .res .l { font-size:30px; color:#CBD5E1; margin-top:14px; line-height:1.3; }
+  .warn { margin-top:40px; font-size:34px; color:#FBBF24; background:rgba(251,191,36,.08); border:1px solid rgba(251,191,36,.3); border-radius:20px; padding:26px 34px; }
+  .kpis { margin-top:60px; display:grid; grid-template-columns:1fr 1fr; gap:26px 60px; font-size:38px; color:#E2E8F0; }
+  .kpis div::before { content:"◆ "; color:var(--brand); }
+  .pilot { margin-top:70px; font-size:36px; color:#94A3B8; line-height:1.5; }
+  .pilot b { color:#fff; }
+  .sim { position:absolute; right:140px; bottom:90px; font-size:22px; color:#94A3B8; border:2px dashed #475569; border-radius:999px; padding:8px 20px; }
+</style>
+</head>
+<body>
+<svg style="display:none"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#FF6B35" stop-opacity=".1"/><stop offset=".45" stop-color="#FF6B35"/><stop offset=".75" stop-color="#14B8A6"/><stop offset="1" stop-color="#14B8A6" stop-opacity=".15"/></linearGradient></defs></svg>
+
+<section class="card" id="hook">
+  <div class="eyebrow">India · road deaths in 2025</div>
+  <div class="big">1,84,769 <span>lives</span></div>
+  <div class="lead">≈ 506 every day — 71.5% on rural roads, and national + state highways carry 58% of deaths on ~5% of the network.</div>
+  <svg class="ecg" viewBox="0 0 1920 160" preserveAspectRatio="none"><path d="M0 100 H700 L740 100 L765 40 L795 150 L830 10 L865 125 L890 100 H1920" fill="none" stroke="url(#g)" stroke-width="7" stroke-linejoin="round"/></svg>
+  <div class="src">Source: MoRTH, Road Accidents in India 2025 (Dec 2026)</div>
+</section>
+
+<section class="card" id="chain">
+  <div class="eyebrow">The crash-to-care chain breaks</div>
+  <div class="chain">
+    <div class="node"><div class="dot">💥</div><div class="t">Crash</div></div>
+    <div class="link"></div>
+    <div class="node"><div class="dot">📞</div><div class="t">Call</div></div>
+    <div class="link broken"></div>
+    <div class="node"><div class="dot">🚑</div><div class="t">Ambulance</div></div>
+    <div class="link broken"></div>
+    <div class="node"><div class="dot">🏥</div><div class="t">Right hospital</div></div>
+  </div>
+  <div class="stats2">
+    <div class="st"><div class="n">~1 in 4</div><div class="l">highway ambulance calls never reached the scene</div></div>
+    <div class="st"><div class="n">Nearest ≠ capable</div><div class="l">victims go to the nearest hospital “irrespective of having a trauma facility”</div></div>
+  </div>
+  <div class="src">Source: Giribabu et al., J Family Med Prim Care 2024 (ISRO NRSC · AIIMS Jodhpur)</div>
+</section>
+
+<section class="card" id="odisha">
+  <div class="eyebrow">Odisha’s rule · Ganjam pilot district</div>
+  <div class="quote">108 cannot transfer after stabilisation.<br><em>The first hospital is the last hospital.</em></div>
+  <div class="lead" style="font-size:40px;color:#94A3B8;margin-top:60px">Ganjam: 391 road deaths in 2024 · 1,921 Odisha villages with no mobile coverage</div>
+  <div class="src">Sources: Odisha 108 order (via OdishaBytes); OrissaPOST; Rajya Sabha reply (via OMMCOM)</div>
+</section>
+
+<section class="card" id="brand">
+  <div class="brand">
+    <h1>Pran<span>Rekha</span></h1>
+    <div class="dev">प्राणरेखा · lifeline</div>
+    <div class="tag">From crash to care, <em>one unbroken line.</em></div>
+  </div>
+</section>
+
+<section class="card" id="results">
+  <div class="eyebrow">Measured on our PoC — including where it fails</div>
+  <div class="grid3">
+    <div class="res"><div class="n">41 / 41</div><div class="l">automated tests pass<br>(domain, API flow, geo, voice)</div></div>
+    <div class="res"><div class="n">0.90 · 0</div><div class="l">crash recall · false alerts<br>(900 non-crash logs, synthetic)</div></div>
+    <div class="res"><div class="n">0.7 s</div><div class="l">voice agent time-to-first-audio<br>(streaming TTS)</div></div>
+  </div>
+  <div class="warn">⚠ Fails when the phone is picked up after a crash (recall 0.43) — so SOS, SMS and 112 always stay available. Adapters for 108 / 112 / eDAR are simulated.</div>
+  <div class="sim">Synthetic logs · simulated fleet & capabilities</div>
+</section>
+
+<section class="card" id="impact">
+  <div class="eyebrow">Impact we will measure (no lives-saved claim)</div>
+  <div class="quote" style="font-size:84px">More P1 / P2 victims reach a<br><em>trauma-capable hospital first.</em></div>
+  <div class="kpis">
+    <div>Crash → incident (seconds)</div>
+    <div>Dispatch &lt; 3 min (NAS 2026)</div>
+    <div>Call → scene ≤ 20 min / NHAI 10 min</div>
+    <div>% hospital contacts confirmed</div>
+  </div>
+  <div class="pilot">Pilot: <b>Ganjam · NH-59 &amp; SH-17</b> with <b>108 (NHM Odisha)</b>, <b>District Road Safety Committee</b>, <b>NHAI 1033</b>, validated by <b>IIT Madras CoERS</b>. Rider hardware ₹0.</div>
+</section>
+
+<section class="card" id="close">
+  <div class="brand">
+    <h1>Pran<span>Rekha</span></h1>
+    <div class="dev">प्राणरेखा</div>
+    <div class="tag">From crash to care, <em>one unbroken line.</em></div>
+    <div style="font-size:30px;color:#64748B;margin-top:80px">Theme 3 · CoERS Road Safety Hackathon 2027 · Everything shown runs from the repo</div>
+  </div>
+</section>
+
+<script>
+  const id = (location.hash || "#hook").slice(1);
+  document.getElementById(id)?.classList.add("on");
+</script>
+</body>
+</html>

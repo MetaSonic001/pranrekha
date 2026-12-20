@@ -25,6 +25,12 @@ End-to-end PoC is working: web, mobile, voice, API, DB, idea submission. Remaini
 - **Mobile:** a standalone npm project, outside the workspaces so its React version can't clash with Next. Metro `watchFolders` include `packages/shared`.
 - **Detector evaluation:** realistic noise gives recall 0.90 / precision 1.0; the stress profile (phone handled after the crash) gives recall 0.43. Both are reported honestly in the README.
 
+## Update 2026-12-20 23:15: demo video + real roads
+- Demo video done: `submission/PranRekha_demo.mp4` (118.7 s). Pipeline in `video/` (storyboard.json, cards.html, record.ts via Playwright + system Chrome, build.py via Edge TTS + ffmpeg).
+- OSM drive graph downloaded (858 nodes; 296 corridor features). Geo service fix: snap only to the largest strongly connected component (the crash point was snapping to a dangling 2-node one-way fragment, so every route failed). Gangapur → MKCG is now 78.7 km by real road.
+- The Next.js dev indicator is hidden (`devIndicators: false`) for clean recordings.
+- Still open: live voice test (needs GROQ_API_KEY), pitch deck, Playwright E2E, /planning check on real graph, team names.
+
 ## Open questions
 - Add a Groq key to `.env` (`GROQ_API_KEY`) to test the live voice agent and LLM summaries.
 - Is an Odia voice available in edge-tts? `or-IN-SubhasiniNeural` is listed in the bot config; not tested.

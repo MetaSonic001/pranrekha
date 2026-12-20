@@ -1,0 +1,161 @@
+{
+  "title": "PranRekha — From crash to care, one unbroken line (≤2 min)",
+  "voice": "en-IN-PrabhatNeural",
+  "voice_rate": "+15%",
+  "call_voices": {
+    "agent": "hi-IN-SwaraNeural",
+    "caller": "hi-IN-MadhurNeural"
+  },
+  "call": [
+    {
+      "who": "agent",
+      "text": "प्राणरेखा इमरजेंसी लाइन। दुर्घटना कहाँ हुई है?",
+      "en": "PranRekha emergency line. Where is the crash?"
+    },
+    {
+      "who": "caller",
+      "text": "गंगापुर चौक के पास हाईवे पर एक बाइक वाला गिर गया है।",
+      "en": "A biker has fallen on the highway near Gangapur junction.",
+      "fields": {
+        "caller_role": "bystander",
+        "caller_name": "Sunita Sahu",
+        "victims": 1
+      }
+    },
+    {
+      "who": "agent",
+      "text": "क्या वह होश में है? सांस ले रहा है?",
+      "en": "Is he conscious? Is he breathing?"
+    },
+    {
+      "who": "caller",
+      "text": "बोल नहीं रहा, सिर से खून आ रहा है, पर सांस ले रहा है।",
+      "en": "He isn't speaking, his head is bleeding, but he's breathing.",
+      "fields": {
+        "conscious": "no",
+        "head_injury": "yes",
+        "breathing": "yes",
+        "severe_bleeding": "no",
+        "trapped": "no"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "card",
+      "card": "hook",
+      "vo": "Every day, about five hundred people die on India's roads. Most of them on rural highways."
+    },
+    {
+      "id": "chain",
+      "kind": "card",
+      "card": "chain",
+      "vo": "On highways, one in four ambulance calls never reaches the scene. Victims go to the nearest hospital, capable or not."
+    },
+    {
+      "id": "odisha",
+      "kind": "card",
+      "card": "odisha",
+      "vo": "In Odisha, 108 can't transfer after stabilisation. The first hospital is the last."
+    },
+    {
+      "id": "crash",
+      "kind": "clip",
+      "source": "mobile",
+      "from": "mobile_replay",
+      "to": "mobile_sent",
+      "pad_after": 1.0,
+      "caption": "Rider app · replayed crash log through the on-phone detector",
+      "vo": "PranRekha turns a rider's phone into a crash detector. If nobody cancels, it calls for help.",
+      "side": "Rider app\nCrash detected on the phone\n(replayed sensor log)"
+    },
+    {
+      "id": "call",
+      "kind": "clip",
+      "source": "control",
+      "from": "call_start",
+      "to": "call_end",
+      "audio": "call",
+      "caption": "Control room · Hindi voice intake fills one shared incident",
+      "vo": null
+    },
+    {
+      "id": "p1",
+      "kind": "clip",
+      "source": "control",
+      "from": "call_end",
+      "dur": 7,
+      "caption": "Unconscious → P1 · hospitals that cannot give definitive care are withdrawn",
+      "vo": "Rules, not the AI, raise it to P1, and hospitals that can't treat a head injury are dropped."
+    },
+    {
+      "id": "approve",
+      "kind": "clip",
+      "source": "control",
+      "from": "pre_approve",
+      "to": "approved",
+      "pad_after": 3,
+      "caption": "Operator approves the AI's proposal (A) · 108 adapter acknowledges (SIM)",
+      "vo": "The AI proposes. A human approves, with one key."
+    },
+    {
+      "id": "hospital",
+      "kind": "clip",
+      "source": "hospital",
+      "from": "hosp_request",
+      "to": "hosp_accepted",
+      "pad_after": 2.5,
+      "caption": "MKCG Medical College · named doctor accepts",
+      "vo": "Capable hospitals are asked in parallel. Only a named doctor's accept counts."
+    },
+    {
+      "id": "status",
+      "kind": "clip",
+      "source": "mobile",
+      "from": "status_show",
+      "dur": 4,
+      "caption": "Caller sees only confirmed status",
+      "vo": "The caller hears only what is confirmed.",
+      "side": "Rider app\nThe caller sees only\nconfirmed status"
+    },
+    {
+      "id": "sms",
+      "kind": "clip",
+      "source": "mobile",
+      "from": "sms_open",
+      "dur": 4,
+      "caption": "No data? One 160-character SMS, same incident ID",
+      "vo": "No data? One SMS joins the same incident.",
+      "side": "No data network?\nOne 160-character SMS,\nsame incident ID"
+    },
+    {
+      "id": "handover",
+      "kind": "clip",
+      "source": "hospital",
+      "from": "pre_handover",
+      "to": "handover_done",
+      "pad_after": 3.5,
+      "caption": "Handover confirmed · PM-RAHAT / eDAR packet (SIM)",
+      "vo": "Handover is confirmed, and the PM-RAHAT record is ready."
+    },
+    {
+      "id": "results",
+      "kind": "card",
+      "card": "results",
+      "vo": "Forty-one tests pass. Nine in ten synthetic crashes are caught, with zero false alerts. A picked-up phone can be missed, so SOS and 112 stay on."
+    },
+    {
+      "id": "impact",
+      "kind": "card",
+      "card": "impact",
+      "vo": "Our goal: more critical victims reach a capable hospital first. We're ready to pilot in Ganjam with 108."
+    },
+    {
+      "id": "close",
+      "kind": "card",
+      "card": "close",
+      "vo": "PranRekha. From crash to care, one unbroken line."
+    }
+  ]
+}

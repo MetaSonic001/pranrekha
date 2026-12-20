@@ -140,7 +140,10 @@ class Network:
             )
         self.g = dg
         self.rev = dg.reverse(copy=False)
-        self.nodes = list(dg.nodes)
+        # Snap only to the main strongly connected network: dangling one-way fragments (bbox edges,
+        # half-mapped dual carriageways) would otherwise make every route from that point fail.
+        main = max(nx.strongly_connected_components(dg), key=len) if dg.number_of_nodes() else set()
+        self.nodes = [n for n in dg.nodes if n in main]
         self.xy = np.array([[dg.nodes[n]["y"], dg.nodes[n]["x"]] for n in self.nodes])
         # equirectangular projection for KD-tree (km)
         self._kx = math.cos(math.radians(float(self.xy[:, 0].mean()))) * 111.32
