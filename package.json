@@ -18,7 +18,8 @@
     "typecheck": "npm -w packages/shared run typecheck && npm -w services/api run typecheck",
     "db:start": "npm -w services/api run db:start",
     "demo": "tsx --env-file=.env scripts/demo.ts",
-    "dev:mobile": "cd apps/mobile && npx expo start --web --port 8081"
+    "dev:mobile": "cd apps/mobile && npx expo start --web --port 8081",
+    "eval:detector": "tsx scripts/eval-detector.ts"
   },
   "allowScripts": {
     "esbuild@0.28.2": true,

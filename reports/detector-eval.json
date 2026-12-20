@@ -1,0 +1,60 @@
+{
+  "note": "SYNTHETIC perturbed logs only — not a field result",
+  "n_per_kind": 300,
+  "realistic": {
+    "profile": "realistic",
+    "per_kind": {
+      "crash": {
+        "runs": 300,
+        "alerts": 270
+      },
+      "drop_while_walking": {
+        "runs": 300,
+        "alerts": 0
+      },
+      "pothole": {
+        "runs": 300,
+        "alerts": 0
+      },
+      "hard_brake": {
+        "runs": 300,
+        "alerts": 0
+      }
+    },
+    "recall": 0.9,
+    "precision": 1,
+    "false_alert_rate": 0,
+    "detection_latency_s": {
+      "p50": 2.85999999999994,
+      "p95": 2.999999999999936
+    }
+  },
+  "stress": {
+    "profile": "stress",
+    "per_kind": {
+      "crash": {
+        "runs": 300,
+        "alerts": 128
+      },
+      "drop_while_walking": {
+        "runs": 300,
+        "alerts": 0
+      },
+      "pothole": {
+        "runs": 300,
+        "alerts": 0
+      },
+      "hard_brake": {
+        "runs": 300,
+        "alerts": 0
+      }
+    },
+    "recall": 0.4266666666666667,
+    "precision": 1,
+    "false_alert_rate": 0,
+    "detection_latency_s": {
+      "p50": 2.85999999999994,
+      "p95": 2.999999999999936
+    }
+  }
+}

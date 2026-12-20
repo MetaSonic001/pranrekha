@@ -1,30 +1,31 @@
 # Progress Tracker
 
 ## Current phase
-Building the end-to-end PoC. Units 1–4 are done and tested. Unit 5 (voice) is next. See `HANDOFF.md` at the repo root for the full continuation brief.
+End-to-end PoC is working: web, mobile, voice, API, DB, idea submission. Remaining: real OSM road graph for geo/planning, live voice test with a Groq key, the video and the ≤10-slide deck.
 
 ## Build order (one build, ordered units)
 1. [x] Monorepo scaffold, DB migrations, Ganjam seed (OSM hospital coordinates, SIM fleet, demo users, gazetteer)
-2. [x] packages/shared: types, triage rules, ranking, RG1 SMS codec, crash detector, claim checker, escalation rules, ULID. **16 Vitest tests pass; typecheck is clean.**
-3. [x] services/geo (FastAPI): route, matrix, snap, coverage, demand (synthetic crashes), MCLP optimiser (PuLP 4 + HiGHS), what-if. **9 pytest tests pass** on a synthetic grid graph.
-   - [ ] The real Ganjam road graph is not downloaded yet. See HANDOFF §5.
-4. [x] services/api (Fastify + Socket.IO): incidents (idempotent ULID upsert), append-only events, coordinator, approvals, hospital flow with timeout and escalation, retargeting on priority change, ambulance simulator, SMS webhook, voice bridge, KPIs, planning proxy, demo reset. **11 Vitest integration tests pass** against the `pranrekha_test` database.
-5. [ ] services/voice: Pipecat 1.19 bot (Silero, Groq STT/LLM, custom EdgeTTSService), tools → API, `/notify`, `/takeover`. The project is created and its packages are installed, but `bot.py` is not written yet.
-6. [ ] apps/web: Next.js + shadcn. Pages: `/`, `/sos` (call UI), `/control`, `/hospital`, `/planning`.
-7. [ ] apps/mobile: Expo rider app.
-8. [ ] E2E: Playwright full scenario including a WebRTC call with fake audio; demo seed script; README; video; deck.
-
-## Completed
-- Research, master report (`reports/RescueGrid build research and plan.md`), deck brief (`deck/`), context files
-- Units 1–4 above
+2. [x] packages/shared: types, triage rules, ranking, RG1 SMS codec, crash detector, claim checker, escalation rules, ULID. **16 Vitest tests pass.**
+3. [x] services/geo (FastAPI): route, matrix, snap, coverage, demand, MCLP optimiser, what-if. **9 pytest tests pass** on a synthetic grid.
+   - [ ] The real Ganjam road graph is still downloading (`fetch_osm.py`; Overpass is slow). `fetch_graph_fast.py` is a major-roads backstop; the kumi mirror returned HTML errors on 20 Dec.
+4. [x] services/api: **11 integration tests pass**. Added on 20 Dec: `/incidents/:id/voice-event`, CORS for PUT/PATCH, `SIM_MAX_LEG_S`, live pre-arrival summaries, and a fix for "towards towards" in location labels.
+5. [x] services/voice: Pipecat 1.19 bot with SmallWebRTC, Groq STT/LLM, streaming Edge TTS (≈0.73 s to first audio), ClaimGuard, TakeoverGate, `/notify`, `/takeover`, `/hangup`. **5 pytest tests pass.** Not yet tested on a live call, because there is no Groq key on this machine.
+6. [x] apps/web: `/`, `/sos`, `/control`, `/hospital`, `/planning`; demo scenarios panel. The typecheck and `next build` pass.
+7. [x] apps/mobile: Expo 58 rider app (ride mode with the shared CrashDetector, replay, countdown, hold-to-SOS, status, SMS/112, WebView call). It typechecks and bundles for web.
+8. [~] E2E and deliverables:
+   - Done: `scripts/demo.ts` scenarios, `scripts/eval-detector.ts`, README (8 sections), idea submission PDF.
+   - TODO: Playwright multi-tab test, deck, video.
 
 ## Decisions made during the build
-- **Postgres:** role `admin`, password `admin` (superuser). Databases `pranrekha` (dev) and `pranrekha_test` (tests). There is no PostGIS, so lat/lng are stored in columns.
-- **Solver:** PuLP 4.x no longer bundles CBC, so the optimiser uses `pulp.HiGHS` via `highspy`. The variable API is `prob.add_variable(name, cat="Binary")`; `prob.solve()` returns stats with `.status.name`.
-- **Priority changes:** when priority rises, the coordinator withdraws hospital requests that are no longer eligible. It withdraws the open dispatch proposal only if a better unit now ranks first.
-- **Location agent:** it never overwrites an `approximate` gazetteer location unless the caller later gives GPS.
-- **Simulator:** `SIM_SPEEDUP` and `SIM_MIN_LEG_S` env vars compress the demo.
+- **Postgres:** embedded-postgres (npm) instead of a system install. `npm run db:start` runs PostgreSQL 17 from `data/pg`, initialised with **UTF-8 / locale C**, because the Windows default of WIN1252 broke Hindi and "→". Role `admin`/`admin`; databases `pranrekha` and `pranrekha_test`.
+- **Solver:** PuLP 4 + HiGHS.
+- **Priority changes:** withdraw ineligible hospital requests; re-propose a unit only if a better one ranks first.
+- **Location agent:** never overwrites an approximate gazetteer location unless the caller gives GPS.
+- **Voice offer:** the JS client sends `requestData`. The bot accepts `requestData`, `request_data` or query parameters.
+- **Mobile:** a standalone npm project, outside the workspaces so its React version can't clash with Next. Metro `watchFolders` include `packages/shared`.
+- **Detector evaluation:** realistic noise gives recall 0.90 / precision 1.0; the stress profile (phone handled after the crash) gives recall 0.43. Both are reported honestly in the README.
 
 ## Open questions
-- Is the Odia voice available in edge-tts? Run `uv run edge-tts --list-voices | grep or-IN` in `services/voice`.
-- The user should regenerate the Groq key after the hackathon, because it was pasted into chat.
+- Add a Groq key to `.env` (`GROQ_API_KEY`) to test the live voice agent and LLM summaries.
+- Is an Odia voice available in edge-tts? `or-IN-SubhasiniNeural` is listed in the bot config; not tested.
+- Confirm the submission deadline on the portal.
