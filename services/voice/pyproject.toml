@@ -1,0 +1,15 @@
+[project]
+name = "pranrekha-voice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "av>=19.1.0",
+    "edge-tts>=7.4.2",
+    "fastapi>=0.168.3",
+    "httpx>=0.29.0",
+    "pipecat-ai[groq,local-smart-turn-v3,silero,webrtc]~=1.19",
+    "python-dotenv>=1.2.4",
+    "uvicorn[standard]>=0.58.0",
+]

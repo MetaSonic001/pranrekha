@@ -1,0 +1,16 @@
+{
+  "name": "pranrekha",
+  "private": true,
+  "workspaces": ["packages/*", "services/api", "apps/web"],
+  "scripts": {
+    "db:create": "npm -w services/api run db:create",
+    "db:migrate": "npm -w services/api run db:migrate",
+    "db:seed": "npm -w services/api run db:seed",
+    "dev:api": "npm -w services/api run dev",
+    "dev:web": "npm -w apps/web run dev",
+    "dev:geo": "cd services/geo && uv run uvicorn app:app --port 8001",
+    "dev:voice": "cd services/voice && uv run python bot.py",
+    "test": "npm -w packages/shared run test && npm -w services/api run test",
+    "typecheck": "npm -w packages/shared run typecheck && npm -w services/api run typecheck"
+  }
+}

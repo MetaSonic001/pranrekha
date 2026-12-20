@@ -1,0 +1,26 @@
+[project]
+name = "pranrekha-geo"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.3",
+    "highspy>=1.16.1",
+    "httpx>=0.29.0",
+    "networkx>=3.7",
+    "numpy>=2.5.5",
+    "osmnx>=2.2.0",
+    "pulp>=4.3.1",
+    "pydantic>=2.14.4",
+    "scipy>=1.18.1",
+    "uvicorn[standard]>=0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
