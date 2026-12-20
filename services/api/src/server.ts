@@ -3,7 +3,7 @@ import { decodeRg1, fieldsFromFlags, IncidentFields, UpsertIncident, ulid } from
 import Fastify, { type FastifyReply } from "fastify";
 import { Server } from "socket.io";
 import { z } from "zod";
-import { setIo } from "./bus";
+import { emit, setIo } from "./bus";
 import {
   approveDispatch,
   claimsFor,
@@ -259,6 +259,7 @@ export async function buildServer() {
   app.post("/demo/reset", async () => {
     const { resetDemo } = await import("./db/seed");
     await resetDemo();
+    emit("demo:reset", { at: new Date().toISOString() }); // open dashboards clear stale incidents
     return ok({});
   });
   app.post("/demo/rerun/:id", async (req) => {

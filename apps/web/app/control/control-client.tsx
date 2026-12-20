@@ -148,6 +148,13 @@ export default function ControlClient() {
     const onTrack = (t: Omit<Track, "started_at">) => setTracks((x) => ({ ...x, [`${t.incident_id}:${t.leg}`]: { ...t, started_at: new Date().toISOString() } }));
     const onConnect = () => setLive(true);
     const onDisconnect = () => setLive(false);
+    const onReset = () => {
+      setTracks({});
+      setSelected(null);
+      setDetail(null);
+      void loadAll();
+    };
+    s.on("demo:reset", onReset);
     s.on("connect", onConnect);
     s.on("disconnect", onDisconnect);
     s.on("incident:update", onUpdate);
@@ -163,8 +170,9 @@ export default function ControlClient() {
       s.off("incident:transcript", onTranscript);
       s.off("ambulance:position", onPos);
       s.off("ambulance:track", onTrack);
+      s.off("demo:reset", onReset);
     };
-  }, [loadDetail]);
+  }, [loadDetail, loadAll]);
 
   const sorted = useMemo(() => {
     const pr = (p: string | null) => (p ? Number(p[1]) : 9);
