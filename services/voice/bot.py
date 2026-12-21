@@ -25,7 +25,7 @@ from typing import Any
 import httpx
 import uvicorn
 from dotenv import load_dotenv
-from fastapi import BackgroundTasks, FastAPI, Request
+from fastapi import BackgroundTasks, Depends, FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from loguru import logger
 from pipecat.adapters.llm.schemas.function_schema import FunctionSchema
@@ -68,6 +68,8 @@ from edge_tts_service import EdgeTTSService
 load_dotenv(Path(__file__).resolve().parents[2] / ".env")
 
 API_URL = os.getenv("API_URL", "http://localhost:4000")
+SERVICE_TOKEN = os.getenv("SERVICE_TOKEN", "")
+WEB_ORIGINS = [o.strip() for o in os.getenv("WEB_ORIGINS", "http://localhost:3000,http://127.0.0.1:3000,http://localhost:8081").split(",") if o.strip()]
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 LLM_MODEL = os.getenv("LLM_MODEL_FAST", "openai/gpt-oss-20b")
 STT_MODEL = os.getenv("STT_MODEL", "whisper-large-v3-turbo")
@@ -174,7 +176,9 @@ class Session:
 
 
 SESSIONS: dict[str, Session] = {}
-http = httpx.AsyncClient(base_url=API_URL, timeout=8)
+http = httpx.AsyncClient(
+    base_url=API_URL, timeout=8, headers={"authorization": f"Bearer {SERVICE_TOKEN}"} if SERVICE_TOKEN else {}
+)
 
 
 async def api(method: str, path: str, json: Any = None) -> dict[str, Any] | None:
@@ -362,7 +366,18 @@ async def run_session(conn: SmallWebRTCConnection, body: dict[str, Any]) -> None
 
 # ---------------------------------------------------------------- HTTP
 app = FastAPI(title="PranRekha voice agent")
-app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+app.add_middleware(CORSMiddleware, allow_origins=WEB_ORIGINS, allow_methods=["GET", "POST", "PATCH"], allow_headers=["content-type"])
+
+
+def require_service(request: Request) -> None:
+    """Control endpoints (notify / takeover / hangup / sessions) are API-to-bot only."""
+    if not SERVICE_TOKEN:
+        return  # local dev without a token
+    import hmac
+
+    got = request.headers.get("authorization", "")
+    if not hmac.compare_digest(got, f"Bearer {SERVICE_TOKEN}"):
+        raise HTTPException(status_code=401, detail="service token required")
 webrtc = SmallWebRTCRequestHandler()
 
 
@@ -371,7 +386,7 @@ async def health():
     return {"ok": True, "groq": bool(GROQ_API_KEY), "sessions": len(SESSIONS), "voices": VOICES, "model": LLM_MODEL}
 
 
-@app.get("/sessions")
+@app.get("/sessions", dependencies=[Depends(require_service)])
 async def sessions():
     return {k: {"lang": v.lang, "takeover": v.takeover, "turns": v.turns, "allowed": sorted(v.allowed)} for k, v in SESSIONS.items()}
 
@@ -411,7 +426,7 @@ class Notify(BaseModel):
     say_hi: str | None = None
 
 
-@app.post("/notify/{incident_id}")
+@app.post("/notify/{incident_id}", dependencies=[Depends(require_service)])
 async def notify(incident_id: str, n: Notify):
     s = SESSIONS.get(incident_id)
     if not s or not s.worker:
@@ -438,7 +453,7 @@ class Takeover(BaseModel):
     operator: str = "operator"
 
 
-@app.post("/takeover/{incident_id}")
+@app.post("/takeover/{incident_id}", dependencies=[Depends(require_service)])
 async def takeover(incident_id: str, t: Takeover):
     s = SESSIONS.get(incident_id)
     if not s or not s.worker:
@@ -453,7 +468,7 @@ async def takeover(incident_id: str, t: Takeover):
     return {"delivered": True}
 
 
-@app.post("/hangup/{incident_id}")
+@app.post("/hangup/{incident_id}", dependencies=[Depends(require_service)])
 async def hangup(incident_id: str):
     s = SESSIONS.get(incident_id)
     if s and s.worker:

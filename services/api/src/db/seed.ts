@@ -1,5 +1,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
+import { hashPin } from "../auth";
+import { env } from "../env";
 import { sql } from "./index";
 import { migrate } from "./migrate";
 
@@ -81,7 +83,14 @@ export const DEMO_USERS = [
   ["u-swati", "Dr. Swati Patnaik", "hospital", null, "bcms", "en", { post: "Emergency physician" }],
   ["u-rakesh", "Rakesh Das", "planner", null, null, "en", { org: "NHAI PIU Berhampur (SIM)" }],
   ["u-crew", "Manoj Nayak", "ambulance_crew", null, null, "or", { unit: "OD-108-ASK-A1" }],
+  ["u-crew2", "Sanjay Behera", "ambulance_crew", null, null, "or", { unit: "OD-108-BAM-A1" }],
+  ["u-crew3", "Lipsa Sahoo", "ambulance_crew", null, null, "or", { unit: "OD-108-BJN-B1" }],
+  ["u-gita", "Dr. Gita Mishra", "hospital", null, "chhatrapur-dhh", "en", { post: "Duty doctor, emergency" }],
+  ["u-admin", "PranRekha Admin", "admin", null, null, "en", { note: "Pilot administrator (SIM)" }],
 ] as const;
+
+/** Staff who can sign in to the dashboards (riders/bystanders never need an account). */
+const STAFF_ROLES = new Set(["operator", "hospital", "planner", "ambulance_crew", "admin"]);
 
 export async function seedStatic(): Promise<void> {
   for (const [id, name, lat, lng, own, trauma, icu, neuro, emp, osm] of HOSPITALS) {
@@ -118,14 +127,51 @@ export async function seedStatic(): Promise<void> {
     await sql`INSERT INTO places (name, lat, lng, kind) VALUES (${name}, ${lat}, ${lng}, ${kind}) ON CONFLICT (name) DO UPDATE SET lat=EXCLUDED.lat, lng=EXCLUDED.lng`;
   }
   for (const [id, name, role, phone, hid, lang, meta] of DEMO_USERS) {
-    await sql`INSERT INTO users (id, name, role, phone, hospital_id, language, meta) VALUES (${id}, ${name}, ${role}, ${phone}, ${hid}, ${lang}, ${sql.json(meta as never)})
-      ON CONFLICT (id) DO UPDATE SET name=EXCLUDED.name, role=EXCLUDED.role, meta=EXCLUDED.meta, hospital_id=EXCLUDED.hospital_id`;
+    const unit = "unit" in meta ? (meta.unit as string).toLowerCase() : null;
+    const pin = STAFF_ROLES.has(role) ? hashPin(env.DEMO_PIN) : null;
+    await sql`INSERT INTO users (id, name, role, phone, hospital_id, language, meta, pin_hash, ambulance_id)
+      VALUES (${id}, ${name}, ${role}, ${phone}, ${hid}, ${lang}, ${sql.json(meta as never)}, ${pin}, ${unit})
+      ON CONFLICT (id) DO UPDATE SET name=EXCLUDED.name, role=EXCLUDED.role, meta=EXCLUDED.meta, hospital_id=EXCLUDED.hospital_id,
+        pin_hash=EXCLUDED.pin_hash, ambulance_id=EXCLUDED.ambulance_id`;
+  }
+  await seedOsmExtras();
+}
+
+/** REAL OpenStreetMap police / fire stations and the place-name gazetteer (data/osm_*.json, ODbL). */
+async function seedOsmExtras(): Promise<void> {
+  const f = resolve(ROOT, "data/osm_facilities.json");
+  if (existsSync(f)) {
+    const feats = JSON.parse(readFileSync(f, "utf8")) as { osm_id: string; name: string | null; lat: number; lng: number; kind: string }[];
+    let n = 0;
+    for (const x of feats) {
+      const kind = x.kind === "police" ? "police" : x.kind === "fire_station" ? "fire" : null;
+      if (!kind) continue;
+      const name = x.name || (kind === "police" ? "Police station" : "Fire station");
+      if (/reserve|armed|batallion|battalion|old sp office|rpf/i.test(name)) continue; // not first-response units
+      await sql`INSERT INTO stations (id, osm_id, kind, name, lat, lng) VALUES (${x.osm_id.replace("/", "-")}, ${x.osm_id}, ${kind}, ${name}, ${x.lat}, ${x.lng})
+        ON CONFLICT (id) DO UPDATE SET name=EXCLUDED.name, lat=EXCLUDED.lat, lng=EXCLUDED.lng`;
+      n++;
+    }
+    console.log(`  + ${n} OSM police/fire stations`);
+  }
+  const p = resolve(ROOT, "data/osm_places.json");
+  if (existsSync(p)) {
+    const places = JSON.parse(readFileSync(p, "utf8")) as { name: string; lat: number; lng: number; kind: string }[];
+    const rank: Record<string, number> = { city: 0, town: 1, suburb: 2, village: 3, locality: 4, neighbourhood: 5, hamlet: 6 };
+    places.sort((a, b) => (rank[a.kind] ?? 9) - (rank[b.kind] ?? 9));
+    let n = 0;
+    for (const x of places) {
+      if (!x.name || x.name.length < 3) continue;
+      const r = await sql`INSERT INTO places (name, lat, lng, kind, source) VALUES (${x.name}, ${x.lat}, ${x.lng}, ${x.kind}, 'osm') ON CONFLICT (name) DO NOTHING RETURNING name`;
+      n += r.length;
+    }
+    console.log(`  + ${n} OSM gazetteer places`);
   }
 }
 
 /** Clears live incidents and returns the fleet to base (TRUNCATE bypasses the append-only row trigger by design: demo reset only). */
 export async function resetDemo(): Promise<void> {
-  await sql`TRUNCATE incident_events, transcripts, dispatch_proposals, hospital_requests, ambulance_tracks, sms_messages, incidents RESTART IDENTITY CASCADE`;
+  await sql`TRUNCATE incident_events, transcripts, dispatch_proposals, hospital_requests, ambulance_tracks, sms_messages, notifications, vitals, incidents RESTART IDENTITY CASCADE`;
   await sql`UPDATE ambulances SET lat=base_lat, lng=base_lng, status='available', incident_id=NULL`;
   await sql`UPDATE hospitals SET accepting=true`;
 }
@@ -135,8 +181,8 @@ if (process.argv[1]?.endsWith("seed.ts")) {
     await migrate();
     await seedStatic();
     await resetDemo();
-    const [c] = await sql`SELECT (SELECT count(*) FROM hospitals) h, (SELECT count(*) FROM ambulances) a, (SELECT count(*) FROM users) u, (SELECT count(*) FROM places) p`;
-    console.log(`seeded: ${c!.h} hospitals, ${c!.a} ambulances/responders, ${c!.u} users, ${c!.p} places`);
+    const [c] = await sql`SELECT (SELECT count(*) FROM hospitals) h, (SELECT count(*) FROM ambulances) a, (SELECT count(*) FROM users) u, (SELECT count(*) FROM places) p, (SELECT count(*) FROM stations) s`;
+    console.log(`seeded: ${c!.h} hospitals, ${c!.a} ambulances/responders, ${c!.u} users, ${c!.p} places, ${c!.s} police/fire stations`);
     await sql.end();
   })().catch(async (e) => {
     console.error(e);

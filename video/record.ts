@@ -30,7 +30,7 @@ const mark = (k: string) => {
 const sleep = (s: number) => new Promise((r) => setTimeout(r, s * 1000));
 
 async function call<T = any>(method: string, path: string, body?: unknown): Promise<T> {
-  const r = await fetch(`${API}${path}`, { method, headers: body ? { "content-type": "application/json" } : {}, body: body ? JSON.stringify(body) : undefined });
+  const r = await fetch(`${API}${path}`, { method, headers: { ...(body ? { "content-type": "application/json" } : {}), ...(process.env.SERVICE_TOKEN ? { authorization: `Bearer ${process.env.SERVICE_TOKEN}` } : {}) }, body: body ? JSON.stringify(body) : undefined });
   const j = (await r.json()) as { ok: boolean; data: T; error?: string };
   if (!j.ok) throw new Error(`${method} ${path}: ${j.error}`);
   return j.data;

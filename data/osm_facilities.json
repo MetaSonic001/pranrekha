@@ -3,1670 +3,3516 @@
   "osm_id": "node/2460606581",
   "kind": "police",
   "name": "Town Thana",
+  "name_or": null,
   "lat": 19.313773,
   "lng": 84.782686,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/2935074801",
   "kind": "police",
   "name": "balugaon police station",
+  "name_or": null,
   "lat": 19.761378,
   "lng": 85.213918,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/2935214942",
   "kind": "fire_station",
   "name": "balugaon fire station",
+  "name_or": null,
   "lat": 19.762381,
   "lng": 85.215249,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/2954607825",
   "kind": "police",
   "name": "Chamakhandi Police Station",
+  "name_or": null,
   "lat": 19.340603,
   "lng": 84.934138,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/3599998140",
   "kind": "police",
   "name": "Police Station",
+  "name_or": null,
   "lat": 19.353193,
   "lng": 84.986511,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/5720925106",
   "kind": "police",
   "name": "District Reserve forces",
+  "name_or": null,
   "lat": 19.356053,
   "lng": 84.98673,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/6392671387",
   "kind": "fire_station",
   "name": "Chatrapur Fire Station",
+  "name_or": null,
   "lat": 19.358266,
   "lng": 84.994251,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": "+91 262600"
  },
  {
   "osm_id": "node/6768481285",
   "kind": "hospital",
   "name": "Shanti Nursing Home",
+  "name_or": null,
   "lat": 19.113597,
   "lng": 84.686181,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": "08947-232265"
+ },
+ {
+  "osm_id": "node/7048595546",
+  "kind": "centre",
+  "name": "Community Health Centre, Adapada(Ganjam)",
+  "name_or": null,
+  "lat": 19.452807,
+  "lng": 84.64482,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7048697801",
+  "kind": "centre",
+  "name": "CHC, Badagada",
+  "name_or": null,
+  "lat": 19.644907,
+  "lng": 84.411551,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7048795689",
+  "kind": "centre",
+  "name": "CHC, Balugaon",
+  "name_or": null,
+  "lat": 19.74465,
+  "lng": 85.21203,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7053653350",
   "kind": "clinic",
   "name": "Konark Nursing Home",
+  "name_or": null,
   "lat": 19.309502,
   "lng": 84.784606,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7053695578",
+  "kind": "centre",
+  "name": "CHC, Buguda",
+  "name_or": null,
+  "lat": 19.814038,
+  "lng": 84.791717,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7059133937",
   "kind": "hospital",
   "name": "Meenakshi Hospital, Ganjam",
+  "name_or": null,
   "lat": 19.312834,
   "lng": 84.792597,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7062358662",
   "kind": "hospital",
   "name": "District Hospital,Nayagarh",
+  "name_or": null,
   "lat": 20.128041,
   "lng": 85.106649,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7062442495",
+  "kind": "centre",
+  "name": "CHC, Mohana",
+  "name_or": null,
+  "lat": 19.439417,
+  "lng": 84.266101,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7068377996",
   "kind": "hospital",
   "name": "Sahara Seva Sadan",
+  "name_or": null,
   "lat": 19.311612,
   "lng": 84.80396,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7071354983",
+  "kind": "centre",
+  "name": "CHC, Raikia",
+  "name_or": null,
+  "lat": 20.05807,
+  "lng": 84.240912,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7071369753",
+  "kind": "centre",
+  "name": "CHC, Daringibadi",
+  "name_or": null,
+  "lat": 19.907762,
+  "lng": 84.122959,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7071604353",
+  "kind": "centre",
+  "name": "CHC, Sheragada",
+  "name_or": null,
+  "lat": 19.518567,
+  "lng": 84.604915,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7071604358",
+  "kind": "centre",
+  "name": "CHC, Sarankul",
+  "name_or": null,
+  "lat": 20.027074,
+  "lng": 85.081423,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7074118679",
+  "kind": "centre",
+  "name": "Primary Health Centre, Kukudakhandi",
+  "name_or": null,
+  "lat": 19.394543,
+  "lng": 84.748847,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7074150277",
+  "kind": "centre",
+  "name": "CHC, Mahipur",
+  "name_or": null,
+  "lat": 20.163721,
+  "lng": 84.990771,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7074150945",
+  "kind": "centre",
+  "name": "CHC, Kodala",
+  "name_or": null,
+  "lat": 19.628534,
+  "lng": 84.939416,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7074310641",
+  "kind": "centre",
+  "name": "CHC, R.Udayagiri",
+  "name_or": null,
+  "lat": 19.161645,
+  "lng": 84.143098,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7074310663",
+  "kind": "centre",
+  "name": "CHC, Patrapur",
+  "name_or": null,
+  "lat": 19.130895,
+  "lng": 84.57483,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7074320791",
+  "kind": "centre",
+  "name": "Community Health Center, Odagoan",
+  "name_or": null,
+  "lat": 20.029133,
+  "lng": 85.081239,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7079057907",
   "kind": "hospital",
   "name": "Sri Ram Hospital, Ganjam",
+  "name_or": null,
   "lat": 19.308761,
   "lng": 84.818491,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7079057908",
   "kind": "clinic",
   "name": "Sri Sathya Sai Nursing Home, Ganjam",
+  "name_or": null,
   "lat": 19.129114,
   "lng": 84.576324,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7079170768",
   "kind": "hospital",
   "name": "Ecos Eye Hospital",
+  "name_or": null,
   "lat": 19.300339,
   "lng": 84.795561,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7079231994",
   "kind": "hospital",
   "name": "Narayan Jeevan Daan Hospitals",
+  "name_or": null,
   "lat": 19.306774,
   "lng": 84.797739,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7079232038",
   "kind": "hospital",
   "name": "Gurudev Hospital",
+  "name_or": null,
   "lat": 19.314488,
   "lng": 84.801954,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7079232173",
   "kind": "hospital",
   "name": "Bhanjanagar Sdh",
+  "name_or": null,
   "lat": 19.932237,
   "lng": 84.579976,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7079232200",
   "kind": "hospital",
   "name": "Radha Soami Seva Sadan",
+  "name_or": null,
   "lat": 19.308899,
   "lng": 84.806164,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7079268112",
+  "kind": "centre",
+  "name": "Community Health Centre, Udyagiri",
+  "name_or": null,
+  "lat": 20.121417,
+  "lng": 84.372421,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7079268141",
   "kind": "hospital",
   "name": "Newcare Hospital",
+  "name_or": null,
   "lat": 19.316405,
   "lng": 84.801708,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7081521233",
   "kind": "hospital",
   "name": "Neelachala Hospital",
+  "name_or": null,
   "lat": 19.306693,
   "lng": 84.805835,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7081521275",
   "kind": "clinic",
   "name": "Paradise Nursing Home, Ganjam",
+  "name_or": null,
   "lat": 19.313818,
   "lng": 84.801956,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7081842596",
   "kind": "hospital",
   "name": "Amit Hospital - Berhampur",
+  "name_or": null,
   "lat": 19.31486,
   "lng": 84.793168,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7081842614",
+  "kind": "centre",
+  "name": "CHC, Gambharimunda",
+  "name_or": null,
+  "lat": 19.853313,
+  "lng": 85.211704,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7081842651",
   "kind": "hospital",
   "name": "Aastha Hospital, Ganjam",
+  "name_or": null,
   "lat": 19.311916,
   "lng": 84.805493,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7081842683",
   "kind": "hospital",
   "name": "City Hospital",
+  "name_or": null,
   "lat": 19.312739,
   "lng": 84.793459,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7085146068",
   "kind": "hospital",
   "name": "Bansadhara Hospital",
+  "name_or": null,
   "lat": 19.307561,
   "lng": 84.808735,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7085358020",
+  "kind": "centre",
+  "name": "CHC, Hinjilicut",
+  "name_or": null,
+  "lat": 19.479927,
+  "lng": 84.746302,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7085440138",
+  "kind": "centre",
+  "name": "CHC, Kabi Surya Nagar",
+  "name_or": null,
+  "lat": 19.588206,
+  "lng": 84.754969,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7085481943",
   "kind": "clinic",
   "name": "Aeshrat Nursing Home & Polyclinic",
+  "name_or": null,
   "lat": 19.310944,
   "lng": 84.790591,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7085481944",
   "kind": "hospital",
   "name": "Divine Nursing Home",
+  "name_or": null,
   "lat": 19.311124,
   "lng": 84.804418,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7085652259",
-  "kind": "hospital",
+  "kind": "centre",
   "name": "CHC, Khandadeuli",
+  "name_or": null,
   "lat": 19.48456,
   "lng": 85.010553,
   "emergency": null,
-  "operator_type": "government",
-  "beds": null
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7085654938",
+  "kind": "centre",
+  "name": "CHC, Berhampur",
+  "name_or": null,
+  "lat": 19.311633,
+  "lng": 84.803902,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7085744397",
+  "kind": "centre",
+  "name": "CHC, Khalikote",
+  "name_or": null,
+  "lat": 19.60963,
+  "lng": 85.087744,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7085744432",
+  "kind": "centre",
+  "name": "CHC, Keluapalli",
+  "name_or": null,
+  "lat": 19.210445,
+  "lng": 84.808835,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7085744471",
+  "kind": "centre",
+  "name": "CHC, Banapur",
+  "name_or": null,
+  "lat": 19.78196,
+  "lng": 85.172474,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7087304417",
+  "kind": "centre",
+  "name": "PHC, Birikote",
+  "name_or": null,
+  "lat": 19.476152,
+  "lng": 84.101813,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7087306620",
+  "kind": "centre",
+  "name": "Community Health Centre, Polosara",
+  "name_or": null,
+  "lat": 19.698625,
+  "lng": 84.816739,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7087453477",
   "kind": "hospital",
   "name": "CHC Gressingia",
+  "name_or": null,
   "lat": 20.139562,
   "lng": 84.341961,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7087491361",
   "kind": "hospital",
   "name": "New Siva Sai Hospital",
+  "name_or": null,
   "lat": 19.307264,
   "lng": 84.815975,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7087554798",
+  "kind": "centre",
+  "name": "Community Health Centre, Dharakote",
+  "name_or": null,
+  "lat": 19.644058,
+  "lng": 84.57633,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7087641252",
+  "kind": "centre",
+  "name": "CHC, Bhatakumarada",
+  "name_or": null,
+  "lat": 19.438061,
+  "lng": 84.873461,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7115980661",
+  "kind": "centre",
+  "name": "Primary Health Centre, Koligam",
+  "name_or": null,
+  "lat": 19.12375,
+  "lng": 84.615046,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7115980691",
   "kind": "hospital",
   "name": "Government Hospital , Ichapuram",
+  "name_or": null,
   "lat": 19.111361,
   "lng": 84.685589,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7205635026",
+  "kind": "centre",
+  "name": "PHC, Kalinga",
+  "name_or": null,
+  "lat": 20.16116,
+  "lng": 84.407362,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7205717197",
+  "kind": "centre",
+  "name": "CHC, Gobara",
+  "name_or": null,
+  "lat": 19.833046,
+  "lng": 84.597289,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7205725293",
   "kind": "hospital",
   "name": "Government Hospital,Odagaon",
+  "name_or": null,
   "lat": 20.01852,
   "lng": 84.979102,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7205819321",
+  "kind": "centre",
+  "name": "PHC, Girisola",
+  "name_or": null,
+  "lat": 19.16583,
+  "lng": 84.714731,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7205858138",
+  "kind": "centre",
+  "name": "PHC Dengapadar",
+  "name_or": null,
+  "lat": 19.491128,
+  "lng": 84.671048,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7205956296",
   "kind": "hospital",
   "name": "Government Hospital, Pudamari",
+  "name_or": null,
   "lat": 19.436284,
   "lng": 84.470177,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7206110473",
+  "kind": "centre",
+  "name": "PHC, Kumarpani",
+  "name_or": null,
+  "lat": 19.525666,
+  "lng": 84.571686,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7206413216",
+  "kind": "centre",
+  "name": "PHC, Saru",
+  "name_or": null,
+  "lat": 19.445698,
+  "lng": 84.76182,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7206422094",
+  "kind": "centre",
+  "name": "PHC, Dimisar",
+  "name_or": null,
+  "lat": 20.051232,
+  "lng": 85.155351,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7206422184",
+  "kind": "centre",
+  "name": "PHC, Manikyapur",
+  "name_or": null,
+  "lat": 19.587082,
+  "lng": 84.515382,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7206422262",
+  "kind": "centre",
+  "name": "PHC, Athagada Patana",
+  "name_or": null,
+  "lat": 19.603309,
+  "lng": 84.813724,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7206422312",
+  "kind": "centre",
+  "name": "PHC, Sorala",
+  "name_or": null,
+  "lat": 19.137942,
+  "lng": 84.75208,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7206422337",
+  "kind": "centre",
+  "name": "PHC, Ganjam",
+  "name_or": null,
+  "lat": 19.387556,
+  "lng": 85.051965,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7207939763",
+  "kind": "centre",
+  "name": "CHC, Sumandal",
+  "name_or": null,
+  "lat": 19.703647,
+  "lng": 85.038291,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7207956931",
   "kind": "hospital",
   "name": "Government Hospital, Bellagam",
+  "name_or": null,
   "lat": 19.429178,
   "lng": 84.825879,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7207966487",
+  "kind": "centre",
+  "name": "PHC, Humma",
+  "name_or": null,
+  "lat": 19.427954,
+  "lng": 85.077067,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208136991",
+  "kind": "centre",
+  "name": "CHC, Bomkei",
+  "name_or": null,
+  "lat": 19.285404,
+  "lng": 84.540137,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208137032",
+  "kind": "centre",
+  "name": "PHC, Dhunkapada",
+  "name_or": null,
+  "lat": 19.756016,
+  "lng": 84.802584,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7208206966",
   "kind": "hospital",
   "name": "Government Hospital Patapur",
+  "name_or": null,
   "lat": 19.45094,
   "lng": 84.596273,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7208228493",
   "kind": "hospital",
   "name": "Government Hospital, Lathipada",
+  "name_or": null,
   "lat": 20.111505,
   "lng": 85.155874,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208323877",
+  "kind": "centre",
+  "name": "CHC, Jaganathprasad",
+  "name_or": null,
+  "lat": 19.967589,
+  "lng": 84.774579,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208345726",
+  "kind": "centre",
+  "name": "PHC, Jahada",
+  "name_or": null,
+  "lat": 19.678862,
+  "lng": 84.566214,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208345764",
+  "kind": "centre",
+  "name": "PHC, Chirikipada Sasan",
+  "name_or": null,
+  "lat": 19.763013,
+  "lng": 84.842017,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208491048",
+  "kind": "centre",
+  "name": "PHC, Cheliguda",
+  "name_or": null,
+  "lat": 19.196699,
+  "lng": 84.246761,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208493411",
+  "kind": "centre",
+  "name": "PHC, Kajallaipalli",
+  "name_or": null,
+  "lat": 20.00758,
+  "lng": 85.116073,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7208540360",
   "kind": "hospital",
   "name": "Government Hospital, Hatiotta",
+  "name_or": null,
   "lat": 19.689574,
   "lng": 84.769617,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208590909",
+  "kind": "centre",
+  "name": "PHC, Manitara",
+  "name_or": null,
+  "lat": 19.901181,
+  "lng": 84.800703,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208590933",
+  "kind": "centre",
+  "name": "PHC, Karachuli",
+  "name_or": null,
+  "lat": 19.901383,
+  "lng": 84.887321,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7208590968",
   "kind": "hospital",
   "name": "Government Hospital, Sahaspur",
+  "name_or": null,
   "lat": 19.421309,
   "lng": 84.604607,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208665449",
+  "kind": "centre",
+  "name": "PHC, Ganjam",
+  "name_or": null,
+  "lat": 19.434514,
+  "lng": 84.694249,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208764227",
+  "kind": "centre",
+  "name": "CHC, Aska",
+  "name_or": null,
+  "lat": 19.605424,
+  "lng": 84.671015,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208771785",
+  "kind": "centre",
+  "name": "PHC, Bahadajhola (K. Dakua)",
+  "name_or": null,
+  "lat": 20.076552,
+  "lng": 84.916268,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7208784074",
   "kind": "hospital",
   "name": "Government Hospital, Banthapalli",
+  "name_or": null,
   "lat": 19.31232,
   "lng": 84.720721,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208868309",
+  "kind": "centre",
+  "name": "PHC Baranga",
+  "name_or": null,
+  "lat": 19.068594,
+  "lng": 84.590418,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208868334",
+  "kind": "centre",
+  "name": "PHC, Balugaon",
+  "name_or": null,
+  "lat": 20.179057,
+  "lng": 85.111057,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208902747",
+  "kind": "centre",
+  "name": "CHC, Gallery",
+  "name_or": null,
+  "lat": 20.09544,
+  "lng": 84.569188,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7208902778",
+  "kind": "centre",
+  "name": "PHC, Itamati",
+  "name_or": null,
+  "lat": 20.134415,
+  "lng": 85.152175,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7211135976",
+  "kind": "centre",
+  "name": "PHC, Halanda",
+  "name_or": null,
+  "lat": 19.833247,
+  "lng": 85.16638,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7211707633",
+  "kind": "centre",
+  "name": "PHC, Balipadara",
+  "name_or": null,
+  "lat": 19.735834,
+  "lng": 84.708514,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7211707656",
+  "kind": "centre",
+  "name": "CHC, Municipentho",
+  "name_or": null,
+  "lat": 19.433975,
+  "lng": 84.990069,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7211991178",
+  "kind": "centre",
+  "name": "PHC, Godipada",
+  "name_or": null,
+  "lat": 20.041854,
+  "lng": 85.16213,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7212072676",
   "kind": "hospital",
   "name": "Government Hospital, Kanchuru",
+  "name_or": null,
   "lat": 19.423309,
   "lng": 84.768568,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7212078619",
   "kind": "hospital",
   "name": "Government Hospital, J. Dayanidhipur",
+  "name_or": null,
   "lat": 19.487187,
   "lng": 84.828378,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7212173867",
   "kind": "hospital",
   "name": "Government Hospital, Gangapur",
+  "name_or": null,
   "lat": 19.778675,
   "lng": 84.608385,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7212185430",
+  "kind": "centre",
+  "name": "PHC, Pathara",
+  "name_or": null,
+  "lat": 19.645793,
+  "lng": 85.159024,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7213825798",
+  "kind": "centre",
+  "name": "PHC, Goutami",
+  "name_or": null,
+  "lat": 19.401681,
+  "lng": 84.644238,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7213903873",
+  "kind": "centre",
+  "name": "PHC, Pandia",
+  "name_or": null,
+  "lat": 19.512649,
+  "lng": 84.832987,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7213919106",
+  "kind": "centre",
+  "name": "PHC, Chasangara",
+  "name_or": null,
+  "lat": 19.737938,
+  "lng": 85.159543,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7213929406",
+  "kind": "centre",
+  "name": "PHC, Rahada",
+  "name_or": null,
+  "lat": 19.753088,
+  "lng": 85.052692,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7213929411",
+  "kind": "centre",
+  "name": "PHC, Darpanarayanpur",
+  "name_or": null,
+  "lat": 20.07686,
+  "lng": 85.232912,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7213941103",
+  "kind": "centre",
+  "name": "CHC, Badapandusar",
+  "name_or": null,
+  "lat": 20.152883,
+  "lng": 85.17411,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7214092438",
+  "kind": "centre",
+  "name": "PHC, Chhamunda",
+  "name_or": null,
+  "lat": 19.93032,
+  "lng": 84.767312,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7214141316",
+  "kind": "centre",
+  "name": "PHC, Dengaosta",
+  "name_or": null,
+  "lat": 19.417431,
+  "lng": 84.502503,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7214144424",
+  "kind": "centre",
+  "name": "CHC, Digapahandi",
+  "name_or": null,
+  "lat": 19.373873,
+  "lng": 84.565022,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7214144476",
+  "kind": "centre",
+  "name": "PHC, Somma",
+  "name_or": null,
+  "lat": 19.566919,
+  "lng": 84.924491,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7214190957",
+  "kind": "centre",
+  "name": "PHC, Magarabandha",
+  "name_or": null,
+  "lat": 20.04938,
+  "lng": 85.055893,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7214200168",
+  "kind": "centre",
+  "name": "PHC, Deraba",
+  "name_or": null,
+  "lat": 19.229532,
+  "lng": 84.303987,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7214291237",
   "kind": "hospital",
   "name": "Government Hospital, Kankorada",
+  "name_or": null,
   "lat": 19.464435,
   "lng": 84.665092,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7214380238",
+  "kind": "centre",
+  "name": "PHC, Mantridi",
+  "name_or": null,
+  "lat": 19.187455,
+  "lng": 84.765099,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7214434720",
+  "kind": "centre",
+  "name": "PHC, Banaka",
+  "name_or": null,
+  "lat": 19.828467,
+  "lng": 84.633636,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7214434753",
+  "kind": "centre",
+  "name": "CHC, Surada",
+  "name_or": null,
+  "lat": 19.756543,
+  "lng": 84.431562,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7214446287",
+  "kind": "centre",
+  "name": "PHC, Pratappur",
+  "name_or": null,
+  "lat": 19.495955,
+  "lng": 84.935128,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7214446309",
+  "kind": "centre",
+  "name": "PHC, Badakharida",
+  "name_or": null,
+  "lat": 19.550188,
+  "lng": 84.838094,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7214446329",
   "kind": "hospital",
   "name": "Government Hospital, Sumandi",
+  "name_or": null,
   "lat": 19.163322,
   "lng": 84.52952,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7218270836",
   "kind": "hospital",
   "name": "Government Hospital, Chikili Talapada",
+  "name_or": null,
   "lat": 19.574188,
   "lng": 85.015229,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7218270849",
+  "kind": "centre",
+  "name": "PHC, Manikagoda",
+  "name_or": null,
+  "lat": 20.180564,
+  "lng": 85.222621,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7218292810",
+  "kind": "centre",
+  "name": "CHC, Bellaguntha",
+  "name_or": null,
+  "lat": 19.882675,
+  "lng": 84.637678,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7218480443",
+  "kind": "centre",
+  "name": "PHC, Bhanjavihar",
+  "name_or": null,
+  "lat": 19.298042,
+  "lng": 84.881592,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7218594199",
+  "kind": "centre",
+  "name": "PHC, Nolianuagaon",
+  "name_or": null,
+  "lat": 19.353942,
+  "lng": 85.03711,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7218594246",
+  "kind": "centre",
+  "name": "PHC, Kulada",
+  "name_or": null,
+  "lat": 19.968556,
+  "lng": 84.625306,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7218905918",
+  "kind": "centre",
+  "name": "CHC, Sankhei",
+  "name_or": null,
+  "lat": 20.081027,
+  "lng": 85.182224,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7218907095",
+  "kind": "centre",
+  "name": "PHC,Brahmanchhai",
+  "name_or": null,
+  "lat": 19.533446,
+  "lng": 84.726447,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7220684358",
+  "kind": "centre",
+  "name": "PHC, Paburia",
+  "name_or": null,
+  "lat": 20.16665,
+  "lng": 84.256262,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7220704798",
+  "kind": "centre",
+  "name": "CHC, Kukudakhndi",
+  "name_or": null,
+  "lat": 19.394542,
+  "lng": 84.74734,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7220737866",
+  "kind": "centre",
+  "name": "PHC, Kulagada",
+  "name_or": null,
+  "lat": 19.579144,
+  "lng": 84.593638,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7220738001",
+  "kind": "centre",
+  "name": "PHC, Solabhanda",
+  "name_or": null,
+  "lat": 19.603438,
+  "lng": 85.032568,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7220738022",
+  "kind": "centre",
+  "name": "PHC, Bhismagiri",
+  "name_or": null,
+  "lat": 19.383622,
+  "lng": 84.466274,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7220780146",
+  "kind": "centre",
+  "name": "PHC, Padmanavpur",
+  "name_or": null,
+  "lat": 19.355129,
+  "lng": 84.564778,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7220780343",
+  "kind": "centre",
+  "name": "PHC, Kural",
+  "name_or": null,
+  "lat": 20.016936,
+  "lng": 84.913942,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7222268795",
+  "kind": "centre",
+  "name": "CHC, Chikiti",
+  "name_or": null,
+  "lat": 19.19355,
+  "lng": 84.615674,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7222365374",
+  "kind": "centre",
+  "name": "PHC, Rambha",
+  "name_or": null,
+  "lat": 19.523857,
+  "lng": 85.090465,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7222365383",
   "kind": "hospital",
   "name": "Government Hospital, Bishnuchakra",
+  "name_or": null,
   "lat": 19.747704,
   "lng": 84.67487,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7222479731",
+  "kind": "centre",
+  "name": "CHC, Purusottampur",
+  "name_or": null,
+  "lat": 19.520167,
+  "lng": 84.881874,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7222905351",
+  "kind": "centre",
+  "name": "PHC, Narendrapur",
+  "name_or": null,
+  "lat": 19.333098,
+  "lng": 84.866724,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7222924673",
+  "kind": "centre",
+  "name": "PHC, Sunadei",
+  "name_or": null,
+  "lat": 19.240476,
+  "lng": 84.748197,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7223110904",
+  "kind": "centre",
+  "name": "PHC, Turubudi N",
+  "name_or": null,
+  "lat": 19.164785,
+  "lng": 84.404853,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7227069688",
+  "kind": "centre",
+  "name": "CHC, Chandragiri",
+  "name_or": null,
+  "lat": 19.301694,
+  "lng": 84.283828,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7227311952",
+  "kind": "centre",
+  "name": "PHC, Sugudabadi",
+  "name_or": null,
+  "lat": 20.025638,
+  "lng": 84.205838,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7229876431",
   "kind": "hospital",
   "name": "Government Hospital, Gopalpur",
+  "name_or": null,
   "lat": 19.26014,
   "lng": 84.905264,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7229876454",
+  "kind": "centre",
+  "name": "PHC, Buguda",
+  "name_or": null,
+  "lat": 19.813888,
+  "lng": 84.792231,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7242154698",
+  "kind": "centre",
+  "name": "PHC, Bedha Nalinakyapur",
+  "name_or": null,
+  "lat": 19.550541,
+  "lng": 84.956294,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7310870686",
+  "kind": "doctors",
+  "name": "Dr. Bibhu D Sahu",
+  "name_or": null,
+  "lat": 19.307581,
+  "lng": 84.815898,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7503415136",
   "kind": "fire_station",
   "name": "Fire station",
+  "name_or": null,
   "lat": 19.312459,
   "lng": 84.789544,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7701568101",
   "kind": "clinic",
   "name": "Raindhavi Poly Clinic",
+  "name_or": null,
   "lat": 19.746389,
   "lng": 85.20887,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7701568145",
   "kind": "hospital",
   "name": "Nandighos Hospital",
+  "name_or": null,
   "lat": 19.74576,
   "lng": 85.202403,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7710220457",
   "kind": "hospital",
   "name": "Men-Lha Hospital",
+  "name_or": null,
   "lat": 19.256243,
   "lng": 84.271262,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715655397",
   "kind": "clinic",
   "name": "Balaji Super Speciality Clinic",
+  "name_or": null,
   "lat": 20.132005,
   "lng": 85.129839,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715655398",
+  "kind": "doctors",
+  "name": "Dr. Siddharth Das",
+  "name_or": null,
+  "lat": 20.130518,
+  "lng": 85.11242,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715655414",
   "kind": "hospital",
   "name": "Moorshead Memorial Christian Hospital",
+  "name_or": null,
   "lat": 20.110802,
   "lng": 84.368793,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715655417",
   "kind": "clinic",
   "name": "Parimila Nursing Home",
+  "name_or": null,
   "lat": 20.13024,
   "lng": 85.112085,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715655418",
   "kind": "clinic",
   "name": "Maa Bhubaneshwari Pathology Clinic",
+  "name_or": null,
   "lat": 20.061471,
   "lng": 84.23596,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715655420",
   "kind": "hospital",
   "name": "SMT Hospital",
+  "name_or": null,
   "lat": 20.088958,
   "lng": 85.09563,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715655421",
+  "kind": "centre",
+  "name": "Primary Health Centre",
+  "name_or": null,
+  "lat": 20.113482,
+  "lng": 84.385165,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715655424",
+  "kind": "doctors",
+  "name": "Dr. Umesh Mishra",
+  "name_or": null,
+  "lat": 20.129326,
+  "lng": 85.108596,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715655425",
   "kind": "hospital",
   "name": "Rasmi Hospital",
+  "name_or": null,
   "lat": 20.126106,
   "lng": 85.1062,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715655429",
   "kind": "hospital",
   "name": "Dimisara Hospital",
+  "name_or": null,
   "lat": 20.05029,
   "lng": 85.145989,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715655430",
   "kind": "hospital",
   "name": "AIMS Hospital",
+  "name_or": null,
   "lat": 20.018231,
   "lng": 85.115026,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715655431",
   "kind": "hospital",
   "name": "Homeopathic Home Hospital",
+  "name_or": null,
   "lat": 19.906428,
   "lng": 84.127955,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715655433",
   "kind": "hospital",
   "name": "Kumar Hospital",
+  "name_or": null,
   "lat": 20.127807,
   "lng": 85.11108,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715655434",
   "kind": "hospital",
   "name": "Sri Ram Hospital",
+  "name_or": null,
   "lat": 20.127015,
   "lng": 85.109195,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715655436",
   "kind": "hospital",
   "name": "Chidananda Hospital",
+  "name_or": null,
   "lat": 20.127192,
   "lng": 85.112692,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715655438",
   "kind": "hospital",
   "name": "Lingagada Homeopathic Hospital",
+  "name_or": null,
   "lat": 20.070027,
   "lng": 84.325213,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715655439",
   "kind": "clinic",
   "name": "Ali Homeo Clinic",
+  "name_or": null,
   "lat": 20.129223,
   "lng": 85.113871,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905824",
   "kind": "clinic",
   "name": "Sipra Clinic",
+  "name_or": null,
   "lat": 19.356508,
   "lng": 84.982436,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905825",
   "kind": "clinic",
   "name": "Khadenga Nursing Home",
+  "name_or": null,
   "lat": 19.759111,
   "lng": 84.428565,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905826",
   "kind": "hospital",
   "name": "Tata Medica Hospital",
+  "name_or": null,
   "lat": 19.314799,
   "lng": 84.794065,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905827",
+  "kind": "centre",
+  "name": "Urban Primary Health Centre",
+  "name_or": null,
+  "lat": 19.292303,
+  "lng": 84.795999,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905828",
   "kind": "hospital",
   "name": "Government Hospital",
+  "name_or": null,
   "lat": 19.70127,
   "lng": 84.831906,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905829",
+  "kind": "centre",
+  "name": "Primary Health Centre",
+  "name_or": null,
+  "lat": 19.584787,
+  "lng": 84.677629,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905830",
   "kind": "clinic",
   "name": "Vision Clinic",
+  "name_or": null,
   "lat": 19.299424,
   "lng": 84.793376,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905831",
+  "kind": "doctors",
+  "name": "Dr. Pratap Panda",
+  "name_or": null,
+  "lat": 19.389759,
+  "lng": 85.049069,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905832",
   "kind": "clinic",
   "name": "City ENT Clinic",
+  "name_or": null,
   "lat": 19.311464,
   "lng": 84.804185,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905833",
   "kind": "hospital",
   "name": "KGN Sparsh Hospital",
+  "name_or": null,
   "lat": 19.305231,
   "lng": 84.800656,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905834",
   "kind": "clinic",
   "name": "Dr. Prabhat Kumar Panigrahi's Clinic",
+  "name_or": null,
   "lat": 19.311516,
   "lng": 84.805199,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905835",
+  "kind": "centre",
+  "name": "ESI Dispensary",
+  "name_or": null,
+  "lat": 19.307063,
+  "lng": 84.803224,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905836",
   "kind": "clinic",
   "name": "Som Super Speciality Clinic",
+  "name_or": null,
   "lat": 19.314756,
   "lng": 84.832859,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905837",
   "kind": "clinic",
   "name": "Health Centre",
+  "name_or": null,
   "lat": 19.677986,
   "lng": 84.813028,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905838",
   "kind": "hospital",
   "name": "Suresh Hospital",
+  "name_or": null,
   "lat": 19.170434,
   "lng": 84.720144,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905839",
   "kind": "clinic",
   "name": "Mahabeer Clinic",
+  "name_or": null,
   "lat": 19.306972,
   "lng": 84.810313,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905840",
   "kind": "clinic",
   "name": "Sri Arjuna Nursing Home",
+  "name_or": null,
   "lat": 19.309958,
   "lng": 84.804705,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905841",
   "kind": "clinic",
   "name": "Homeopathic Clinic",
+  "name_or": null,
   "lat": 19.24996,
   "lng": 84.772372,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905842",
   "kind": "clinic",
   "name": "Homeo Clinic",
+  "name_or": null,
   "lat": 19.30766,
   "lng": 84.806255,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905843",
   "kind": "hospital",
   "name": "Jasodhara Life Hospital and Maternity Centre",
+  "name_or": null,
   "lat": 19.321154,
   "lng": 84.770943,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905844",
   "kind": "hospital",
   "name": "Apollo Hospital",
+  "name_or": null,
   "lat": 19.311253,
   "lng": 84.805056,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905845",
   "kind": "clinic",
   "name": "Nephro Care Clinic",
+  "name_or": null,
   "lat": 19.306689,
   "lng": 84.809814,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905846",
+  "kind": "centre",
+  "name": "Government Ayurvedic Dispensary",
+  "name_or": null,
+  "lat": 19.6001,
+  "lng": 84.948457,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905847",
   "kind": "hospital",
   "name": "Ghumsur Hospital",
+  "name_or": null,
   "lat": 19.934301,
   "lng": 84.579819,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905848",
   "kind": "clinic",
   "name": "Haneman Homeo Hall",
+  "name_or": null,
   "lat": 19.613942,
   "lng": 84.665142,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905849",
   "kind": "hospital",
   "name": "Patro Hospital",
+  "name_or": null,
   "lat": 19.309016,
   "lng": 84.796138,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905850",
   "kind": "clinic",
   "name": "Dr. Dash Homeopathy Clinic",
+  "name_or": null,
   "lat": 19.316736,
   "lng": 84.803521,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905851",
   "kind": "hospital",
   "name": "Life Care Hospital",
+  "name_or": null,
   "lat": 19.310631,
   "lng": 84.804506,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905852",
   "kind": "hospital",
   "name": "Sankara Eye Hospital Vision Care Centre",
+  "name_or": null,
   "lat": 19.351232,
   "lng": 84.978233,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905853",
   "kind": "clinic",
   "name": "Eye Clinic",
+  "name_or": null,
   "lat": 19.306474,
   "lng": 84.808833,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905854",
+  "kind": "doctors",
+  "name": "Dr. Itishree Mishra",
+  "name_or": null,
+  "lat": 19.310198,
+  "lng": 84.804913,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905855",
+  "kind": "centre",
+  "name": "Urban Primary Health Centre",
+  "name_or": null,
+  "lat": 19.318026,
+  "lng": 84.797258,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905856",
   "kind": "clinic",
   "name": "Prashanti Clinic",
+  "name_or": null,
   "lat": 19.306292,
   "lng": 84.790599,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905857",
   "kind": "hospital",
   "name": "Berhampur Cardiac and Multi Speciality Hospital",
+  "name_or": null,
   "lat": 19.306802,
   "lng": 84.80851,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905858",
+  "kind": "doctors",
+  "name": "Dr. Dilip Nanda",
+  "name_or": null,
+  "lat": 19.310363,
+  "lng": 84.805095,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905860",
+  "kind": "centre",
+  "name": "Urban Primary Health Centre",
+  "name_or": null,
+  "lat": 19.320286,
+  "lng": 84.774032,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905861",
   "kind": "hospital",
   "name": "Homeopathic Hospital",
+  "name_or": null,
   "lat": 19.635584,
   "lng": 84.806507,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905862",
+  "kind": "centre",
+  "name": "Urban Primary Health Centre",
+  "name_or": null,
+  "lat": 19.316428,
+  "lng": 84.774254,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905863",
   "kind": "hospital",
   "name": "Bishwanath Uro Care Hospital",
+  "name_or": null,
   "lat": 19.314257,
   "lng": 84.801636,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905864",
+  "kind": "centre",
+  "name": "Urban Primary Health Centre",
+  "name_or": null,
+  "lat": 19.312148,
+  "lng": 84.830801,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905865",
   "kind": "clinic",
   "name": "Keya Fertility Clinic",
+  "name_or": null,
   "lat": 19.313857,
   "lng": 84.834638,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905866",
   "kind": "clinic",
   "name": "Pradhan Nursing Home",
+  "name_or": null,
   "lat": 19.927106,
   "lng": 84.5703,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905869",
   "kind": "clinic",
   "name": "Sunil Agarbal Clinic",
+  "name_or": null,
   "lat": 19.306957,
   "lng": 84.817096,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905870",
   "kind": "hospital",
   "name": "Nari Hospital",
+  "name_or": null,
   "lat": 19.313784,
   "lng": 84.825201,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905871",
   "kind": "hospital",
   "name": "Police Hospital",
+  "name_or": null,
   "lat": 19.361159,
   "lng": 84.982916,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905873",
   "kind": "clinic",
   "name": "Munna Clinic",
+  "name_or": null,
   "lat": 19.21339,
   "lng": 84.748546,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905874",
   "kind": "clinic",
   "name": "Yashoda Nursing Home",
+  "name_or": null,
   "lat": 19.314059,
   "lng": 84.801187,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905875",
   "kind": "clinic",
   "name": "Om Bhairabi Pathology and Speciality Clinic",
+  "name_or": null,
   "lat": 19.326016,
   "lng": 84.801039,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905877",
   "kind": "hospital",
   "name": "Sankara Eye Hospital",
+  "name_or": null,
   "lat": 19.431316,
   "lng": 84.75342,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905878",
   "kind": "hospital",
   "name": "Ayush Hospital",
+  "name_or": null,
   "lat": 19.317343,
   "lng": 84.803074,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905879",
   "kind": "clinic",
   "name": "Das Homeo Clinic",
+  "name_or": null,
   "lat": 19.313934,
   "lng": 84.796094,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905880",
+  "kind": "doctors",
+  "name": "Dr. Saroj Kumar Mishra",
+  "name_or": null,
+  "lat": 19.306622,
+  "lng": 84.816507,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905881",
   "kind": "clinic",
   "name": "Dr. Manmadha Rao Clinic",
+  "name_or": null,
   "lat": 19.312205,
   "lng": 84.793449,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905882",
   "kind": "clinic",
   "name": "Kiran Orthopaedics Centre",
+  "name_or": null,
   "lat": 19.314119,
   "lng": 84.800923,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905883",
+  "kind": "centre",
+  "name": "Sub Centre",
+  "name_or": null,
+  "lat": 19.175628,
+  "lng": 84.631714,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905884",
   "kind": "hospital",
   "name": "Maternity Centre",
+  "name_or": null,
   "lat": 19.449724,
   "lng": 84.764058,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905885",
   "kind": "clinic",
   "name": "Konark Nursing Home",
+  "name_or": null,
   "lat": 19.315068,
   "lng": 84.780859,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905886",
   "kind": "clinic",
   "name": "Sudhir Heart Centre",
+  "name_or": null,
   "lat": 19.310256,
   "lng": 84.784824,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905887",
   "kind": "clinic",
   "name": "Global Physiotherapy Clinic",
+  "name_or": null,
   "lat": 19.31019,
   "lng": 84.805843,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905888",
   "kind": "hospital",
   "name": "Divya Drushti Eye Hospital",
+  "name_or": null,
   "lat": 19.314496,
   "lng": 84.801432,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905889",
   "kind": "clinic",
   "name": "Kiran Subudhi Clinic",
+  "name_or": null,
   "lat": 19.201195,
   "lng": 84.600422,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905891",
   "kind": "clinic",
   "name": "Modern Homeo Clinic",
+  "name_or": null,
   "lat": 19.324961,
   "lng": 84.768861,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905892",
   "kind": "clinic",
   "name": "Modern Eye Care Centre",
+  "name_or": null,
   "lat": 19.306479,
   "lng": 84.80581,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905893",
   "kind": "hospital",
   "name": "Ayurvedic Hospital",
+  "name_or": null,
   "lat": 19.429126,
   "lng": 85.07438,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905895",
   "kind": "clinic",
   "name": "Dr. Sura Kishore Mishra's Clinic",
+  "name_or": null,
   "lat": 19.315222,
   "lng": 84.800559,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905896",
   "kind": "clinic",
   "name": "Dr. S. Padmaja Clinic",
+  "name_or": null,
   "lat": 19.313741,
   "lng": 84.775129,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905897",
   "kind": "hospital",
   "name": "Gurukrupa Hospital",
+  "name_or": null,
   "lat": 19.605501,
   "lng": 84.670206,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905898",
   "kind": "clinic",
   "name": "Dr. Haldar Clinic",
+  "name_or": null,
   "lat": 19.303026,
   "lng": 84.794297,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905899",
   "kind": "hospital",
   "name": "Red Cross Hospital",
+  "name_or": null,
   "lat": 19.314884,
   "lng": 84.786158,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905900",
   "kind": "hospital",
   "name": "Abhaya Hospital",
+  "name_or": null,
   "lat": 19.313885,
   "lng": 84.800708,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905901",
   "kind": "clinic",
   "name": "Homeo Clinic",
+  "name_or": null,
   "lat": 19.319391,
   "lng": 84.794724,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905902",
   "kind": "hospital",
   "name": "Samantara Hospital",
+  "name_or": null,
   "lat": 19.948328,
   "lng": 84.57719,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905903",
   "kind": "clinic",
   "name": "Vajpayee Clinic and Research Centre",
+  "name_or": null,
   "lat": 19.306909,
   "lng": 84.808413,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905904",
+  "kind": "centre",
+  "name": "Urban Primary Health Centre",
+  "name_or": null,
+  "lat": 19.315469,
+  "lng": 84.771434,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905905",
   "kind": "hospital",
   "name": "New Kalinga Hospital",
+  "name_or": null,
   "lat": 19.310271,
   "lng": 84.80521,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905906",
+  "kind": "doctors",
+  "name": "Dr. Saudamini Panda",
+  "name_or": null,
+  "lat": 19.313551,
+  "lng": 84.794236,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905907",
   "kind": "clinic",
   "name": "Patho Clinic",
+  "name_or": null,
   "lat": 19.312645,
   "lng": 84.794005,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905908",
   "kind": "clinic",
   "name": "Sun Clinic",
+  "name_or": null,
   "lat": 19.311241,
   "lng": 84.805521,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905909",
   "kind": "hospital",
   "name": "Mrityunjay Hospital",
+  "name_or": null,
   "lat": 19.313838,
   "lng": 84.800814,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905910",
   "kind": "hospital",
   "name": "Anuradha Hospital",
+  "name_or": null,
   "lat": 19.314088,
   "lng": 84.783988,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905911",
   "kind": "hospital",
   "name": "Ashutosh Hospital",
+  "name_or": null,
   "lat": 19.307804,
   "lng": 84.819352,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905912",
   "kind": "clinic",
   "name": "Janardhan Homeo Clinic",
+  "name_or": null,
   "lat": 19.315734,
   "lng": 84.78109,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905913",
   "kind": "clinic",
   "name": "Eye Clinic",
+  "name_or": null,
   "lat": 19.312492,
   "lng": 84.793954,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905915",
+  "kind": "doctors",
+  "name": "Dr. Sadhu Charan Mishra",
+  "name_or": null,
+  "lat": 19.35658,
+  "lng": 84.986266,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905916",
+  "kind": "doctors",
+  "name": "Dr. Antaryami Sahoo",
+  "name_or": null,
+  "lat": 19.316005,
+  "lng": 84.802312,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905918",
   "kind": "hospital",
   "name": "Dr. Karunakar Hospital",
+  "name_or": null,
   "lat": 19.304762,
   "lng": 84.801961,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905919",
   "kind": "hospital",
   "name": "Namratha Hospital",
+  "name_or": null,
   "lat": 19.315182,
   "lng": 84.799751,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905921",
   "kind": "clinic",
   "name": "Kalyani Clinic",
+  "name_or": null,
   "lat": 19.376917,
   "lng": 84.570331,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905922",
+  "kind": "doctors",
+  "name": "Dr. Saschitananda Nayak",
+  "name_or": null,
+  "lat": 19.304993,
+  "lng": 84.805847,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905923",
   "kind": "clinic",
   "name": "Dr. Mahapatra Clinic",
+  "name_or": null,
   "lat": 19.357326,
   "lng": 84.989372,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905924",
   "kind": "clinic",
   "name": "ECHS Poly Clinic",
+  "name_or": null,
   "lat": 19.309994,
   "lng": 84.789506,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905925",
   "kind": "hospital",
   "name": "Sun Healthcare Hospital",
+  "name_or": null,
   "lat": 19.308151,
   "lng": 84.806529,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905926",
   "kind": "clinic",
   "name": "Dr. Atmananda Tripathy's Ayurveda Research Centre",
+  "name_or": null,
   "lat": 19.928532,
   "lng": 84.57785,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905927",
   "kind": "hospital",
   "name": "Government Hospital",
+  "name_or": null,
   "lat": 19.830107,
   "lng": 84.561508,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905928",
   "kind": "clinic",
   "name": "Maa Kalyanin Clinic",
+  "name_or": null,
   "lat": 19.231884,
   "lng": 84.757794,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905929",
   "kind": "clinic",
   "name": "Lakshman Patra Homeopathic Clinic",
+  "name_or": null,
   "lat": 19.616031,
   "lng": 84.664834,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905930",
   "kind": "hospital",
   "name": "Sachidananda Hospital",
+  "name_or": null,
   "lat": 19.200314,
   "lng": 84.614829,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/7715905931",
+  "kind": "doctors",
+  "name": "Dr. P. Mohan Rao Subudhi",
+  "name_or": null,
+  "lat": 19.309213,
+  "lng": 84.788346,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905932",
   "kind": "hospital",
   "name": "Kalinga Hospital",
+  "name_or": null,
   "lat": 19.31433,
   "lng": 84.775974,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905933",
   "kind": "hospital",
   "name": "Kid Care",
+  "name_or": null,
   "lat": 19.312687,
   "lng": 84.802567,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/7715905934",
   "kind": "clinic",
   "name": "Dr. Y Sahoo Homeo Clinic",
+  "name_or": null,
   "lat": 19.311974,
   "lng": 84.793701,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/8178862780",
+  "kind": "centre",
+  "name": "Primary Health Centre, Solabandha",
+  "name_or": null,
+  "lat": 19.604115,
+  "lng": 85.030586,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
+ },
+ {
+  "osm_id": "node/8179047010",
+  "kind": "centre",
+  "name": "SubCentre,Kusapali",
+  "name_or": null,
+  "lat": 19.950147,
+  "lng": 84.8363,
+  "emergency": null,
+  "operator_type": null,
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/13336483273",
   "kind": "police",
   "name": "Purushottampur Police Station",
+  "name_or": null,
   "lat": 19.52002,
   "lng": 84.881614,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/13339891149",
   "kind": "fire_station",
   "name": "Purushottampur Fire Station",
+  "name_or": null,
   "lat": 19.512035,
   "lng": 84.872582,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/13382986751",
   "kind": "police",
   "name": "Baidyanathpur Police station",
+  "name_or": null,
   "lat": 19.305675,
   "lng": 84.805786,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/13528208199",
   "kind": "police",
   "name": "SP Office",
+  "name_or": null,
   "lat": 19.353575,
   "lng": 84.983264,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/13528208200",
   "kind": "police",
   "name": "Old SP Office",
+  "name_or": null,
   "lat": 19.354312,
   "lng": 84.983539,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/13657588369",
   "kind": "police",
   "name": "RPF Chatrapur Outpost",
+  "name_or": null,
   "lat": 19.359834,
   "lng": 84.974677,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "node/13726936950",
   "kind": "police",
   "name": "Chatrapur Main Police Station",
+  "name_or": null,
   "lat": 19.351756,
   "lng": 84.979473,
   "emergency": null,
   "operator_type": null,
-  "beds": null
- },
- {
-  "osm_id": "node/14484100082",
-  "kind": "clinic",
-  "name": "Ayushman Arogya Mandir",
-  "lat": 19.418841,
-  "lng": 84.867313,
-  "emergency": null,
-  "operator_type": null,
-  "beds": null
- },
- {
-  "osm_id": "node/14486038158",
-  "kind": "police",
-  "name": "Office of the Sub Divisional Police",
-  "lat": 19.519346,
-  "lng": 84.889834,
-  "emergency": null,
-  "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "way/229076038",
   "kind": "clinic",
   "name": "Nidan Diagnostic Centre",
+  "name_or": null,
   "lat": 19.307041,
-  "lng": 84.814721,
+  "lng": 84.814717,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "way/245628747",
   "kind": "hospital",
   "name": "MKCG Medical College and Hospital",
-  "lat": 19.310032,
-  "lng": 84.81187,
+  "name_or": null,
+  "lat": 19.309925,
+  "lng": 84.812049,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "way/245628815",
   "kind": "hospital",
   "name": "M.K.C.G. Medical College Hospital",
-  "lat": 19.308005,
-  "lng": 84.811099,
+  "name_or": null,
+  "lat": 19.307957,
+  "lng": 84.81112,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "way/245995657",
   "kind": "hospital",
   "name": "Christian Hospital For Women And Children",
-  "lat": 19.305565,
-  "lng": 84.798192,
+  "name_or": null,
+  "lat": 19.305718,
+  "lng": 84.798105,
   "emergency": "yes",
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": "919437733444"
  },
  {
   "osm_id": "way/258626117",
   "kind": "hospital",
   "name": "Regional Leprosy Training and Research Institute",
-  "lat": 19.633454,
-  "lng": 84.685666,
+  "name_or": null,
+  "lat": 19.633403,
+  "lng": 84.685577,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "way/326342234",
   "kind": "hospital",
   "name": "Govt Medical Centre",
+  "name_or": null,
   "lat": 19.744415,
   "lng": 85.211844,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "way/354246372",
   "kind": "hospital",
   "name": "Chatrapur Main Hospital",
-  "lat": 19.355923,
-  "lng": 84.988022,
+  "name_or": null,
+  "lat": 19.355938,
+  "lng": 84.988017,
   "emergency": "yes",
   "operator_type": "government",
-  "beds": null
+  "beds": null,
+  "phone": "+91 108"
  },
  {
   "osm_id": "way/525078153",
   "kind": "clinic",
   "name": "Niramaya ENT Clinic",
+  "name_or": null,
   "lat": 19.311173,
   "lng": 84.80398,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "way/961378366",
   "kind": "police",
   "name": "Police Station",
-  "lat": 19.886043,
-  "lng": 84.637257,
+  "name_or": null,
+  "lat": 19.88603,
+  "lng": 84.637254,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  },
  {
   "osm_id": "way/1512680528",
   "kind": "police",
   "name": "Odisha Special Armed Police (OSAP) 8th Batallion",
-  "lat": 19.380509,
-  "lng": 85.026199,
+  "name_or": null,
+  "lat": 19.380057,
+  "lng": 85.026577,
   "emergency": null,
   "operator_type": null,
-  "beds": null
+  "beds": null,
+  "phone": null
  }
 ]

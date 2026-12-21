@@ -10,6 +10,7 @@ import {
   type HospitalCandidate,
   type TriageResult,
 } from "@pranrekha/shared";
+import { agenciesAgent, notifyFamily } from "./agencies";
 import { sql } from "./db";
 import { env } from "./env";
 import { matrix, snap } from "./geo";
@@ -74,6 +75,8 @@ async function coordinate(id: string): Promise<void> {
     dispatchAgent(inc, t),
     hospitalAgent(inc, t),
     documentationAgent(inc, t),
+    agenciesAgent(inc, t),
+    notifyFamily(inc),
   ]);
 }
 

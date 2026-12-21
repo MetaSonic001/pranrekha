@@ -498,3 +498,45 @@ def corridors(_: dict | None = None):
 @app.post("/segments")
 def segments(req: CoverageReq):
     return coverage(req)
+
+
+_PLACES: list[dict] | None = None
+
+
+def _places() -> list[dict]:
+    global _PLACES
+    if _PLACES is None:
+        p = DATA / "osm_places.json"
+        _PLACES = [x for x in json.loads(p.read_text(encoding="utf8")) if x.get("kind") in ("city", "town", "village", "suburb")] if p.exists() else []
+    return _PLACES
+
+
+class BlackspotReq(BaseModel):
+    cell_km: float = Field(1.5, ge=0.3, le=10)
+    top: int = Field(15, ge=1, le=100)
+
+
+@app.post("/blackspots")
+def blackspots(req: BlackspotReq | None = None):
+    """Crash clusters on a ~cell_km grid over the SYNTHETIC crash history (818 points calibrated to
+    Ganjam's 2024 district total, weighted to the NH/SH corridors). Replace with iRAD/eDAR records in a pilot."""
+    req = req or BlackspotReq()
+    pts = demand_points()
+    d = req.cell_km / 111.0
+    cells: dict[tuple[int, int], list[dict]] = {}
+    for p in pts:
+        cells.setdefault((int(p["lat"] / d), int(p["lng"] / d)), []).append(p)
+    ranked = sorted(cells.values(), key=len, reverse=True)[: req.top]
+    out = []
+    for grp in ranked:
+        lat = sum(p["lat"] for p in grp) / len(grp)
+        lng = sum(p["lng"] for p in grp) / len(grp)
+        near = min(_places(), key=lambda x: haversine_km(lat, lng, x["lat"], x["lng"]), default=None)
+        out.append({
+            "lat": round(lat, 5), "lng": round(lng, 5), "crashes": len(grp),
+            "share_pct": round(100 * len(grp) / max(1, len(pts)), 1),
+            "near": near["name"] if near else None,
+            "near_km": round(haversine_km(lat, lng, near["lat"], near["lng"]), 1) if near else None,
+        })
+    return {"cells": out, "total": len(pts), "cell_km": req.cell_km, "synthetic": True,
+            "basis": "Synthetic, calibrated to 818 crashes (Ganjam 2024, OrissaPOST 12 Feb 2025); corridor-weighted"}

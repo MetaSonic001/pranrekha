@@ -1,0 +1,7040 @@
+[
+ {
+  "name": "Ichchapuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "town",
+  "lat": 19.112704,
+  "lng": 84.688719,
+  "osm_id": "node/245669071"
+ },
+ {
+  "name": "Sonapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.113692,
+  "lng": 84.776054,
+  "osm_id": "node/245673049"
+ },
+ {
+  "name": "Ramagiri Udayagiri",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.160597,
+  "lng": 84.14253,
+  "osm_id": "node/245677157"
+ },
+ {
+  "name": "Bajrakot",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.526457,
+  "lng": 85.22284,
+  "osm_id": "node/245684455"
+ },
+ {
+  "name": "Asika",
+  "name_or": null,
+  "name_hi": "आसिका",
+  "kind": "town",
+  "lat": 19.606087,
+  "lng": 84.672452,
+  "osm_id": "node/245684980"
+ },
+ {
+  "name": "Kodala",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.624477,
+  "lng": 84.93849,
+  "osm_id": "node/245685093"
+ },
+ {
+  "name": "Rambha",
+  "name_or": "ରମ୍ଭା",
+  "name_hi": "रंभा",
+  "kind": "town",
+  "lat": 19.516175,
+  "lng": 85.089437,
+  "osm_id": "node/570579652"
+ },
+ {
+  "name": "Ganjam",
+  "name_or": null,
+  "name_hi": "गंजाम",
+  "kind": "town",
+  "lat": 19.38839,
+  "lng": 85.049679,
+  "osm_id": "node/984080146"
+ },
+ {
+  "name": "Khallikot",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.6086,
+  "lng": 85.086452,
+  "osm_id": "node/999563364"
+ },
+ {
+  "name": "Malud",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.557931,
+  "lng": 85.241295,
+  "osm_id": "node/999834210"
+ },
+ {
+  "name": "Banpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.779589,
+  "lng": 85.169042,
+  "osm_id": "node/1052043052"
+ },
+ {
+  "name": "Brahmapur",
+  "name_or": "ବ୍ରହ୍ମପୁର",
+  "name_hi": "ब्रह्मपुर",
+  "kind": "city",
+  "lat": 19.309813,
+  "lng": 84.797156,
+  "osm_id": "node/1680780849"
+ },
+ {
+  "name": "Golantara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.219864,
+  "lng": 84.749917,
+  "osm_id": "node/1685890247"
+ },
+ {
+  "name": "Girisola",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.16296,
+  "lng": 84.711454,
+  "osm_id": "node/1685890251"
+ },
+ {
+  "name": "Kanisi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.243489,
+  "lng": 84.766857,
+  "osm_id": "node/1685890258"
+ },
+ {
+  "name": "Khajuria",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.282816,
+  "lng": 84.80757,
+  "osm_id": "node/1686653472"
+ },
+ {
+  "name": "Ambapua",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.317216,
+  "lng": 84.847324,
+  "osm_id": "node/1686653476"
+ },
+ {
+  "name": "Jaugada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "locality",
+  "lat": 19.522593,
+  "lng": 84.830902,
+  "osm_id": "node/1777910417"
+ },
+ {
+  "name": "Nuagaon",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.520471,
+  "lng": 84.823699,
+  "osm_id": "node/1777910418"
+ },
+ {
+  "name": "Bhanjanagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "town",
+  "lat": 19.924712,
+  "lng": 84.58101,
+  "osm_id": "node/2274054477"
+ },
+ {
+  "name": "G. Udayagiri",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 20.122007,
+  "lng": 84.370052,
+  "osm_id": "node/2274054482"
+ },
+ {
+  "name": "Gopalpur",
+  "name_or": null,
+  "name_hi": "गोपालपुर",
+  "kind": "town",
+  "lat": 19.259888,
+  "lng": 84.905166,
+  "osm_id": "node/2274054487"
+ },
+ {
+  "name": "Kalinga",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 20.165932,
+  "lng": 84.41196,
+  "osm_id": "node/2274054494"
+ },
+ {
+  "name": "Sorada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.760178,
+  "lng": 84.431759,
+  "osm_id": "node/2274058866"
+ },
+ {
+  "name": "Nayagarh",
+  "name_or": null,
+  "name_hi": "नयगढ़",
+  "kind": "town",
+  "lat": 20.12728,
+  "lng": 85.104406,
+  "osm_id": "node/2275459369"
+ },
+ {
+  "name": "Langaleswar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.663349,
+  "lng": 85.160665,
+  "osm_id": "node/2278286462"
+ },
+ {
+  "name": "Humma",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.429626,
+  "lng": 85.07447,
+  "osm_id": "node/2278300240"
+ },
+ {
+  "name": "Raikia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 20.060565,
+  "lng": 84.23043,
+  "osm_id": "node/2378988128"
+ },
+ {
+  "name": "Jagannath Prasad",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.967647,
+  "lng": 84.775533,
+  "osm_id": "node/2379052923"
+ },
+ {
+  "name": "Tarasingi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 20.091707,
+  "lng": 84.684941,
+  "osm_id": "node/2379324594"
+ },
+ {
+  "name": "Tilisingi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 20.02031,
+  "lng": 84.631085,
+  "osm_id": "node/2379324601"
+ },
+ {
+  "name": "Ballipadar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.737353,
+  "lng": 84.707793,
+  "osm_id": "node/2380912591"
+ },
+ {
+  "name": "Kabisuryanagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.587135,
+  "lng": 84.750683,
+  "osm_id": "node/2380912599"
+ },
+ {
+  "name": "Karasingi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.940686,
+  "lng": 84.911072,
+  "osm_id": "node/2380912606"
+ },
+ {
+  "name": "Orhagan",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 20.014651,
+  "lng": 84.98137,
+  "osm_id": "node/2381009204"
+ },
+ {
+  "name": "Digapahandi",
+  "name_or": null,
+  "name_hi": "दिगपहंडी",
+  "kind": "town",
+  "lat": 19.373137,
+  "lng": 84.571973,
+  "osm_id": "node/2404730983"
+ },
+ {
+  "name": "Mohana",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.442091,
+  "lng": 84.262756,
+  "osm_id": "node/2404730984"
+ },
+ {
+  "name": "Purushotampur",
+  "name_or": "ପୁରୁଷୋତ୍ତମପୁର",
+  "name_hi": null,
+  "kind": "suburb",
+  "lat": 19.520007,
+  "lng": 84.885505,
+  "osm_id": "node/2408598731"
+ },
+ {
+  "name": "Jagannathpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.322073,
+  "lng": 84.871224,
+  "osm_id": "node/2408656746"
+ },
+ {
+  "name": "Gajapati Square",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "locality",
+  "lat": 19.315347,
+  "lng": 84.786091,
+  "osm_id": "node/2447829359"
+ },
+ {
+  "name": "Gandhi Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.308028,
+  "lng": 84.788706,
+  "osm_id": "node/2447829360"
+ },
+ {
+  "name": "Badagarh",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "town",
+  "lat": 19.644943,
+  "lng": 84.407623,
+  "osm_id": "node/2457876021"
+ },
+ {
+  "name": "Hinjilicut",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "town",
+  "lat": 19.485655,
+  "lng": 84.744269,
+  "osm_id": "node/2457876025"
+ },
+ {
+  "name": "Nandika",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.476801,
+  "lng": 84.814356,
+  "osm_id": "node/2457876029"
+ },
+ {
+  "name": "Seragarh",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "town",
+  "lat": 19.512988,
+  "lng": 84.603937,
+  "osm_id": "node/2457876034"
+ },
+ {
+  "name": "Tanganapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.372504,
+  "lng": 84.878301,
+  "osm_id": "node/2457876037"
+ },
+ {
+  "name": "Ranajhali",
+  "name_or": "ରଣଝାଳି",
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.499061,
+  "lng": 84.869192,
+  "osm_id": "node/2457876040"
+ },
+ {
+  "name": "Dharma Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "suburb",
+  "lat": 19.310218,
+  "lng": 84.78432,
+  "osm_id": "node/2458241921"
+ },
+ {
+  "name": "Golia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.775855,
+  "lng": 84.822064,
+  "osm_id": "node/2458797634"
+ },
+ {
+  "name": "Chikiti",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "town",
+  "lat": 19.201431,
+  "lng": 84.614825,
+  "osm_id": "node/2459009297"
+ },
+ {
+  "name": "Palaspur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.440976,
+  "lng": 84.577037,
+  "osm_id": "node/2459129868"
+ },
+ {
+  "name": "Prem Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.30945,
+  "lng": 84.781134,
+  "osm_id": "node/2460606578"
+ },
+ {
+  "name": "Chudialanji",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.114685,
+  "lng": 84.583647,
+  "osm_id": "node/2465636766"
+ },
+ {
+  "name": "Antoi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.328071,
+  "lng": 84.727119,
+  "osm_id": "node/2465726674"
+ },
+ {
+  "name": "Housing Board Colony",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.306641,
+  "lng": 84.779801,
+  "osm_id": "node/2470729906"
+ },
+ {
+  "name": "Khallingi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.445688,
+  "lng": 84.650406,
+  "osm_id": "node/2476239732"
+ },
+ {
+  "name": "Bajipalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.360293,
+  "lng": 84.6182,
+  "osm_id": "node/2477661230"
+ },
+ {
+  "name": "Badadumula",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.301796,
+  "lng": 84.589377,
+  "osm_id": "node/2477661231"
+ },
+ {
+  "name": "Basudebpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.354567,
+  "lng": 84.629301,
+  "osm_id": "node/2477661232"
+ },
+ {
+  "name": "Gokarnapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.370262,
+  "lng": 84.616565,
+  "osm_id": "node/2477661233"
+ },
+ {
+  "name": "Karapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.281708,
+  "lng": 84.5644,
+  "osm_id": "node/2477661234"
+ },
+ {
+  "name": "Buribadha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.354999,
+  "lng": 84.715798,
+  "osm_id": "node/2484760054"
+ },
+ {
+  "name": "Kumbhajhari",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.353435,
+  "lng": 84.701898,
+  "osm_id": "node/2484760058"
+ },
+ {
+  "name": "Ayodhya Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.306803,
+  "lng": 84.816484,
+  "osm_id": "node/2532369153"
+ },
+ {
+  "name": "Gajapati Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.3089,
+  "lng": 84.818879,
+  "osm_id": "node/2532369155"
+ },
+ {
+  "name": "Karapalli",
+  "name_or": "କରାପଲ୍ଲୀ",
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.283733,
+  "lng": 84.879677,
+  "osm_id": "node/2532369157"
+ },
+ {
+  "name": "Mandiapalli",
+  "name_or": "ମାଣ୍ଡିଆପଲ୍ଲୀ",
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.313709,
+  "lng": 84.874881,
+  "osm_id": "node/2532369160"
+ },
+ {
+  "name": "Raghunathpur",
+  "name_or": "ରଘୁନାଥପୁର",
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.330887,
+  "lng": 84.880962,
+  "osm_id": "node/2532369161"
+ },
+ {
+  "name": "Rangeilunda",
+  "name_or": "ରଙ୍ଗେଇ ଲୁଣ୍ଡା",
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.293069,
+  "lng": 84.881793,
+  "osm_id": "node/2532369162"
+ },
+ {
+  "name": "Babanpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.626055,
+  "lng": 84.684909,
+  "osm_id": "node/2639597825"
+ },
+ {
+  "name": "Burupada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.493199,
+  "lng": 84.715399,
+  "osm_id": "node/2639597826"
+ },
+ {
+  "name": "Cheramaria",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.562546,
+  "lng": 84.692583,
+  "osm_id": "node/2639597827"
+ },
+ {
+  "name": "Kalasandhapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.600734,
+  "lng": 84.667562,
+  "osm_id": "node/2639597828"
+ },
+ {
+  "name": "Khadabhaga",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.56786,
+  "lng": 84.678713,
+  "osm_id": "node/2639597829"
+ },
+ {
+  "name": "Kukudakhandi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.3924,
+  "lng": 84.753654,
+  "osm_id": "node/2639597830"
+ },
+ {
+  "name": "Mukundapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.608728,
+  "lng": 84.674968,
+  "osm_id": "node/2639597831"
+ },
+ {
+  "name": "Nalabanta",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.579629,
+  "lng": 84.668258,
+  "osm_id": "node/2639597832"
+ },
+ {
+  "name": "Nuagam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.616931,
+  "lng": 84.68661,
+  "osm_id": "node/2639597833"
+ },
+ {
+  "name": "Pataliguda",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.589514,
+  "lng": 84.669411,
+  "osm_id": "node/2639597834"
+ },
+ {
+  "name": "Ramachandrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.522021,
+  "lng": 84.713091,
+  "osm_id": "node/2639597835"
+ },
+ {
+  "name": "Samarjhola",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.422056,
+  "lng": 84.75358,
+  "osm_id": "node/2639597836"
+ },
+ {
+  "name": "Paburia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 20.166919,
+  "lng": 84.255311,
+  "osm_id": "node/2641871293"
+ },
+ {
+  "name": "Gallery",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 20.09152,
+  "lng": 84.569188,
+  "osm_id": "node/2643403551"
+ },
+ {
+  "name": "Mujagada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 20.020946,
+  "lng": 84.515685,
+  "osm_id": "node/2643403552"
+ },
+ {
+  "name": "Budhamba",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.621564,
+  "lng": 84.862907,
+  "osm_id": "node/2643424103"
+ },
+ {
+  "name": "Buguda",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "town",
+  "lat": 19.812946,
+  "lng": 84.789743,
+  "osm_id": "node/2643424106"
+ },
+ {
+  "name": "Dharakot",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.641558,
+  "lng": 84.579658,
+  "osm_id": "node/2643491649"
+ },
+ {
+  "name": "Janibilli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.665196,
+  "lng": 84.563226,
+  "osm_id": "node/2643491650"
+ },
+ {
+  "name": "Hatiota",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.683968,
+  "lng": 84.775532,
+  "osm_id": "node/2643564266"
+ },
+ {
+  "name": "Subalaya",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.662795,
+  "lng": 84.740164,
+  "osm_id": "node/2643657753"
+ },
+ {
+  "name": "Baragan",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.602811,
+  "lng": 84.681584,
+  "osm_id": "node/2643835570"
+ },
+ {
+  "name": "Bhetasingi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.533793,
+  "lng": 84.745012,
+  "osm_id": "node/2643835572"
+ },
+ {
+  "name": "Polasara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "town",
+  "lat": 19.697547,
+  "lng": 84.817361,
+  "osm_id": "node/2643977521"
+ },
+ {
+  "name": "Dhanaghar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.190752,
+  "lng": 84.619911,
+  "osm_id": "node/2645047736"
+ },
+ {
+  "name": "Mandarada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.142186,
+  "lng": 84.435995,
+  "osm_id": "node/2645047738"
+ },
+ {
+  "name": "Surangi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.160421,
+  "lng": 84.526616,
+  "osm_id": "node/2645047739"
+ },
+ {
+  "name": "Balipada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.379626,
+  "lng": 84.694789,
+  "osm_id": "node/2645060328"
+ },
+ {
+  "name": "Goutami",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.406746,
+  "lng": 84.644774,
+  "osm_id": "node/2645060329"
+ },
+ {
+  "name": "Sidheswar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.38489,
+  "lng": 84.645191,
+  "osm_id": "node/2645060330"
+ },
+ {
+  "name": "Dekhali",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.289677,
+  "lng": 84.549197,
+  "osm_id": "node/2645182228"
+ },
+ {
+  "name": "Ralabha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.472928,
+  "lng": 84.801306,
+  "osm_id": "node/2645771931"
+ },
+ {
+  "name": "Sapuapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.437454,
+  "lng": 84.785663,
+  "osm_id": "node/2645771934"
+ },
+ {
+  "name": "Sasan Ambagam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.456432,
+  "lng": 84.78946,
+  "osm_id": "node/2645771937"
+ },
+ {
+  "name": "Dengadi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.46384,
+  "lng": 84.635297,
+  "osm_id": "node/2648967330"
+ },
+ {
+  "name": "Gothagam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.47878,
+  "lng": 84.70042,
+  "osm_id": "node/2648967331"
+ },
+ {
+  "name": "Konkarada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.464038,
+  "lng": 84.663016,
+  "osm_id": "node/2648967332"
+ },
+ {
+  "name": "Paikajaganathpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.47764,
+  "lng": 84.599916,
+  "osm_id": "node/2648967333"
+ },
+ {
+  "name": "Thuruburai",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.474715,
+  "lng": 84.69089,
+  "osm_id": "node/2648967334"
+ },
+ {
+  "name": "Khariaguda",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.179115,
+  "lng": 84.462804,
+  "osm_id": "node/2649322029"
+ },
+ {
+  "name": "Patapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.449035,
+  "lng": 84.593924,
+  "osm_id": "node/2649362967"
+ },
+ {
+  "name": "Jharipadar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.315238,
+  "lng": 84.598381,
+  "osm_id": "node/2649964895"
+ },
+ {
+  "name": "Turubudi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.330972,
+  "lng": 84.608753,
+  "osm_id": "node/2649964896"
+ },
+ {
+  "name": "Saranai",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.739426,
+  "lng": 85.179443,
+  "osm_id": "node/2934173606"
+ },
+ {
+  "name": "Chedapadar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.725797,
+  "lng": 85.19483,
+  "osm_id": "node/2935195075"
+ },
+ {
+  "name": "Balugaon",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "town",
+  "lat": 19.749225,
+  "lng": 85.206394,
+  "osm_id": "node/2935254868"
+ },
+ {
+  "name": "Agastinuagam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.370444,
+  "lng": 85.033807,
+  "osm_id": "node/2954607822"
+ },
+ {
+  "name": "Bhejiput",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.648086,
+  "lng": 85.148191,
+  "osm_id": "node/2954607824"
+ },
+ {
+  "name": "Chamakhandi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.338382,
+  "lng": 84.931254,
+  "osm_id": "node/2954607826"
+ },
+ {
+  "name": "Kesapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.620171,
+  "lng": 85.122492,
+  "osm_id": "node/2954607830"
+ },
+ {
+  "name": "Palur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "town",
+  "lat": 19.448794,
+  "lng": 85.07971,
+  "osm_id": "node/2954607832"
+ },
+ {
+  "name": "Govindpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.345108,
+  "lng": 84.900038,
+  "osm_id": "node/2960593153"
+ },
+ {
+  "name": "Mayapatana",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.337361,
+  "lng": 84.947649,
+  "osm_id": "node/2960593157"
+ },
+ {
+  "name": "Mayurapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.405231,
+  "lng": 85.070918,
+  "osm_id": "node/2960593158"
+ },
+ {
+  "name": "Puintola",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.392326,
+  "lng": 85.063361,
+  "osm_id": "node/2960593160"
+ },
+ {
+  "name": "Subalaya",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.460175,
+  "lng": 85.08589,
+  "osm_id": "node/2960593162"
+ },
+ {
+  "name": "Damodarpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.386626,
+  "lng": 85.040213,
+  "osm_id": "node/2962296457"
+ },
+ {
+  "name": "Humbar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.36973,
+  "lng": 85.002682,
+  "osm_id": "node/2962296458"
+ },
+ {
+  "name": "Podapadar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.374186,
+  "lng": 85.013189,
+  "osm_id": "node/2962296459"
+ },
+ {
+  "name": "Ambagada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.33444,
+  "lng": 84.756477,
+  "osm_id": "node/2962597023"
+ },
+ {
+  "name": "Ankushpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.364469,
+  "lng": 84.756966,
+  "osm_id": "node/2962597024"
+ },
+ {
+  "name": "Balajipalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.370443,
+  "lng": 84.856657,
+  "osm_id": "node/2962597025"
+ },
+ {
+  "name": "Bira Krishna Chandrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.376059,
+  "lng": 84.802808,
+  "osm_id": "node/2962597026"
+ },
+ {
+  "name": "Borigam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.358033,
+  "lng": 84.805702,
+  "osm_id": "node/2962597027"
+ },
+ {
+  "name": "Dakhinapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.345647,
+  "lng": 84.748973,
+  "osm_id": "node/2962597028"
+ },
+ {
+  "name": "Gunthabandha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.338334,
+  "lng": 84.750967,
+  "osm_id": "node/2962597029"
+ },
+ {
+  "name": "Gurunthi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.367799,
+  "lng": 84.834812,
+  "osm_id": "node/2962597030"
+ },
+ {
+  "name": "Hugulapata",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.382122,
+  "lng": 84.847156,
+  "osm_id": "node/2962597031"
+ },
+ {
+  "name": "Jagadalpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.342872,
+  "lng": 84.787065,
+  "osm_id": "node/2962597032"
+ },
+ {
+  "name": "Jhadankuli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.34582,
+  "lng": 84.834886,
+  "osm_id": "node/2962598833"
+ },
+ {
+  "name": "Jogiapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.350165,
+  "lng": 84.820422,
+  "osm_id": "node/2962598834"
+ },
+ {
+  "name": "Krupasindhupur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.359942,
+  "lng": 84.778843,
+  "osm_id": "node/2962598835"
+ },
+ {
+  "name": "Lanjia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.354096,
+  "lng": 84.742135,
+  "osm_id": "node/2962598836"
+ },
+ {
+  "name": "Lathi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.302,
+  "lng": 84.758087,
+  "osm_id": "node/2962598837"
+ },
+ {
+  "name": "Lochapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "suburb",
+  "lat": 19.331014,
+  "lng": 84.805432,
+  "osm_id": "node/2962598838"
+ },
+ {
+  "name": "Masiakhala",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.369484,
+  "lng": 84.782948,
+  "osm_id": "node/2962598839"
+ },
+ {
+  "name": "Nimakhandi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.34099,
+  "lng": 84.795879,
+  "osm_id": "node/2962598840"
+ },
+ {
+  "name": "Padripalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.371268,
+  "lng": 84.726602,
+  "osm_id": "node/2962598841"
+ },
+ {
+  "name": "Pratap Krushna Chandrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.367601,
+  "lng": 84.792978,
+  "osm_id": "node/2962598842"
+ },
+ {
+  "name": "Raijhola",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.367406,
+  "lng": 84.750357,
+  "osm_id": "node/2962598843"
+ },
+ {
+  "name": "Ramachandrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.391022,
+  "lng": 84.77257,
+  "osm_id": "node/2962598844"
+ },
+ {
+  "name": "Ratnapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.352589,
+  "lng": 84.769057,
+  "osm_id": "node/2962598845"
+ },
+ {
+  "name": "Sukunda",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.311496,
+  "lng": 84.751376,
+  "osm_id": "node/2962598846"
+ },
+ {
+  "name": "Bisharpatna",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.776292,
+  "lng": 85.173991,
+  "osm_id": "node/3327212940"
+ },
+ {
+  "name": "Nandapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.765252,
+  "lng": 85.179751,
+  "osm_id": "node/3327264799"
+ },
+ {
+  "name": "Gopinathpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.75751,
+  "lng": 85.197379,
+  "osm_id": "node/3327264864"
+ },
+ {
+  "name": "Uttarayani Bazaar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.751936,
+  "lng": 85.208451,
+  "osm_id": "node/3327277930"
+ },
+ {
+  "name": "Ashok Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.751139,
+  "lng": 85.205134,
+  "osm_id": "node/3327277931"
+ },
+ {
+  "name": "Belapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.747574,
+  "lng": 85.187572,
+  "osm_id": "node/3327277932"
+ },
+ {
+  "name": "Umakantapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.743078,
+  "lng": 85.201572,
+  "osm_id": "node/3327277933"
+ },
+ {
+  "name": "Nimikheta",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.740672,
+  "lng": 85.191055,
+  "osm_id": "node/3327277940"
+ },
+ {
+  "name": "Saralpadhar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.756101,
+  "lng": 85.209064,
+  "osm_id": "node/3327282606"
+ },
+ {
+  "name": "Mathapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.758308,
+  "lng": 85.230982,
+  "osm_id": "node/3329673207"
+ },
+ {
+  "name": "Paikakushadiha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.788218,
+  "lng": 85.226568,
+  "osm_id": "node/3329673940"
+ },
+ {
+  "name": "Bidharpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.728215,
+  "lng": 85.202399,
+  "osm_id": "node/3329699545"
+ },
+ {
+  "name": "Chandraput",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.732605,
+  "lng": 85.200342,
+  "osm_id": "node/3329699546"
+ },
+ {
+  "name": "Chasangara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.738522,
+  "lng": 85.162213,
+  "osm_id": "node/3329792330"
+ },
+ {
+  "name": "Gauda Ankula",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.731541,
+  "lng": 85.169467,
+  "osm_id": "node/3329792331"
+ },
+ {
+  "name": "Rajapalla",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.737446,
+  "lng": 85.157139,
+  "osm_id": "node/3329792332"
+ },
+ {
+  "name": "Barkul",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.71407,
+  "lng": 85.188136,
+  "osm_id": "node/3329896155"
+ },
+ {
+  "name": "Badakhandi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.421829,
+  "lng": 84.73621,
+  "osm_id": "node/3613137020"
+ },
+ {
+  "name": "Bahadur Pentho",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.167589,
+  "lng": 84.765669,
+  "osm_id": "node/3708062737"
+ },
+ {
+  "name": "Adaba",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.486649,
+  "lng": 84.164363,
+  "osm_id": "node/3772221126"
+ },
+ {
+  "name": "Ramagiri",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.086722,
+  "lng": 84.290065,
+  "osm_id": "node/3775423547"
+ },
+ {
+  "name": "Sorala",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.13051,
+  "lng": 84.75079,
+  "osm_id": "node/3987085218"
+ },
+ {
+  "name": "Kanchuru",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.421431,
+  "lng": 84.771995,
+  "osm_id": "node/4144050421"
+ },
+ {
+  "name": "Chhatrapur",
+  "name_or": "ଛତ୍ରପୁର",
+  "name_hi": "छत्रपुर",
+  "kind": "town",
+  "lat": 19.356161,
+  "lng": 84.981237,
+  "osm_id": "node/4416094104"
+ },
+ {
+  "name": "Taptapani",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.484964,
+  "lng": 84.393268,
+  "osm_id": "node/4538380797"
+ },
+ {
+  "name": "Itamati",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 20.137443,
+  "lng": 85.151489,
+  "osm_id": "node/4778848550"
+ },
+ {
+  "name": "Avadbalaram Puram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.064217,
+  "lng": 84.661921,
+  "osm_id": "node/5408906118"
+ },
+ {
+  "name": "Gudipadar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.067649,
+  "lng": 84.640834,
+  "osm_id": "node/5408906119"
+ },
+ {
+  "name": "Komalalayaputtugu",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.059623,
+  "lng": 84.66252,
+  "osm_id": "node/5408906821"
+ },
+ {
+  "name": "Turhukopenta",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.069686,
+  "lng": 84.6661,
+  "osm_id": "node/5408906822"
+ },
+ {
+  "name": "Innispeta",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.070697,
+  "lng": 84.666228,
+  "osm_id": "node/5408906823"
+ },
+ {
+  "name": "Kotta Khojiria",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.060453,
+  "lng": 84.646719,
+  "osm_id": "node/5408906824"
+ },
+ {
+  "name": "Karapadu",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.05436,
+  "lng": 84.631481,
+  "osm_id": "node/5408906825"
+ },
+ {
+  "name": "Dharmapuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.066982,
+  "lng": 84.679947,
+  "osm_id": "node/5408906826"
+ },
+ {
+  "name": "Bhurjapadu",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.057376,
+  "lng": 84.727231,
+  "osm_id": "node/5408906827"
+ },
+ {
+  "name": "Nailaputtugu",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.054607,
+  "lng": 84.709166,
+  "osm_id": "node/5408906829"
+ },
+ {
+  "name": "Singuru",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.053441,
+  "lng": 84.724049,
+  "osm_id": "node/5408906830"
+ },
+ {
+  "name": "Injigiri",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.051105,
+  "lng": 84.674055,
+  "osm_id": "node/5408906831"
+ },
+ {
+  "name": "Tippanaputtugu",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.055459,
+  "lng": 84.700845,
+  "osm_id": "node/5408906832"
+ },
+ {
+  "name": "Kotari",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.068386,
+  "lng": 84.695402,
+  "osm_id": "node/5408906833"
+ },
+ {
+  "name": "Edupuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.066731,
+  "lng": 84.702669,
+  "osm_id": "node/5408906834"
+ },
+ {
+  "name": "Sanyasiputtugu",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.058058,
+  "lng": 84.715646,
+  "osm_id": "node/5408906835"
+ },
+ {
+  "name": "Purnatakam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.069873,
+  "lng": 84.690832,
+  "osm_id": "node/5408906836"
+ },
+ {
+  "name": "Kesapuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.061723,
+  "lng": 84.712392,
+  "osm_id": "node/5408906837"
+ },
+ {
+  "name": "Masakhapuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.095349,
+  "lng": 84.653532,
+  "osm_id": "node/5408906838"
+ },
+ {
+  "name": "Loddaputti",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.086108,
+  "lng": 84.666912,
+  "osm_id": "node/5408906839"
+ },
+ {
+  "name": "Ayyavaripeta",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.082306,
+  "lng": 84.666985,
+  "osm_id": "node/5408906840"
+ },
+ {
+  "name": "Arakabhadra",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.104371,
+  "lng": 84.615033,
+  "osm_id": "node/5408906841"
+ },
+ {
+  "name": "B Nuagam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.087653,
+  "lng": 84.64066,
+  "osm_id": "node/5408906842"
+ },
+ {
+  "name": "Jayapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.085486,
+  "lng": 84.635257,
+  "osm_id": "node/5408906843"
+ },
+ {
+  "name": "Takkala Berhampuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.087875,
+  "lng": 84.634679,
+  "osm_id": "node/5408906844"
+ },
+ {
+  "name": "Saradapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.090898,
+  "lng": 84.660837,
+  "osm_id": "node/5408906845"
+ },
+ {
+  "name": "Bhirlangi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.100236,
+  "lng": 84.62818,
+  "osm_id": "node/5408906846"
+ },
+ {
+  "name": "Thoturu",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.097441,
+  "lng": 84.637024,
+  "osm_id": "node/5408906847"
+ },
+ {
+  "name": "Sharadapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.089981,
+  "lng": 84.645616,
+  "osm_id": "node/5408906848"
+ },
+ {
+  "name": "Telukunchi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.116714,
+  "lng": 84.651011,
+  "osm_id": "node/5408906850"
+ },
+ {
+  "name": "Deppuru",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.143002,
+  "lng": 84.679528,
+  "osm_id": "node/5408906851"
+ },
+ {
+  "name": "Rerhi Summandi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.142043,
+  "lng": 84.708637,
+  "osm_id": "node/5408906852"
+ },
+ {
+  "name": "Sana Lakshmipuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.062984,
+  "lng": 84.747391,
+  "osm_id": "node/5408906853"
+ },
+ {
+  "name": "Mandapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.126672,
+  "lng": 84.671724,
+  "osm_id": "node/5408906854"
+ },
+ {
+  "name": "Haripuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.115361,
+  "lng": 84.631168,
+  "osm_id": "node/5408906855"
+ },
+ {
+  "name": "Ammasahebpentha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.140979,
+  "lng": 84.698478,
+  "osm_id": "node/5408906856"
+ },
+ {
+  "name": "Kedaripuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.155102,
+  "lng": 84.688835,
+  "osm_id": "node/5408906857"
+ },
+ {
+  "name": "Buddepupeta",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.122878,
+  "lng": 84.665006,
+  "osm_id": "node/5408906858"
+ },
+ {
+  "name": "Bennugam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.153689,
+  "lng": 84.682193,
+  "osm_id": "node/5408906859"
+ },
+ {
+  "name": "Barkhali",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.125553,
+  "lng": 84.636731,
+  "osm_id": "node/5408906860"
+ },
+ {
+  "name": "Toturu",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.116546,
+  "lng": 84.67995,
+  "osm_id": "node/5408906861"
+ },
+ {
+  "name": "Donkuru",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.057816,
+  "lng": 84.745102,
+  "osm_id": "node/5408906862"
+ },
+ {
+  "name": "Koligam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.123232,
+  "lng": 84.614897,
+  "osm_id": "node/5408906863"
+ },
+ {
+  "name": "Boddavada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.131168,
+  "lng": 84.604155,
+  "osm_id": "node/5408906864"
+ },
+ {
+  "name": "Lakshmipuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.129492,
+  "lng": 84.669931,
+  "osm_id": "node/5408906865"
+ },
+ {
+  "name": "Balakrishna Puram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.138147,
+  "lng": 84.678462,
+  "osm_id": "node/5408906866"
+ },
+ {
+  "name": "Purushottampuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.15033,
+  "lng": 84.704373,
+  "osm_id": "node/5408906867"
+ },
+ {
+  "name": "Rattakanna",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.110476,
+  "lng": 84.668522,
+  "osm_id": "node/5408906868"
+ },
+ {
+  "name": "Pedda Lakshmipuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.077627,
+  "lng": 84.757083,
+  "osm_id": "node/5408906869"
+ },
+ {
+  "name": "Muchchindra",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.158983,
+  "lng": 84.677281,
+  "osm_id": "node/5408906870"
+ },
+ {
+  "name": "Gangadharapuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.065664,
+  "lng": 84.571623,
+  "osm_id": "node/5485165448"
+ },
+ {
+  "name": "Bhairipuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.050268,
+  "lng": 84.552216,
+  "osm_id": "node/5485165449"
+ },
+ {
+  "name": "Chinnapoleru",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.06452,
+  "lng": 84.580523,
+  "osm_id": "node/5485165450"
+ },
+ {
+  "name": "Ghati Mukundapuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.050853,
+  "lng": 84.543457,
+  "osm_id": "node/5485165451"
+ },
+ {
+  "name": "Poleru",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.056297,
+  "lng": 84.570968,
+  "osm_id": "node/5485165452"
+ },
+ {
+  "name": "Kojjiria",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.064134,
+  "lng": 84.641106,
+  "osm_id": "node/5485165470"
+ },
+ {
+  "name": "Sunadhara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.433856,
+  "lng": 84.916276,
+  "osm_id": "node/5601804192"
+ },
+ {
+  "name": "Kanheputia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.266146,
+  "lng": 84.716777,
+  "osm_id": "node/6295709108"
+ },
+ {
+  "name": "Mohuda",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.297313,
+  "lng": 84.741041,
+  "osm_id": "node/6295712745"
+ },
+ {
+  "name": "Kankia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.236092,
+  "lng": 84.69993,
+  "osm_id": "node/6295713324"
+ },
+ {
+  "name": "Narsinghapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.283427,
+  "lng": 84.724083,
+  "osm_id": "node/6295714985"
+ },
+ {
+  "name": "Kumarbegpalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.36438,
+  "lng": 84.996679,
+  "osm_id": "node/6403431882"
+ },
+ {
+  "name": "Nolia Nuagaon",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.354921,
+  "lng": 85.039041,
+  "osm_id": "node/6410964299"
+ },
+ {
+  "name": "jimi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.381129,
+  "lng": 85.026523,
+  "osm_id": "node/6410977397"
+ },
+ {
+  "name": "Shanti Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.365823,
+  "lng": 84.98292,
+  "osm_id": "node/6413250564"
+ },
+ {
+  "name": "Chikalakhandi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.380959,
+  "lng": 84.983755,
+  "osm_id": "node/6413336769"
+ },
+ {
+  "name": "Bipulingi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.402255,
+  "lng": 84.969202,
+  "osm_id": "node/6413336770"
+ },
+ {
+  "name": "Rajpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.396325,
+  "lng": 84.999836,
+  "osm_id": "node/6413338088"
+ },
+ {
+  "name": "GadhelePalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.385585,
+  "lng": 84.987293,
+  "osm_id": "node/6413338299"
+ },
+ {
+  "name": "Balasingapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.466093,
+  "lng": 84.984204,
+  "osm_id": "node/6413355160"
+ },
+ {
+  "name": "Umuridharmasharanapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.460742,
+  "lng": 84.976423,
+  "osm_id": "node/6413355161"
+ },
+ {
+  "name": "Santosh Pur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.466423,
+  "lng": 85.008589,
+  "osm_id": "node/6413355162"
+ },
+ {
+  "name": "Khandideuli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.485547,
+  "lng": 85.013087,
+  "osm_id": "node/6413355163"
+ },
+ {
+  "name": "Kakpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.488125,
+  "lng": 85.0507,
+  "osm_id": "node/6413355164"
+ },
+ {
+  "name": "Aliabad",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.402743,
+  "lng": 85.022435,
+  "osm_id": "node/6413355165"
+ },
+ {
+  "name": "Karapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.407651,
+  "lng": 85.019329,
+  "osm_id": "node/6413355166"
+ },
+ {
+  "name": "Aryapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.313613,
+  "lng": 84.971407,
+  "osm_id": "node/6413355194"
+ },
+ {
+  "name": "New Aryapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.32089,
+  "lng": 84.969481,
+  "osm_id": "node/6413386177"
+ },
+ {
+  "name": "Old Aryapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.318822,
+  "lng": 84.978447,
+  "osm_id": "node/6413386197"
+ },
+ {
+  "name": "Chandrapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.329663,
+  "lng": 84.949613,
+  "osm_id": "node/6415548675"
+ },
+ {
+  "name": "Chasa",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.32617,
+  "lng": 84.94957,
+  "osm_id": "node/6415548676"
+ },
+ {
+  "name": "Kanamana",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.323223,
+  "lng": 84.959986,
+  "osm_id": "node/6415548677"
+ },
+ {
+  "name": "Takiaya Berhampur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.335981,
+  "lng": 84.96653,
+  "osm_id": "node/6415548678"
+ },
+ {
+  "name": "Sindurapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.357814,
+  "lng": 84.946013,
+  "osm_id": "node/6415552548"
+ },
+ {
+  "name": "Brahamanipalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.36844,
+  "lng": 84.936406,
+  "osm_id": "node/6415552846"
+ },
+ {
+  "name": "Sri RamChandrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.333947,
+  "lng": 84.939931,
+  "osm_id": "node/6415552847"
+ },
+ {
+  "name": "I.R.E.L Housing Colony",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.325431,
+  "lng": 84.94267,
+  "osm_id": "node/6415552966"
+ },
+ {
+  "name": "Ghadaghadapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.350912,
+  "lng": 84.941885,
+  "osm_id": "node/6415552967"
+ },
+ {
+  "name": "Sriramapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.374417,
+  "lng": 84.942139,
+  "osm_id": "node/6415552968"
+ },
+ {
+  "name": "Mahaveer Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.36154,
+  "lng": 84.972161,
+  "osm_id": "node/6419370930"
+ },
+ {
+  "name": "Ramlaxmi Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.356672,
+  "lng": 84.971852,
+  "osm_id": "node/6419370931"
+ },
+ {
+  "name": "New Police line",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.360785,
+  "lng": 84.981099,
+  "osm_id": "node/6419370932"
+ },
+ {
+  "name": "RamaKrushna Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.364222,
+  "lng": 84.98491,
+  "osm_id": "node/6419370933"
+ },
+ {
+  "name": "Sahebjanapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.364927,
+  "lng": 84.991635,
+  "osm_id": "node/6419370934"
+ },
+ {
+  "name": "Aruguni",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.36216,
+  "lng": 84.987992,
+  "osm_id": "node/6419370935"
+ },
+ {
+  "name": "Rickapalli Squar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.359726,
+  "lng": 84.988879,
+  "osm_id": "node/6419370936"
+ },
+ {
+  "name": "Ram Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.358074,
+  "lng": 84.992491,
+  "osm_id": "node/6419370937"
+ },
+ {
+  "name": "Palia Chatrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.359246,
+  "lng": 84.999166,
+  "osm_id": "node/6419389573"
+ },
+ {
+  "name": "Bata Chatrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.345549,
+  "lng": 84.977,
+  "osm_id": "node/6419389574"
+ },
+ {
+  "name": "Puruna Chatrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.349461,
+  "lng": 84.976598,
+  "osm_id": "node/6419389575"
+ },
+ {
+  "name": "Tara Tarini",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.489871,
+  "lng": 84.90424,
+  "osm_id": "node/6423843119"
+ },
+ {
+  "name": "Sitalapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.365247,
+  "lng": 84.867307,
+  "osm_id": "node/6431295797"
+ },
+ {
+  "name": "Gokharakuda",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.394588,
+  "lng": 85.08199,
+  "osm_id": "node/6432145967"
+ },
+ {
+  "name": "Ramaguda",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.200458,
+  "lng": 84.630527,
+  "osm_id": "node/6687891888"
+ },
+ {
+  "name": "Banamali",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.225745,
+  "lng": 84.457004,
+  "osm_id": "node/6687899824"
+ },
+ {
+  "name": "Balibagad",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.365256,
+  "lng": 84.952349,
+  "osm_id": "node/6719074338"
+ },
+ {
+  "name": "Nuapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.372444,
+  "lng": 84.94438,
+  "osm_id": "node/6719074339"
+ },
+ {
+  "name": "Samiapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.376056,
+  "lng": 84.952834,
+  "osm_id": "node/6719074340"
+ },
+ {
+  "name": "Biripur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.39875,
+  "lng": 85.01586,
+  "osm_id": "node/6719084286"
+ },
+ {
+  "name": "kachra",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.407816,
+  "lng": 85.004056,
+  "osm_id": "node/6721264307"
+ },
+ {
+  "name": "Kalyanpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.400613,
+  "lng": 85.038876,
+  "osm_id": "node/6721264334"
+ },
+ {
+  "name": "Kainchapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.395566,
+  "lng": 85.037687,
+  "osm_id": "node/6721264335"
+ },
+ {
+  "name": "Sribanabatimal",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.417223,
+  "lng": 85.033398,
+  "osm_id": "node/6721264336"
+ },
+ {
+  "name": "Puruna Patna",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.375074,
+  "lng": 84.97881,
+  "osm_id": "node/6726366401"
+ },
+ {
+  "name": "RajanaPalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.3904,
+  "lng": 84.993567,
+  "osm_id": "node/6726366402"
+ },
+ {
+  "name": "Sarabhimapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.419764,
+  "lng": 84.985024,
+  "osm_id": "node/6726368116"
+ },
+ {
+  "name": "Hansapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.427357,
+  "lng": 84.997548,
+  "osm_id": "node/6726368226"
+ },
+ {
+  "name": "Gangapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.431348,
+  "lng": 84.98918,
+  "osm_id": "node/6726368227"
+ },
+ {
+  "name": "Nandapandapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.422133,
+  "lng": 84.969705,
+  "osm_id": "node/6726368228"
+ },
+ {
+  "name": "Badamadhapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.454624,
+  "lng": 84.958711,
+  "osm_id": "node/6726407062"
+ },
+ {
+  "name": "Krushna Chandra Nagaradiha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.36938,
+  "lng": 84.881371,
+  "osm_id": "node/6743496480"
+ },
+ {
+  "name": "New Nagaradiha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.365058,
+  "lng": 84.877498,
+  "osm_id": "node/6743496481"
+ },
+ {
+  "name": "Laxmipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.353265,
+  "lng": 84.886006,
+  "osm_id": "node/6743496482"
+ },
+ {
+  "name": "TATA COLONY",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.348528,
+  "lng": 84.864741,
+  "osm_id": "node/6745611966"
+ },
+ {
+  "name": "Sundarapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.398408,
+  "lng": 84.915092,
+  "osm_id": "node/6745636581"
+ },
+ {
+  "name": "Paitari",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.399481,
+  "lng": 84.909642,
+  "osm_id": "node/6745636582"
+ },
+ {
+  "name": "Nauli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.355711,
+  "lng": 84.90635,
+  "osm_id": "node/6745636583"
+ },
+ {
+  "name": "Karapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.361333,
+  "lng": 84.914849,
+  "osm_id": "node/6745636584"
+ },
+ {
+  "name": "Narasingapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.363307,
+  "lng": 84.922713,
+  "osm_id": "node/6745690285"
+ },
+ {
+  "name": "Banabulapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.348961,
+  "lng": 84.926038,
+  "osm_id": "node/6745690286"
+ },
+ {
+  "name": "Samantarapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.373546,
+  "lng": 84.927159,
+  "osm_id": "node/6745690287"
+ },
+ {
+  "name": "Bhikaripalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.374779,
+  "lng": 84.93564,
+  "osm_id": "node/6745690288"
+ },
+ {
+  "name": "Danai Berhampur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.387907,
+  "lng": 84.928896,
+  "osm_id": "node/6745690289"
+ },
+ {
+  "name": "Landabaunsa",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.391396,
+  "lng": 84.940758,
+  "osm_id": "node/6745690290"
+ },
+ {
+  "name": "Danai Berhampur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.397193,
+  "lng": 84.931362,
+  "osm_id": "node/6745690291"
+ },
+ {
+  "name": "Jharapokhari",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.387713,
+  "lng": 84.964183,
+  "osm_id": "node/6745690292"
+ },
+ {
+  "name": "Chatamundali",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.521488,
+  "lng": 84.853328,
+  "osm_id": "node/6754160178"
+ },
+ {
+  "name": "Kolasingi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.521488,
+  "lng": 84.863198,
+  "osm_id": "node/6754160179"
+ },
+ {
+  "name": "Bhutasarasingi",
+  "name_or": "ଭୁତସରସିଙ୍ଗି",
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.538233,
+  "lng": 84.861138,
+  "osm_id": "node/6754160180"
+ },
+ {
+  "name": "Dasiamaripalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.542944,
+  "lng": 84.84953,
+  "osm_id": "node/6754160181"
+ },
+ {
+  "name": "Badakharida",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.54984,
+  "lng": 84.835925,
+  "osm_id": "node/6754160182"
+ },
+ {
+  "name": "Bananai",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.555633,
+  "lng": 84.823601,
+  "osm_id": "node/6754160183"
+ },
+ {
+  "name": "Santararatnapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.56144,
+  "lng": 84.819036,
+  "osm_id": "node/6754160184"
+ },
+ {
+  "name": "Jarada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.549121,
+  "lng": 84.803123,
+  "osm_id": "node/6754164585"
+ },
+ {
+  "name": "Pandia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.513459,
+  "lng": 84.832664,
+  "osm_id": "node/6754164586"
+ },
+ {
+  "name": "Pandarakholli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.509045,
+  "lng": 84.841113,
+  "osm_id": "node/6754164746"
+ },
+ {
+  "name": "Panchamba",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.052935,
+  "lng": 84.479014,
+  "osm_id": "node/6759160215"
+ },
+ {
+  "name": "Raya",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.052899,
+  "lng": 84.493454,
+  "osm_id": "node/6759160251"
+ },
+ {
+  "name": "Narayanpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.05576,
+  "lng": 84.488952,
+  "osm_id": "node/6759160252"
+ },
+ {
+  "name": "Samantarapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.064941,
+  "lng": 84.484637,
+  "osm_id": "node/6759160253"
+ },
+ {
+  "name": "Damodarpalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.071808,
+  "lng": 84.495042,
+  "osm_id": "node/6759160254"
+ },
+ {
+  "name": "Rougan",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.073468,
+  "lng": 84.482321,
+  "osm_id": "node/6759160255"
+ },
+ {
+  "name": "Kandhagobindapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.071032,
+  "lng": 84.485366,
+  "osm_id": "node/6759160256"
+ },
+ {
+  "name": "Jaradagada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.076946,
+  "lng": 84.500963,
+  "osm_id": "node/6759160257"
+ },
+ {
+  "name": "Chadheigan",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.070626,
+  "lng": 84.50483,
+  "osm_id": "node/6759160258"
+ },
+ {
+  "name": "Subarnapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.08143,
+  "lng": 84.51445,
+  "osm_id": "node/6759160259"
+ },
+ {
+  "name": "Abhayapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.099453,
+  "lng": 84.526461,
+  "osm_id": "node/6759160260"
+ },
+ {
+  "name": "Mardarajpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.104184,
+  "lng": 84.531244,
+  "osm_id": "node/6759160261"
+ },
+ {
+  "name": "Burupada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.110521,
+  "lng": 84.539351,
+  "osm_id": "node/6759160262"
+ },
+ {
+  "name": "Haladiapadar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.117051,
+  "lng": 84.552669,
+  "osm_id": "node/6759160263"
+ },
+ {
+  "name": "Baranga",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.44341,
+  "lng": 84.965747,
+  "osm_id": "node/6763511679"
+ },
+ {
+  "name": "Venkataraipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.470785,
+  "lng": 84.883242,
+  "osm_id": "node/6763511756"
+ },
+ {
+  "name": "Dibyasingapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.425158,
+  "lng": 84.956606,
+  "osm_id": "node/6763528092"
+ },
+ {
+  "name": "Lokanathapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.407208,
+  "lng": 84.957346,
+  "osm_id": "node/6763537592"
+ },
+ {
+  "name": "Karatali",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.40482,
+  "lng": 84.959438,
+  "osm_id": "node/6763537593"
+ },
+ {
+  "name": "Angu",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.466981,
+  "lng": 84.923368,
+  "osm_id": "node/6763544699"
+ },
+ {
+  "name": "Hindula",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.483084,
+  "lng": 84.930749,
+  "osm_id": "node/6763544700"
+ },
+ {
+  "name": "Raipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.491501,
+  "lng": 84.90797,
+  "osm_id": "node/6763547664"
+ },
+ {
+  "name": "Rukunigam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.423641,
+  "lng": 84.965661,
+  "osm_id": "node/6763549319"
+ },
+ {
+  "name": "Potlampur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.437178,
+  "lng": 84.988621,
+  "osm_id": "node/6763550683"
+ },
+ {
+  "name": "Munisipentha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.430966,
+  "lng": 84.996839,
+  "osm_id": "node/6763559812"
+ },
+ {
+  "name": "Bhagirathpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.42961,
+  "lng": 84.962593,
+  "osm_id": "node/6763564306"
+ },
+ {
+  "name": "Khurigam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.450654,
+  "lng": 84.936736,
+  "osm_id": "node/6763567693"
+ },
+ {
+  "name": "Rangamatia Nalinakhyapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.461137,
+  "lng": 84.946622,
+  "osm_id": "node/6763569513"
+ },
+ {
+  "name": "Goba",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.451726,
+  "lng": 84.963987,
+  "osm_id": "node/6763570906"
+ },
+ {
+  "name": "Baghala",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.455044,
+  "lng": 84.927595,
+  "osm_id": "node/6763573516"
+ },
+ {
+  "name": "Paliama",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.447781,
+  "lng": 84.927552,
+  "osm_id": "node/6763573517"
+ },
+ {
+  "name": "Singulipalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.486847,
+  "lng": 84.885645,
+  "osm_id": "node/6763576227"
+ },
+ {
+  "name": "Handighara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.49686,
+  "lng": 84.908626,
+  "osm_id": "node/6763578791"
+ },
+ {
+  "name": "Mahanadapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.433809,
+  "lng": 84.9418,
+  "osm_id": "node/6763579430"
+ },
+ {
+  "name": "Singipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.43691,
+  "lng": 84.94945,
+  "osm_id": "node/6763579431"
+ },
+ {
+  "name": "Bahulagam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.4352,
+  "lng": 84.950823,
+  "osm_id": "node/6763579432"
+ },
+ {
+  "name": "Bhatakumarada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.439222,
+  "lng": 84.874208,
+  "osm_id": "node/6763580566"
+ },
+ {
+  "name": "Solaghara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.483266,
+  "lng": 84.921244,
+  "osm_id": "node/6763581342"
+ },
+ {
+  "name": "Gobindapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.49069,
+  "lng": 84.908669,
+  "osm_id": "node/6763582063"
+ },
+ {
+  "name": "Keshapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.498235,
+  "lng": 84.882341,
+  "osm_id": "node/6763584198"
+ },
+ {
+  "name": "Pinchuli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.485128,
+  "lng": 84.867857,
+  "osm_id": "node/6763584199"
+ },
+ {
+  "name": "Gola Shasan",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.469354,
+  "lng": 84.8992,
+  "osm_id": "node/6763587289"
+ },
+ {
+  "name": "Anchuli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.501755,
+  "lng": 84.899657,
+  "osm_id": "node/6763587924"
+ },
+ {
+  "name": "Narasinghapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.486752,
+  "lng": 84.894558,
+  "osm_id": "node/6763587925"
+ },
+ {
+  "name": "Bhatakusumapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.480313,
+  "lng": 84.877427,
+  "osm_id": "node/6763588864"
+ },
+ {
+  "name": "Gopinathapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.453446,
+  "lng": 84.894851,
+  "osm_id": "node/6763590726"
+ },
+ {
+  "name": "Nuapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.462591,
+  "lng": 84.885238,
+  "osm_id": "node/6763590868"
+ },
+ {
+  "name": "Damodarapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.461701,
+  "lng": 84.889293,
+  "osm_id": "node/6763590869"
+ },
+ {
+  "name": "Sunadhara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.421591,
+  "lng": 84.909133,
+  "osm_id": "node/6763590882"
+ },
+ {
+  "name": "Padmabati",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.416406,
+  "lng": 84.925214,
+  "osm_id": "node/6763590883"
+ },
+ {
+  "name": "Bhabandha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.420023,
+  "lng": 84.865515,
+  "osm_id": "node/6763595410"
+ },
+ {
+  "name": "Majhidiha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.403117,
+  "lng": 84.880614,
+  "osm_id": "node/6763604520"
+ },
+ {
+  "name": "Tella Palli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.399866,
+  "lng": 84.960369,
+  "osm_id": "node/6773728692"
+ },
+ {
+  "name": "Kalia Bali",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.343995,
+  "lng": 84.943144,
+  "osm_id": "node/6773826856"
+ },
+ {
+  "name": "Chamakhandi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.330051,
+  "lng": 84.923894,
+  "osm_id": "node/6773828411"
+ },
+ {
+  "name": "Niladripur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.391359,
+  "lng": 85.020042,
+  "osm_id": "node/6774734100"
+ },
+ {
+  "name": "Matikhala",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.314306,
+  "lng": 84.948185,
+  "osm_id": "node/6774756626"
+ },
+ {
+  "name": "Badaputi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.303298,
+  "lng": 84.940788,
+  "osm_id": "node/6774756635"
+ },
+ {
+  "name": "Kaliipalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.2957,
+  "lng": 84.921257,
+  "osm_id": "node/6774756636"
+ },
+ {
+  "name": "P Laxmipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.306401,
+  "lng": 84.925571,
+  "osm_id": "node/6774756637"
+ },
+ {
+  "name": "Kanamana",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.313716,
+  "lng": 84.930805,
+  "osm_id": "node/6774756638"
+ },
+ {
+  "name": "Sriramachandrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.324711,
+  "lng": 84.934786,
+  "osm_id": "node/6774756639"
+ },
+ {
+  "name": "Basanaputi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.287364,
+  "lng": 84.915836,
+  "osm_id": "node/6774756640"
+ },
+ {
+  "name": "Upalaputi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.281005,
+  "lng": 84.9108,
+  "osm_id": "node/6774756641"
+ },
+ {
+  "name": "Alipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.282663,
+  "lng": 84.897611,
+  "osm_id": "node/6774756642"
+ },
+ {
+  "name": "Kutlingi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.14006,
+  "lng": 84.629896,
+  "osm_id": "node/6778186899"
+ },
+ {
+  "name": "Ekamra Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.360328,
+  "lng": 84.993699,
+  "osm_id": "node/6788399467"
+ },
+ {
+  "name": "Pakidi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.544123,
+  "lng": 84.713842,
+  "osm_id": "node/6874899683"
+ },
+ {
+  "name": "Pitala",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.53347,
+  "lng": 84.727221,
+  "osm_id": "node/6874899684"
+ },
+ {
+  "name": "Tahanra",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.530563,
+  "lng": 84.739729,
+  "osm_id": "node/6875537476"
+ },
+ {
+  "name": "RamasaNarayanPur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.59027,
+  "lng": 84.862891,
+  "osm_id": "node/6885266428"
+ },
+ {
+  "name": "Athagada Patna",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.603864,
+  "lng": 84.81616,
+  "osm_id": "node/6885323843"
+ },
+ {
+  "name": "Raghunathpalli (kaakara paani)",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.557774,
+  "lng": 84.85962,
+  "osm_id": "node/6892921020"
+ },
+ {
+  "name": "Balakrushnapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.571558,
+  "lng": 84.858932,
+  "osm_id": "node/6892921039"
+ },
+ {
+  "name": "Karangabelabania",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.582766,
+  "lng": 84.860473,
+  "osm_id": "node/6892921077"
+ },
+ {
+  "name": "Risipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.589713,
+  "lng": 84.869265,
+  "osm_id": "node/6892944457"
+ },
+ {
+  "name": "Arakhpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.578921,
+  "lng": 84.892657,
+  "osm_id": "node/6892944556"
+ },
+ {
+  "name": "Arakhapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.584193,
+  "lng": 84.880122,
+  "osm_id": "node/6892944603"
+ },
+ {
+  "name": "Naghariadandi Malatentuliagada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.590319,
+  "lng": 84.884478,
+  "osm_id": "node/6892944604"
+ },
+ {
+  "name": "Badamahuri",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.604925,
+  "lng": 84.865927,
+  "osm_id": "node/6892944728"
+ },
+ {
+  "name": "Muktamalachampatipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.614186,
+  "lng": 84.862021,
+  "osm_id": "node/6892944759"
+ },
+ {
+  "name": "Khairapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.605723,
+  "lng": 84.880557,
+  "osm_id": "node/6892944851"
+ },
+ {
+  "name": "Bahalapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.606385,
+  "lng": 84.886251,
+  "osm_id": "node/6892944852"
+ },
+ {
+  "name": "Badaakhapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.601869,
+  "lng": 84.899733,
+  "osm_id": "node/6892944853"
+ },
+ {
+  "name": "Raghunathpalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.592237,
+  "lng": 84.790335,
+  "osm_id": "node/6892945027"
+ },
+ {
+  "name": "Badaagula",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.588366,
+  "lng": 84.790074,
+  "osm_id": "node/6892945028"
+ },
+ {
+  "name": "Pithapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.604548,
+  "lng": 84.799586,
+  "osm_id": "node/6892945135"
+ },
+ {
+  "name": "Sunapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.606448,
+  "lng": 84.788268,
+  "osm_id": "node/6892945136"
+ },
+ {
+  "name": "Sunapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.608255,
+  "lng": 84.785715,
+  "osm_id": "node/6892945137"
+ },
+ {
+  "name": "Gudiali",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.566097,
+  "lng": 84.780131,
+  "osm_id": "node/6896054597"
+ },
+ {
+  "name": "Mohanapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.558779,
+  "lng": 84.789994,
+  "osm_id": "node/6896054613"
+ },
+ {
+  "name": "Sanamuktamalajemadeipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.564381,
+  "lng": 84.800061,
+  "osm_id": "node/6896054632"
+ },
+ {
+  "name": "Banae",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.560341,
+  "lng": 84.807996,
+  "osm_id": "node/6896054641"
+ },
+ {
+  "name": "Nutanaramasabagada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.582266,
+  "lng": 84.830734,
+  "osm_id": "node/6896063271"
+ },
+ {
+  "name": "Rajpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.576868,
+  "lng": 84.823408,
+  "osm_id": "node/6896063272"
+ },
+ {
+  "name": "Goudabagada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.583777,
+  "lng": 84.838357,
+  "osm_id": "node/6896063281"
+ },
+ {
+  "name": "Baauribagada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.584564,
+  "lng": 84.835724,
+  "osm_id": "node/6896063282"
+ },
+ {
+  "name": "Rajpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.537566,
+  "lng": 84.846648,
+  "osm_id": "node/6896063448"
+ },
+ {
+  "name": "Kaithada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.543963,
+  "lng": 84.881768,
+  "osm_id": "node/6896063572"
+ },
+ {
+  "name": "Raanigaon",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.548016,
+  "lng": 84.887097,
+  "osm_id": "node/6896063573"
+ },
+ {
+  "name": "Daringbadi",
+  "name_or": null,
+  "name_hi": "दारिंगबाड़ी",
+  "kind": "town",
+  "lat": 19.908151,
+  "lng": 84.124298,
+  "osm_id": "node/7055317605"
+ },
+ {
+  "name": "Nakamudia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.204024,
+  "lng": 84.653113,
+  "osm_id": "node/7147120808"
+ },
+ {
+  "name": "Bellaguntha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "town",
+  "lat": 19.881396,
+  "lng": 84.637906,
+  "osm_id": "node/7147155997"
+ },
+ {
+  "name": "Sarankul",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 20.031187,
+  "lng": 85.08644,
+  "osm_id": "node/7147179843"
+ },
+ {
+  "name": "Lalmenta LN Pur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.22078,
+  "lng": 84.514239,
+  "osm_id": "node/7417475980"
+ },
+ {
+  "name": "Rajkishorepur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.221372,
+  "lng": 84.504285,
+  "osm_id": "node/7417475981"
+ },
+ {
+  "name": "Kalingadola",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.22751,
+  "lng": 84.551727,
+  "osm_id": "node/7417479024"
+ },
+ {
+  "name": "K Nuagam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.22414,
+  "lng": 84.557035,
+  "osm_id": "node/7417479025"
+ },
+ {
+  "name": "Krushnapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.218916,
+  "lng": 84.572449,
+  "osm_id": "node/7417479026"
+ },
+ {
+  "name": "Liakhai",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.215595,
+  "lng": 84.579693,
+  "osm_id": "node/7417479027"
+ },
+ {
+  "name": "Kolathia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.209935,
+  "lng": 84.582402,
+  "osm_id": "node/7417479028"
+ },
+ {
+  "name": "Bholasingi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.19329,
+  "lng": 84.587146,
+  "osm_id": "node/7417479030"
+ },
+ {
+  "name": "Pandiri",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.187484,
+  "lng": 84.594046,
+  "osm_id": "node/7417479031"
+ },
+ {
+  "name": "Maisanapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.173177,
+  "lng": 84.589619,
+  "osm_id": "node/7417479034"
+ },
+ {
+  "name": "Chiladi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.176994,
+  "lng": 84.595165,
+  "osm_id": "node/7417479035"
+ },
+ {
+  "name": "Ramachandrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.178355,
+  "lng": 84.610232,
+  "osm_id": "node/7417479036"
+ },
+ {
+  "name": "Kasmiri Sasan",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.171942,
+  "lng": 84.613734,
+  "osm_id": "node/7417479037"
+ },
+ {
+  "name": "Dalapalanka",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.172791,
+  "lng": 84.618965,
+  "osm_id": "node/7417479038"
+ },
+ {
+  "name": "Baliarsinghipalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.164398,
+  "lng": 84.60955,
+  "osm_id": "node/7417479039"
+ },
+ {
+  "name": "Khardar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.161456,
+  "lng": 84.623274,
+  "osm_id": "node/7417479040"
+ },
+ {
+  "name": "Kamakulamanipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.150615,
+  "lng": 84.628239,
+  "osm_id": "node/7417479041"
+ },
+ {
+  "name": "B Ch Pur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.147239,
+  "lng": 84.617908,
+  "osm_id": "node/7417479042"
+ },
+ {
+  "name": "Parasamba",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.149136,
+  "lng": 84.607131,
+  "osm_id": "node/7417479043"
+ },
+ {
+  "name": "Bhramarpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.187749,
+  "lng": 84.456148,
+  "osm_id": "node/7583809677"
+ },
+ {
+  "name": "Sitapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.184628,
+  "lng": 84.463809,
+  "osm_id": "node/7583809678"
+ },
+ {
+  "name": "Mukundapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.17869,
+  "lng": 84.455633,
+  "osm_id": "node/7583809679"
+ },
+ {
+  "name": "Manjatidiha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.182419,
+  "lng": 84.475932,
+  "osm_id": "node/7583809680"
+ },
+ {
+  "name": "Santarapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.190059,
+  "lng": 84.481747,
+  "osm_id": "node/7583809681"
+ },
+ {
+  "name": "Dhepapentha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.195672,
+  "lng": 84.468251,
+  "osm_id": "node/7583809682"
+ },
+ {
+  "name": "Choudhuritikarapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.199239,
+  "lng": 84.475568,
+  "osm_id": "node/7583809683"
+ },
+ {
+  "name": "Dauni",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.214011,
+  "lng": 84.47649,
+  "osm_id": "node/7583809684"
+ },
+ {
+  "name": "Goudagam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.221488,
+  "lng": 84.480095,
+  "osm_id": "node/7584691285"
+ },
+ {
+  "name": "Sana Kelajhari",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.217415,
+  "lng": 84.486254,
+  "osm_id": "node/7584691286"
+ },
+ {
+  "name": "Bada Kelajhari",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.225573,
+  "lng": 84.493879,
+  "osm_id": "node/7584691287"
+ },
+ {
+  "name": "Jagannathapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.238952,
+  "lng": 84.500737,
+  "osm_id": "node/7584691288"
+ },
+ {
+  "name": "Brahmana Nuapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.23492,
+  "lng": 84.510801,
+  "osm_id": "node/7584691289"
+ },
+ {
+  "name": "Belapanthi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.246347,
+  "lng": 84.515479,
+  "osm_id": "node/7584691290"
+ },
+ {
+  "name": "Chandapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.240532,
+  "lng": 84.515554,
+  "osm_id": "node/7584691291"
+ },
+ {
+  "name": "Baidyanala Sasan",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.246002,
+  "lng": 84.511423,
+  "osm_id": "node/7584691292"
+ },
+ {
+  "name": "Mundapotta",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.257124,
+  "lng": 84.526358,
+  "osm_id": "node/7584691293"
+ },
+ {
+  "name": "Khairapanka",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.258501,
+  "lng": 84.529984,
+  "osm_id": "node/7584691294"
+ },
+ {
+  "name": "Chaitanyaprasad",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.261499,
+  "lng": 84.530671,
+  "osm_id": "node/7584691295"
+ },
+ {
+  "name": "Birapitambarpursasan",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.283091,
+  "lng": 84.541056,
+  "osm_id": "node/7584691296"
+ },
+ {
+  "name": "Binod Bihar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.360625,
+  "lng": 84.989558,
+  "osm_id": "node/7669742312"
+ },
+ {
+  "name": "Kalpavasi Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.360291,
+  "lng": 84.990569,
+  "osm_id": "node/7669742313"
+ },
+ {
+  "name": "Gangapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.782002,
+  "lng": 84.60876,
+  "osm_id": "node/8826568660"
+ },
+ {
+  "name": "jeerango",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.271706,
+  "lng": 84.261727,
+  "osm_id": "node/10277323249"
+ },
+ {
+  "name": "Lobersing (Phuntsokling Tibetan settlement)",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.258449,
+  "lng": 84.270164,
+  "osm_id": "node/10279620294"
+ },
+ {
+  "name": "Mahendragada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.239369,
+  "lng": 84.271088,
+  "osm_id": "node/10279620304"
+ },
+ {
+  "name": "Chikiti Balarama Puram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.067971,
+  "lng": 84.661116,
+  "osm_id": "node/10855892490"
+ },
+ {
+  "name": "Narayanpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.272536,
+  "lng": 84.895987,
+  "osm_id": "node/11390744755"
+ },
+ {
+  "name": "Haripur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.265623,
+  "lng": 84.911629,
+  "osm_id": "node/11390744766"
+ },
+ {
+  "name": "Ghati Mukundhapuram Colony",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.054276,
+  "lng": 84.543032,
+  "osm_id": "node/11470405007"
+ },
+ {
+  "name": "Tamana",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.256563,
+  "lng": 84.713738,
+  "osm_id": "node/11618900834"
+ },
+ {
+  "name": "Kamuda",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.293178,
+  "lng": 84.742371,
+  "osm_id": "node/11618900835"
+ },
+ {
+  "name": "Ramachandrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.467102,
+  "lng": 84.756646,
+  "osm_id": "node/11622999544"
+ },
+ {
+  "name": "Gangadeuri",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.477224,
+  "lng": 84.835908,
+  "osm_id": "node/11622999545"
+ },
+ {
+  "name": "Balakrushnapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.463546,
+  "lng": 84.818813,
+  "osm_id": "node/11622999546"
+ },
+ {
+  "name": "Dayanidhipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.486593,
+  "lng": 84.833925,
+  "osm_id": "node/11622999547"
+ },
+ {
+  "name": "Jamuni",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.491494,
+  "lng": 84.83216,
+  "osm_id": "node/11622999548"
+ },
+ {
+  "name": "Digaparha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.487003,
+  "lng": 84.826405,
+  "osm_id": "node/11622999549"
+ },
+ {
+  "name": "Putiapadara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.478409,
+  "lng": 84.818692,
+  "osm_id": "node/11622999550"
+ },
+ {
+  "name": "Gobindapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.496759,
+  "lng": 84.816975,
+  "osm_id": "node/11623047372"
+ },
+ {
+  "name": "Raulapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.496657,
+  "lng": 84.815367,
+  "osm_id": "node/11623047373"
+ },
+ {
+  "name": "Antirigan",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.491631,
+  "lng": 84.805369,
+  "osm_id": "node/11623047428"
+ },
+ {
+  "name": "Alipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.490046,
+  "lng": 84.797676,
+  "osm_id": "node/11623047483"
+ },
+ {
+  "name": "Giriya Narayanapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.488928,
+  "lng": 84.784929,
+  "osm_id": "node/11623047484"
+ },
+ {
+  "name": "Shikiri",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.477657,
+  "lng": 84.774557,
+  "osm_id": "node/11623047485"
+ },
+ {
+  "name": "Kharirha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.498534,
+  "lng": 84.762727,
+  "osm_id": "node/11623047486"
+ },
+ {
+  "name": "Nandanapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.463599,
+  "lng": 84.991569,
+  "osm_id": "node/11627229236"
+ },
+ {
+  "name": "Benigauri",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.457106,
+  "lng": 84.994969,
+  "osm_id": "node/11627284661"
+ },
+ {
+  "name": "Sadashibapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.464594,
+  "lng": 84.989373,
+  "osm_id": "node/11627284662"
+ },
+ {
+  "name": "Tarinipalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.500038,
+  "lng": 84.987544,
+  "osm_id": "node/11627284663"
+ },
+ {
+  "name": "Nuapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.499064,
+  "lng": 84.993398,
+  "osm_id": "node/11627284664"
+ },
+ {
+  "name": "Kainchapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.493708,
+  "lng": 84.995894,
+  "osm_id": "node/11627284665"
+ },
+ {
+  "name": "Polrasi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.490914,
+  "lng": 84.991684,
+  "osm_id": "node/11627284666"
+ },
+ {
+  "name": "Bada Ramachandrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.496204,
+  "lng": 84.984316,
+  "osm_id": "node/11627284667"
+ },
+ {
+  "name": "Kaluabarhi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.499206,
+  "lng": 84.974115,
+  "osm_id": "node/11627284668"
+ },
+ {
+  "name": "Kantiapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.489752,
+  "lng": 84.98111,
+  "osm_id": "node/11627284669"
+ },
+ {
+  "name": "Bhuanbhuin",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.482773,
+  "lng": 84.975536,
+  "osm_id": "node/11627284670"
+ },
+ {
+  "name": "Badapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.475205,
+  "lng": 84.971748,
+  "osm_id": "node/11627284671"
+ },
+ {
+  "name": "Alarigan",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.47486,
+  "lng": 84.960729,
+  "osm_id": "node/11627284672"
+ },
+ {
+  "name": "Balia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.49526,
+  "lng": 84.951594,
+  "osm_id": "node/11627284747"
+ },
+ {
+  "name": "Goba",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.484153,
+  "lng": 84.948603,
+  "osm_id": "node/11627284970"
+ },
+ {
+  "name": "Dalasharakhandi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.489955,
+  "lng": 84.924639,
+  "osm_id": "node/11627285069"
+ },
+ {
+  "name": "Pratapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.490787,
+  "lng": 84.933054,
+  "osm_id": "node/11627285070"
+ },
+ {
+  "name": "Kushapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.457954,
+  "lng": 84.928192,
+  "osm_id": "node/11627285071"
+ },
+ {
+  "name": "Dhobarhi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.458409,
+  "lng": 84.84134,
+  "osm_id": "node/11627285089"
+ },
+ {
+  "name": "Hantosha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.456469,
+  "lng": 84.849809,
+  "osm_id": "node/11627285114"
+ },
+ {
+  "name": "Sahapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.459853,
+  "lng": 84.85884,
+  "osm_id": "node/11627285115"
+ },
+ {
+  "name": "Gopiapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.455713,
+  "lng": 84.903623,
+  "osm_id": "node/11627285116"
+ },
+ {
+  "name": "Gobindapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.48703,
+  "lng": 84.906087,
+  "osm_id": "node/11627285150"
+ },
+ {
+  "name": "Kasapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.488181,
+  "lng": 84.858768,
+  "osm_id": "node/11627285245"
+ },
+ {
+  "name": "Barhaputu",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.496795,
+  "lng": 84.834893,
+  "osm_id": "node/11627285246"
+ },
+ {
+  "name": "D D Pankal",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.374682,
+  "lng": 85.031868,
+  "osm_id": "node/11659542024"
+ },
+ {
+  "name": "Balakrishnapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.360225,
+  "lng": 84.963919,
+  "osm_id": "node/11659542025"
+ },
+ {
+  "name": "Sindhigam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.330583,
+  "lng": 84.911399,
+  "osm_id": "node/11659542026"
+ },
+ {
+  "name": "Narendrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.334349,
+  "lng": 84.868655,
+  "osm_id": "node/11659542027"
+ },
+ {
+  "name": "Paikapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.317411,
+  "lng": 84.920636,
+  "osm_id": "node/11659646299"
+ },
+ {
+  "name": "Mansorkote",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.294051,
+  "lng": 84.904747,
+  "osm_id": "node/11659646300"
+ },
+ {
+  "name": "Jahami",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.363401,
+  "lng": 85.049828,
+  "osm_id": "node/11665494679"
+ },
+ {
+  "name": "Sriramchandrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.319426,
+  "lng": 84.932342,
+  "osm_id": "node/11672922793"
+ },
+ {
+  "name": "Chadhiya Palli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.517945,
+  "lng": 84.910252,
+  "osm_id": "node/11677959789"
+ },
+ {
+  "name": "Badabaragaon",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.540047,
+  "lng": 84.915764,
+  "osm_id": "node/11677959790"
+ },
+ {
+  "name": "Somma",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.569757,
+  "lng": 84.925927,
+  "osm_id": "node/11677959791"
+ },
+ {
+  "name": "Chingudi Ghai",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.583419,
+  "lng": 84.923618,
+  "osm_id": "node/11677959792"
+ },
+ {
+  "name": "Rengitipalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.595027,
+  "lng": 84.925582,
+  "osm_id": "node/11677959793"
+ },
+ {
+  "name": "Digapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.608565,
+  "lng": 84.93328,
+  "osm_id": "node/11677959794"
+ },
+ {
+  "name": "Dhobapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.586353,
+  "lng": 84.914991,
+  "osm_id": "node/11677959795"
+ },
+ {
+  "name": "Sikula",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.5719,
+  "lng": 84.905763,
+  "osm_id": "node/11677959796"
+ },
+ {
+  "name": "Bijaya Balunkeswarpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.542451,
+  "lng": 84.909985,
+  "osm_id": "node/11677959797"
+ },
+ {
+  "name": "Kamapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.389647,
+  "lng": 84.953582,
+  "osm_id": "node/11683994873"
+ },
+ {
+  "name": "Polosara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.408185,
+  "lng": 84.975729,
+  "osm_id": "node/11683994904"
+ },
+ {
+  "name": "Patapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.401951,
+  "lng": 84.936751,
+  "osm_id": "node/11683994911"
+ },
+ {
+  "name": "B Totapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.353481,
+  "lng": 84.924445,
+  "osm_id": "node/11684003505"
+ },
+ {
+  "name": "Katuru",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.409308,
+  "lng": 84.963595,
+  "osm_id": "node/11684039179"
+ },
+ {
+  "name": "Biripur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.433936,
+  "lng": 84.947689,
+  "osm_id": "node/11684039180"
+ },
+ {
+  "name": "Sasanapadara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.21472,
+  "lng": 84.781366,
+  "osm_id": "node/11688023291"
+ },
+ {
+  "name": "Palur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.184199,
+  "lng": 84.750904,
+  "osm_id": "node/11688023344"
+ },
+ {
+  "name": "Palur Hill",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.198339,
+  "lng": 84.745919,
+  "osm_id": "node/11688023365"
+ },
+ {
+  "name": "Haradanga",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.172481,
+  "lng": 84.777225,
+  "osm_id": "node/11688032862"
+ },
+ {
+  "name": "Mantridi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.190654,
+  "lng": 84.768927,
+  "osm_id": "node/11688032863"
+ },
+ {
+  "name": "Bayali",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.189226,
+  "lng": 84.77453,
+  "osm_id": "node/11688032864"
+ },
+ {
+  "name": "Biswanathpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.160499,
+  "lng": 84.77305,
+  "osm_id": "node/11688032918"
+ },
+ {
+  "name": "Mandarajpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.183139,
+  "lng": 84.795953,
+  "osm_id": "node/11688032975"
+ },
+ {
+  "name": "Dhepa Nuapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.180035,
+  "lng": 84.800093,
+  "osm_id": "node/11688032976"
+ },
+ {
+  "name": "Tulu",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.203145,
+  "lng": 84.809933,
+  "osm_id": "node/11688032977"
+ },
+ {
+  "name": "Hantulu",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.20426,
+  "lng": 84.812904,
+  "osm_id": "node/11688032978"
+ },
+ {
+  "name": "Indrakhi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.198149,
+  "lng": 84.812171,
+  "osm_id": "node/11688032979"
+ },
+ {
+  "name": "Markandi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.187502,
+  "lng": 84.828939,
+  "osm_id": "node/11688032980"
+ },
+ {
+  "name": "Keluapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.212964,
+  "lng": 84.816674,
+  "osm_id": "node/11688032982"
+ },
+ {
+  "name": "Kirtipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.220029,
+  "lng": 84.835745,
+  "osm_id": "node/11688032983"
+ },
+ {
+  "name": "Boxipalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.24953,
+  "lng": 84.883646,
+  "osm_id": "node/11688032984"
+ },
+ {
+  "name": "Venkataraipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.259675,
+  "lng": 84.887735,
+  "osm_id": "node/11688032985"
+ },
+ {
+  "name": "Niladripur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.274282,
+  "lng": 84.84475,
+  "osm_id": "node/11688032986"
+ },
+ {
+  "name": "Kodarapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.266337,
+  "lng": 84.861174,
+  "osm_id": "node/11688033013"
+ },
+ {
+  "name": "Bikrampur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.271199,
+  "lng": 84.878255,
+  "osm_id": "node/11688033025"
+ },
+ {
+  "name": "Golabandha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.25708,
+  "lng": 84.871234,
+  "osm_id": "node/11688033026"
+ },
+ {
+  "name": "Kamalapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.25169,
+  "lng": 84.862182,
+  "osm_id": "node/11688033027"
+ },
+ {
+  "name": "Hatipada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.241307,
+  "lng": 84.860729,
+  "osm_id": "node/11688033038"
+ },
+ {
+  "name": "Dhubapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.223651,
+  "lng": 84.867471,
+  "osm_id": "node/11688033039"
+ },
+ {
+  "name": "Antarbatia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.293385,
+  "lng": 84.889022,
+  "osm_id": "node/11688033174"
+ },
+ {
+  "name": "Badapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.303944,
+  "lng": 84.884296,
+  "osm_id": "node/11688033175"
+ },
+ {
+  "name": "Palligumula",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.327625,
+  "lng": 84.847045,
+  "osm_id": "node/11691118861"
+ },
+ {
+  "name": "Satakutuni",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.346525,
+  "lng": 84.818044,
+  "osm_id": "node/11691118862"
+ },
+ {
+  "name": "Badagumula",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.328579,
+  "lng": 84.834529,
+  "osm_id": "node/11691118863"
+ },
+ {
+  "name": "Lohajhara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.350088,
+  "lng": 84.867656,
+  "osm_id": "node/11691118864"
+ },
+ {
+  "name": "Dura",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.30213,
+  "lng": 84.849714,
+  "osm_id": "node/11691118866"
+ },
+ {
+  "name": "Pathara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.306128,
+  "lng": 84.848088,
+  "osm_id": "node/11691118867"
+ },
+ {
+  "name": "Mishrapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.269948,
+  "lng": 84.838235,
+  "osm_id": "node/11691160342"
+ },
+ {
+  "name": "Gounju",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.273293,
+  "lng": 84.837423,
+  "osm_id": "node/11691160343"
+ },
+ {
+  "name": "Aruapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.276688,
+  "lng": 84.843943,
+  "osm_id": "node/11691160344"
+ },
+ {
+  "name": "Brahmapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.287414,
+  "lng": 84.821344,
+  "osm_id": "node/11691160345"
+ },
+ {
+  "name": "Phulta",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.271407,
+  "lng": 84.809166,
+  "osm_id": "node/11691160346"
+ },
+ {
+  "name": "Burukudi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.267076,
+  "lng": 84.811953,
+  "osm_id": "node/11691160347"
+ },
+ {
+  "name": "Sana Khajuria",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.28607,
+  "lng": 84.804005,
+  "osm_id": "node/11691160348"
+ },
+ {
+  "name": "Kolathigam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.243675,
+  "lng": 84.807868,
+  "osm_id": "node/11691160401"
+ },
+ {
+  "name": "Dasapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.24262,
+  "lng": 84.795315,
+  "osm_id": "node/11691160402"
+ },
+ {
+  "name": "Ambapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.250582,
+  "lng": 84.796143,
+  "osm_id": "node/11691160403"
+ },
+ {
+  "name": "Rangipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.260818,
+  "lng": 84.790527,
+  "osm_id": "node/11691160404"
+ },
+ {
+  "name": "Ralaba",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.261095,
+  "lng": 84.784634,
+  "osm_id": "node/11691160405"
+ },
+ {
+  "name": "Haldiapadar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.277107,
+  "lng": 84.777655,
+  "osm_id": "node/11691160406"
+ },
+ {
+  "name": "Hinjalapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.236629,
+  "lng": 84.784065,
+  "osm_id": "node/11691160523"
+ },
+ {
+  "name": "Majhigam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.232821,
+  "lng": 84.793184,
+  "osm_id": "node/11691160524"
+ },
+ {
+  "name": "Solabindha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.223635,
+  "lng": 84.803077,
+  "osm_id": "node/11691160525"
+ },
+ {
+  "name": "T Pentha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.21954,
+  "lng": 84.805445,
+  "osm_id": "node/11691160526"
+ },
+ {
+  "name": "Gunupur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.212879,
+  "lng": 84.802453,
+  "osm_id": "node/11691160527"
+ },
+ {
+  "name": "Belakudi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.212024,
+  "lng": 84.794359,
+  "osm_id": "node/11691160528"
+ },
+ {
+  "name": "Kaithapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.21944,
+  "lng": 84.792089,
+  "osm_id": "node/11691160529"
+ },
+ {
+  "name": "Dumudumi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.226357,
+  "lng": 84.795551,
+  "osm_id": "node/11691160530"
+ },
+ {
+  "name": "Padmapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.225459,
+  "lng": 84.788832,
+  "osm_id": "node/11691160531"
+ },
+ {
+  "name": "Chandapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.244338,
+  "lng": 84.751365,
+  "osm_id": "node/11691160532"
+ },
+ {
+  "name": "Sunadei",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.239856,
+  "lng": 84.744875,
+  "osm_id": "node/11691160533"
+ },
+ {
+  "name": "Panchma",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.23243,
+  "lng": 84.745265,
+  "osm_id": "node/11691160534"
+ },
+ {
+  "name": "Jugudi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.235548,
+  "lng": 84.721945,
+  "osm_id": "node/11691160535"
+ },
+ {
+  "name": "Chikarada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.226873,
+  "lng": 84.771603,
+  "osm_id": "node/11691160536"
+ },
+ {
+  "name": "Randha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.232988,
+  "lng": 84.757933,
+  "osm_id": "node/11691160537"
+ },
+ {
+  "name": "Rameyapatna",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.136714,
+  "lng": 84.796676,
+  "osm_id": "node/11732761440"
+ },
+ {
+  "name": "Dayanidhi Pentho",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.147667,
+  "lng": 84.77437,
+  "osm_id": "node/11732761499"
+ },
+ {
+  "name": "Kaitha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.126608,
+  "lng": 84.754829,
+  "osm_id": "node/11732761500"
+ },
+ {
+  "name": "Chandanabada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.144142,
+  "lng": 84.787292,
+  "osm_id": "node/11732761501"
+ },
+ {
+  "name": "Katuru",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.131435,
+  "lng": 84.784573,
+  "osm_id": "node/11732761502"
+ },
+ {
+  "name": "Aladipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.137695,
+  "lng": 84.780524,
+  "osm_id": "node/11732761503"
+ },
+ {
+  "name": "Gobindapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.153683,
+  "lng": 84.755723,
+  "osm_id": "node/11732761504"
+ },
+ {
+  "name": "Jhatipadar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.157598,
+  "lng": 84.741067,
+  "osm_id": "node/11732761505"
+ },
+ {
+  "name": "Jagapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.165096,
+  "lng": 84.727968,
+  "osm_id": "node/11732761506"
+ },
+ {
+  "name": "Sana Ekasingi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.155109,
+  "lng": 84.791936,
+  "osm_id": "node/11732761583"
+ },
+ {
+  "name": "Ekasingi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.161411,
+  "lng": 84.799474,
+  "osm_id": "node/11732761584"
+ },
+ {
+  "name": "Parapentho",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.16443,
+  "lng": 84.800056,
+  "osm_id": "node/11732761585"
+ },
+ {
+  "name": "Khuntapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.171323,
+  "lng": 84.754201,
+  "osm_id": "node/11732761634"
+ },
+ {
+  "name": "Haripur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.175777,
+  "lng": 84.733548,
+  "osm_id": "node/11732761635"
+ },
+ {
+  "name": "Janaki Manipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.167525,
+  "lng": 84.601657,
+  "osm_id": "node/11738251955"
+ },
+ {
+  "name": "Kalabada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.16031,
+  "lng": 84.602644,
+  "osm_id": "node/11738251956"
+ },
+ {
+  "name": "Panapana",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.142857,
+  "lng": 84.629231,
+  "osm_id": "node/11738298944"
+ },
+ {
+  "name": "K Gopinathapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.187955,
+  "lng": 84.615197,
+  "osm_id": "node/11738299200"
+ },
+ {
+  "name": "Gobindachandrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.185421,
+  "lng": 84.626548,
+  "osm_id": "node/11738299201"
+ },
+ {
+  "name": "Tentuliya Kulmanipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.18536,
+  "lng": 84.62084,
+  "osm_id": "node/11738299202"
+ },
+ {
+  "name": "Muktapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.181206,
+  "lng": 84.620497,
+  "osm_id": "node/11738299203"
+ },
+ {
+  "name": "Jagamohanpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.185137,
+  "lng": 84.647255,
+  "osm_id": "node/11738299204"
+ },
+ {
+  "name": "Rampur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.186131,
+  "lng": 84.638543,
+  "osm_id": "node/11738299205"
+ },
+ {
+  "name": "Olapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.176301,
+  "lng": 84.64041,
+  "osm_id": "node/11738299206"
+ },
+ {
+  "name": "Badapalanka",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.176139,
+  "lng": 84.630153,
+  "osm_id": "node/11738299234"
+ },
+ {
+  "name": "Rampa",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.143871,
+  "lng": 84.652534,
+  "osm_id": "node/11738299235"
+ },
+ {
+  "name": "Barada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.14606,
+  "lng": 84.65028,
+  "osm_id": "node/11738299236"
+ },
+ {
+  "name": "Dolamadili",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.143567,
+  "lng": 84.668863,
+  "osm_id": "node/11738299237"
+ },
+ {
+  "name": "Madhabandha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.159479,
+  "lng": 84.651375,
+  "osm_id": "node/11738299284"
+ },
+ {
+  "name": "Subarnapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.169856,
+  "lng": 84.655774,
+  "osm_id": "node/11738299285"
+ },
+ {
+  "name": "Polosara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.154391,
+  "lng": 84.662383,
+  "osm_id": "node/11738299287"
+ },
+ {
+  "name": "Pitatali",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.165154,
+  "lng": 84.659958,
+  "osm_id": "node/11738299288"
+ },
+ {
+  "name": "Gada Govindapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.212363,
+  "lng": 84.551489,
+  "osm_id": "node/11738901214"
+ },
+ {
+  "name": "Kolihala",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.214014,
+  "lng": 84.553378,
+  "osm_id": "node/11738901215"
+ },
+ {
+  "name": "BLN Pur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.217236,
+  "lng": 84.552283,
+  "osm_id": "node/11738901216"
+ },
+ {
+  "name": "Badagam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.202444,
+  "lng": 84.573612,
+  "osm_id": "node/11738940005"
+ },
+ {
+  "name": "Khajuria",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.185502,
+  "lng": 84.603009,
+  "osm_id": "node/11738940045"
+ },
+ {
+  "name": "K Kuhudi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.231297,
+  "lng": 84.570823,
+  "osm_id": "node/11740757334"
+ },
+ {
+  "name": "K Badua",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.249591,
+  "lng": 84.504304,
+  "osm_id": "node/11740757335"
+ },
+ {
+  "name": "Bijayalaxmi Narayanpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.235774,
+  "lng": 84.468384,
+  "osm_id": "node/11740770081"
+ },
+ {
+  "name": "Balarampur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.238327,
+  "lng": 84.482911,
+  "osm_id": "node/11740770082"
+ },
+ {
+  "name": "Devipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.246694,
+  "lng": 84.495678,
+  "osm_id": "node/11740770083"
+ },
+ {
+  "name": "Patrachudi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.239543,
+  "lng": 84.500678,
+  "osm_id": "node/11740770084"
+ },
+ {
+  "name": "Devara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.240596,
+  "lng": 84.523079,
+  "osm_id": "node/11740770085"
+ },
+ {
+  "name": "SB Chaitanyapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.237658,
+  "lng": 84.509711,
+  "osm_id": "node/11740770086"
+ },
+ {
+  "name": "Chandapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.237881,
+  "lng": 84.517093,
+  "osm_id": "node/11740770087"
+ },
+ {
+  "name": "D Purushottampur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.241589,
+  "lng": 84.521524,
+  "osm_id": "node/11740770088"
+ },
+ {
+  "name": "Deuliapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.241406,
+  "lng": 84.518123,
+  "osm_id": "node/11740770089"
+ },
+ {
+  "name": "Siripur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.233439,
+  "lng": 84.499208,
+  "osm_id": "node/11740770090"
+ },
+ {
+  "name": "Ananga Krupamayapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.211339,
+  "lng": 84.49115,
+  "osm_id": "node/11740770123"
+ },
+ {
+  "name": "Dhanarasi Sasan",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.226212,
+  "lng": 84.520912,
+  "osm_id": "node/11740770426"
+ },
+ {
+  "name": "Buripadara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.200904,
+  "lng": 84.510806,
+  "osm_id": "node/11740770427"
+ },
+ {
+  "name": "G Birasingipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.211096,
+  "lng": 84.519496,
+  "osm_id": "node/11740770428"
+ },
+ {
+  "name": "Pati Gobindapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.216364,
+  "lng": 84.522028,
+  "osm_id": "node/11740770429"
+ },
+ {
+  "name": "Biramekhapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.205929,
+  "lng": 84.518723,
+  "osm_id": "node/11740770430"
+ },
+ {
+  "name": "Govindanagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.208462,
+  "lng": 84.739351,
+  "osm_id": "node/11741492981"
+ },
+ {
+  "name": "Jharapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.210065,
+  "lng": 84.710051,
+  "osm_id": "node/11741492982"
+ },
+ {
+  "name": "Panada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.207537,
+  "lng": 84.708173,
+  "osm_id": "node/11741492983"
+ },
+ {
+  "name": "Kishore Ch Pur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.2168,
+  "lng": 84.717143,
+  "osm_id": "node/11741493039"
+ },
+ {
+  "name": "Radhamohanpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.215473,
+  "lng": 84.728225,
+  "osm_id": "node/11741493057"
+ },
+ {
+  "name": "Jinikipadar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.217578,
+  "lng": 84.73875,
+  "osm_id": "node/11741493104"
+ },
+ {
+  "name": "Bhaliagada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.191572,
+  "lng": 84.726133,
+  "osm_id": "node/11741493121"
+ },
+ {
+  "name": "Palli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.201208,
+  "lng": 84.721509,
+  "osm_id": "node/11741493169"
+ },
+ {
+  "name": "Jaganathapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.187357,
+  "lng": 84.714493,
+  "osm_id": "node/11741493180"
+ },
+ {
+  "name": "Erendra",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.187965,
+  "lng": 84.705512,
+  "osm_id": "node/11741493181"
+ },
+ {
+  "name": "Krushna Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.178267,
+  "lng": 84.693174,
+  "osm_id": "node/11741493255"
+ },
+ {
+  "name": "Limikudia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.173971,
+  "lng": 84.686887,
+  "osm_id": "node/11741493256"
+ },
+ {
+  "name": "Boripada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.172795,
+  "lng": 84.680965,
+  "osm_id": "node/11741493257"
+ },
+ {
+  "name": "Hinjiligam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.172065,
+  "lng": 84.675407,
+  "osm_id": "node/11741493258"
+ },
+ {
+  "name": "Gopinathpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.167059,
+  "lng": 84.684763,
+  "osm_id": "node/11741493259"
+ },
+ {
+  "name": "R Ch Palli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.173018,
+  "lng": 84.705985,
+  "osm_id": "node/11741493373"
+ },
+ {
+  "name": "Danapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.16708,
+  "lng": 84.695148,
+  "osm_id": "node/11741493374"
+ },
+ {
+  "name": "Jagannathapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.180385,
+  "lng": 84.656589,
+  "osm_id": "node/11741493375"
+ },
+ {
+  "name": "Laubadi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.192028,
+  "lng": 84.663584,
+  "osm_id": "node/11741493427"
+ },
+ {
+  "name": "Maundapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.217276,
+  "lng": 84.594673,
+  "osm_id": "node/11741493573"
+ },
+ {
+  "name": "Dhepagam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.2242,
+  "lng": 84.593745,
+  "osm_id": "node/11741493602"
+ },
+ {
+  "name": "Jadupur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.229428,
+  "lng": 84.594657,
+  "osm_id": "node/11741493603"
+ },
+ {
+  "name": "Korakhali",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.237071,
+  "lng": 84.611614,
+  "osm_id": "node/11741493703"
+ },
+ {
+  "name": "Balipadar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.233688,
+  "lng": 84.584438,
+  "osm_id": "node/11741493704"
+ },
+ {
+  "name": "Chandipadar A",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.400484,
+  "lng": 84.844059,
+  "osm_id": "node/11795481674"
+ },
+ {
+  "name": "Palasi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.409531,
+  "lng": 84.817801,
+  "osm_id": "node/11795481683"
+ },
+ {
+  "name": "Sikulapali",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.402063,
+  "lng": 84.822071,
+  "osm_id": "node/11795481684"
+ },
+ {
+  "name": "Bankiapali",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.398986,
+  "lng": 84.826512,
+  "osm_id": "node/11795481685"
+ },
+ {
+  "name": "Manthapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.389129,
+  "lng": 84.834001,
+  "osm_id": "node/11795481686"
+ },
+ {
+  "name": "Barapalli H",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.388411,
+  "lng": 84.822945,
+  "osm_id": "node/11795481687"
+ },
+ {
+  "name": "Barapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.394392,
+  "lng": 84.818262,
+  "osm_id": "node/11795481688"
+ },
+ {
+  "name": "Mahulapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.38671,
+  "lng": 84.808713,
+  "osm_id": "node/11795481689"
+ },
+ {
+  "name": "Dayapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.387247,
+  "lng": 84.793178,
+  "osm_id": "node/11795481736"
+ },
+ {
+  "name": "Gadarapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.40184,
+  "lng": 84.783769,
+  "osm_id": "node/11795481737"
+ },
+ {
+  "name": "Rangunipalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.428533,
+  "lng": 84.723623,
+  "osm_id": "node/11795481743"
+ },
+ {
+  "name": "Satapandia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.422209,
+  "lng": 84.7082,
+  "osm_id": "node/11795481744"
+ },
+ {
+  "name": "Balarampalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.418825,
+  "lng": 84.727995,
+  "osm_id": "node/11795481745"
+ },
+ {
+  "name": "Bhagabanpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.342518,
+  "lng": 84.731114,
+  "osm_id": "node/11795505446"
+ },
+ {
+  "name": "Raghunathpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.377794,
+  "lng": 84.755616,
+  "osm_id": "node/11795505447"
+ },
+ {
+  "name": "Mahughara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.375608,
+  "lng": 84.734416,
+  "osm_id": "node/11795505448"
+ },
+ {
+  "name": "Boulajholi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.400706,
+  "lng": 84.716327,
+  "osm_id": "node/11795505449"
+ },
+ {
+  "name": "Baiganabadi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.382136,
+  "lng": 84.711671,
+  "osm_id": "node/11795505450"
+ },
+ {
+  "name": "Kotinada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.388927,
+  "lng": 84.668369,
+  "osm_id": "node/11795505451"
+ },
+ {
+  "name": "Pandiajholi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.410178,
+  "lng": 84.695063,
+  "osm_id": "node/11795505452"
+ },
+ {
+  "name": "Rohigam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.404147,
+  "lng": 84.67,
+  "osm_id": "node/11795505453"
+ },
+ {
+  "name": "Nalihada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.400342,
+  "lng": 84.678626,
+  "osm_id": "node/11795505454"
+ },
+ {
+  "name": "Bounsiapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.361382,
+  "lng": 84.675166,
+  "osm_id": "node/11795505496"
+ },
+ {
+  "name": "Nuapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.358188,
+  "lng": 84.685466,
+  "osm_id": "node/11795505546"
+ },
+ {
+  "name": "Dengapadar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.377916,
+  "lng": 84.682059,
+  "osm_id": "node/11795505547"
+ },
+ {
+  "name": "Tikarapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.383219,
+  "lng": 84.695621,
+  "osm_id": "node/11795505548"
+ },
+ {
+  "name": "Baghajhari",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.361843,
+  "lng": 84.718945,
+  "osm_id": "node/11795505549"
+ },
+ {
+  "name": "Budhalundi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.345955,
+  "lng": 84.717996,
+  "osm_id": "node/11795505681"
+ },
+ {
+  "name": "Jiniguda",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.331656,
+  "lng": 84.710587,
+  "osm_id": "node/11795505718"
+ },
+ {
+  "name": "Bandhaguda",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.329879,
+  "lng": 84.716097,
+  "osm_id": "node/11795505719"
+ },
+ {
+  "name": "Langaladei",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.317978,
+  "lng": 84.742012,
+  "osm_id": "node/11795505814"
+ },
+ {
+  "name": "Siriapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.316064,
+  "lng": 84.72506,
+  "osm_id": "node/11795505815"
+ },
+ {
+  "name": "Chanchadapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.307954,
+  "lng": 84.721756,
+  "osm_id": "node/11795505816"
+ },
+ {
+  "name": "Barapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.306222,
+  "lng": 84.714053,
+  "osm_id": "node/11795505817"
+ },
+ {
+  "name": "Banthapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.314029,
+  "lng": 84.719074,
+  "osm_id": "node/11795505818"
+ },
+ {
+  "name": "Lochapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.319932,
+  "lng": 84.705663,
+  "osm_id": "node/11795505819"
+ },
+ {
+  "name": "Bellapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.315872,
+  "lng": 84.69826,
+  "osm_id": "node/11795505820"
+ },
+ {
+  "name": "Bikashpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.303266,
+  "lng": 84.691801,
+  "osm_id": "node/11795505934"
+ },
+ {
+  "name": "Ramagada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.30385,
+  "lng": 84.686726,
+  "osm_id": "node/11795505935"
+ },
+ {
+  "name": "Batapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.214181,
+  "lng": 84.622584,
+  "osm_id": "node/11795506100"
+ },
+ {
+  "name": "Ramdiha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.224236,
+  "lng": 84.642153,
+  "osm_id": "node/11795506101"
+ },
+ {
+  "name": "Baliagada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.229018,
+  "lng": 84.65189,
+  "osm_id": "node/11795506102"
+ },
+ {
+  "name": "Khandalbandha",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.22685,
+  "lng": 84.655044,
+  "osm_id": "node/11795506103"
+ },
+ {
+  "name": "Badasolia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.271984,
+  "lng": 84.666175,
+  "osm_id": "node/11795506104"
+ },
+ {
+  "name": "Sarakatia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.26925,
+  "lng": 84.672382,
+  "osm_id": "node/11795506156"
+ },
+ {
+  "name": "Betaljhari",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.257066,
+  "lng": 84.666999,
+  "osm_id": "node/11795506157"
+ },
+ {
+  "name": "Banjamari",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.233262,
+  "lng": 84.672339,
+  "osm_id": "node/11795506243"
+ },
+ {
+  "name": "Saurabadi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.227964,
+  "lng": 84.694655,
+  "osm_id": "node/11795506255"
+ },
+ {
+  "name": "Koilikote",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.236261,
+  "lng": 84.686018,
+  "osm_id": "node/11795506256"
+ },
+ {
+  "name": "Nuagaon",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.238008,
+  "lng": 84.691232,
+  "osm_id": "node/11795506257"
+ },
+ {
+  "name": "Raipada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.238768,
+  "lng": 84.69576,
+  "osm_id": "node/11795506258"
+ },
+ {
+  "name": "Ram Palli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.240859,
+  "lng": 84.703646,
+  "osm_id": "node/11795506259"
+ },
+ {
+  "name": "Medinipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.258205,
+  "lng": 84.713146,
+  "osm_id": "node/11795506260"
+ },
+ {
+  "name": "Sihala",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.251515,
+  "lng": 84.727979,
+  "osm_id": "node/11795506261"
+ },
+ {
+  "name": "Singabadi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.252386,
+  "lng": 84.718671,
+  "osm_id": "node/11795506262"
+ },
+ {
+  "name": "Monohara",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.270789,
+  "lng": 84.761646,
+  "osm_id": "node/11795506264"
+ },
+ {
+  "name": "Madan Mohan Pur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.266303,
+  "lng": 84.768915,
+  "osm_id": "node/11795506315"
+ },
+ {
+  "name": "Baghalati",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.25741,
+  "lng": 84.744823,
+  "osm_id": "node/11795506477"
+ },
+ {
+  "name": "Kusumi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.265898,
+  "lng": 84.737678,
+  "osm_id": "node/11795506478"
+ },
+ {
+  "name": "Kumar Pur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.278254,
+  "lng": 84.757204,
+  "osm_id": "node/11795506479"
+ },
+ {
+  "name": "Bendalia",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.286517,
+  "lng": 84.761238,
+  "osm_id": "node/11795506480"
+ },
+ {
+  "name": "Braja Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.317633,
+  "lng": 84.808702,
+  "osm_id": "node/11795506481"
+ },
+ {
+  "name": "Marthapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.387217,
+  "lng": 84.842155,
+  "osm_id": "node/11795506482"
+ },
+ {
+  "name": "Daseipur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.456161,
+  "lng": 84.426979,
+  "osm_id": "node/13260735752"
+ },
+ {
+  "name": "Benipuru",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.551889,
+  "lng": 84.886525,
+  "osm_id": "node/13335718464"
+ },
+ {
+  "name": "Bhimapalli (Gouda gaon)",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.561885,
+  "lng": 84.871546,
+  "osm_id": "node/13335728784"
+ },
+ {
+  "name": "Jagannathpur Sasan (badakharida)",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.552816,
+  "lng": 84.835536,
+  "osm_id": "node/13335765724"
+ },
+ {
+  "name": "Paatena",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.567671,
+  "lng": 84.887628,
+  "osm_id": "node/13340100541"
+ },
+ {
+  "name": "Baksipalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.563761,
+  "lng": 84.882004,
+  "osm_id": "node/13340100542"
+ },
+ {
+  "name": "Darubhadra",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.425288,
+  "lng": 84.795062,
+  "osm_id": "node/13422407608"
+ },
+ {
+  "name": "Barada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.433128,
+  "lng": 85.000982,
+  "osm_id": "node/13463440868"
+ },
+ {
+  "name": "Mallada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.4291,
+  "lng": 85.02103,
+  "osm_id": "node/13463442582"
+ },
+ {
+  "name": "Bahalpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.425905,
+  "lng": 85.012171,
+  "osm_id": "node/13463447282"
+ },
+ {
+  "name": "Nuapalli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.448978,
+  "lng": 84.964759,
+  "osm_id": "node/13466995447"
+ },
+ {
+  "name": "Khatiya Ramchandrapur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.466127,
+  "lng": 84.981082,
+  "osm_id": "node/13468353587"
+ },
+ {
+  "name": "Markandi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.213319,
+  "lng": 84.850151,
+  "osm_id": "node/13503137737"
+ },
+ {
+  "name": "Garampeta",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.204968,
+  "lng": 84.84356,
+  "osm_id": "node/13503137738"
+ },
+ {
+  "name": "Karanda Palli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.555334,
+  "lng": 84.900488,
+  "osm_id": "node/13623095463"
+ },
+ {
+  "name": "Phasipada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.566568,
+  "lng": 84.947449,
+  "osm_id": "node/13623095558"
+ },
+ {
+  "name": "Mathura",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.66046,
+  "lng": 84.829506,
+  "osm_id": "node/13648913251"
+ },
+ {
+  "name": "Railway colony",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.360308,
+  "lng": 84.975064,
+  "osm_id": "node/13657588367"
+ },
+ {
+  "name": "Ganesh Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.359287,
+  "lng": 84.979286,
+  "osm_id": "node/13657588393"
+ },
+ {
+  "name": "Kotha Sasanam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.09393,
+  "lng": 84.623088,
+  "osm_id": "node/13657750870"
+ },
+ {
+  "name": "Patha Sasanam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.094854,
+  "lng": 84.629903,
+  "osm_id": "node/13657750887"
+ },
+ {
+  "name": "Jagannatha Puram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.093539,
+  "lng": 84.658789,
+  "osm_id": "node/13657789161"
+ },
+ {
+  "name": "Chinna Burjapadu",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.060061,
+  "lng": 84.722687,
+  "osm_id": "node/13657789257"
+ },
+ {
+  "name": "Paithari Keerthipuram",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.123465,
+  "lng": 84.618459,
+  "osm_id": "node/13657789301"
+ },
+ {
+  "name": "Bennuganipeta",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.131209,
+  "lng": 84.666004,
+  "osm_id": "node/13657789358"
+ },
+ {
+  "name": "Munibhadra",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "hamlet",
+  "lat": 19.13101,
+  "lng": 84.671725,
+  "osm_id": "node/13657789359"
+ },
+ {
+  "name": "Tulasigam",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.070597,
+  "lng": 84.680671,
+  "osm_id": "node/13657789380"
+ },
+ {
+  "name": "College chhaka Aska",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.605005,
+  "lng": 84.702242,
+  "osm_id": "node/13665188310"
+ },
+ {
+  "name": "K. Lechhama palli",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.602952,
+  "lng": 84.709716,
+  "osm_id": "node/13665216891"
+ },
+ {
+  "name": "Pathara",
+  "name_or": "ପଥରା",
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.597985,
+  "lng": 84.730474,
+  "osm_id": "node/13760312513"
+ },
+ {
+  "name": "Ambapua",
+  "name_or": "ଆମ୍ବପୁଆ",
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.607134,
+  "lng": 84.729645,
+  "osm_id": "node/13760312514"
+ },
+ {
+  "name": "Sinduripada",
+  "name_or": "ସିନ୍ଦୁରୀପଡା",
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.593545,
+  "lng": 84.738287,
+  "osm_id": "node/13760312515"
+ },
+ {
+  "name": "Sanachadhiapada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.591716,
+  "lng": 84.741281,
+  "osm_id": "node/13760312516"
+ },
+ {
+  "name": "PutiGoaplpur",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.353615,
+  "lng": 84.97694,
+  "osm_id": "node/13762472737"
+ },
+ {
+  "name": "Goutam Nagar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "neighbourhood",
+  "lat": 19.355934,
+  "lng": 84.974755,
+  "osm_id": "node/13762472738"
+ },
+ {
+  "name": "Baidipada",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.666235,
+  "lng": 84.89728,
+  "osm_id": "node/13959307638"
+ },
+ {
+  "name": "Jagilipadar",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.639613,
+  "lng": 84.891398,
+  "osm_id": "node/13959307652"
+ },
+ {
+  "name": "Kalimeghi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.644434,
+  "lng": 84.890761,
+  "osm_id": "node/13959307653"
+ },
+ {
+  "name": "Beruanbadi",
+  "name_or": null,
+  "name_hi": null,
+  "kind": "village",
+  "lat": 19.642091,
+  "lng": 84.896688,
+  "osm_id": "node/13959307654"
+ }
+]

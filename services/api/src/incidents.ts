@@ -1,5 +1,6 @@
 import type { Actor, Channel, IncidentFields } from "@pranrekha/shared";
-import { emit } from "./bus";
+import { newTrackToken } from "./auth";
+import { emitIncident } from "./bus";
 import { sql } from "./db";
 
 export interface IncidentRow {
@@ -24,6 +25,8 @@ export interface IncidentRow {
   created_at: string;
   updated_at: string;
   is_demo: boolean;
+  track_token: string | null;
+  crew_status: string | null;
 }
 
 export async function appendEvent(
@@ -38,7 +41,7 @@ export async function appendEvent(
     INSERT INTO incident_events (incident_id, actor, agent, type, message, data)
     VALUES (${incidentId}, ${actor}, ${agent ?? null}, ${type}, ${message}, ${sql.json(data as never)})
     RETURNING *`;
-  emit("incident:event", ev);
+  void emitIncident(incidentId, "incident:event", ev);
 }
 
 function mergeFields(a: IncidentFields, b: IncidentFields): IncidentFields {
@@ -71,9 +74,9 @@ export async function upsertIncident(input: {
   const lng = input.fields.location?.lng;
   if (!existing) {
     const [row] = await sql<IncidentRow[]>`
-      INSERT INTO incidents (id, channel, channels, fields, lat, lng, rider_id, is_demo)
+      INSERT INTO incidents (id, channel, channels, fields, lat, lng, rider_id, is_demo, track_token)
       VALUES (${input.id}, ${input.channel}, ${[input.channel]}, ${sql.json(input.fields as never)},
-              ${lat ?? null}, ${lng ?? null}, ${input.rider_id ?? null}, ${input.is_demo ?? false})
+              ${lat ?? null}, ${lng ?? null}, ${input.rider_id ?? null}, ${input.is_demo ?? false}, ${newTrackToken()})
       ON CONFLICT (id) DO NOTHING
       RETURNING *`;
     if (row) {
@@ -81,7 +84,7 @@ export async function upsertIncident(input: {
         channel: input.channel,
         fields: input.fields,
       });
-      emit("incident:update", row);
+      void emitIncident(row.id, "incident:update", row);
       return { incident: row, created: true, changed: Object.keys(input.fields) };
     }
   }
@@ -108,7 +111,7 @@ export async function upsertIncident(input: {
       channel: input.channel,
     }, "intake");
   }
-  emit("incident:update", row);
+  void emitIncident(input.id, "incident:update", row);
   return { incident: row!, created: false, changed };
 }
 
@@ -117,14 +120,14 @@ export async function patchIncident(id: string, patch: Partial<Record<keyof Inci
   const vals = patch as Record<string, unknown>;
   for (const k of ["triage", "escalation", "fields"]) if (k in vals) vals[k] = sql.json(vals[k] as never);
   const [row] = await sql<IncidentRow[]>`UPDATE incidents SET ${sql(vals as never, ...(cols as never[]))}, updated_at = now() WHERE id = ${id} RETURNING *`;
-  emit("incident:update", row);
+  void emitIncident(id, "incident:update", row);
   return row!;
 }
 
 export async function addTranscript(incidentId: string, speaker: "caller" | "agent" | "operator", text: string): Promise<void> {
   const [t] = await sql`INSERT INTO transcripts (incident_id, speaker, text) VALUES (${incidentId}, ${speaker}, ${text}) RETURNING *`;
   await sql`UPDATE incidents SET last_seen_at = now() WHERE id = ${incidentId}`;
-  emit("incident:transcript", t);
+  void emitIncident(incidentId, "incident:transcript", t);
 }
 
 export async function incidentDetail(id: string) {
@@ -136,8 +139,12 @@ export async function incidentDetail(id: string) {
     sql`SELECT p.*, a.callsign, a.type AS ambulance_type, a.base_name FROM dispatch_proposals p JOIN ambulances a ON a.id = p.ambulance_id WHERE p.incident_id = ${id} ORDER BY created_at`,
     sql`SELECT r.*, h.name AS hospital_name, h.trauma_level, h.lat AS hospital_lat, h.lng AS hospital_lng FROM hospital_requests r JOIN hospitals h ON h.id = r.hospital_id WHERE r.incident_id = ${id} ORDER BY sent_at, rank`,
   ]);
-  const [tracks] = await Promise.all([sql`SELECT * FROM ambulance_tracks WHERE incident_id = ${id}`]);
-  return { incident: inc, events, transcripts, proposals, hospital_requests: requests, tracks };
+  const [tracks, notifications, vitals] = await Promise.all([
+    sql`SELECT * FROM ambulance_tracks WHERE incident_id = ${id}`,
+    sql`SELECT * FROM notifications WHERE incident_id = ${id} ORDER BY sent_at`,
+    sql`SELECT * FROM vitals WHERE incident_id = ${id} ORDER BY at DESC`,
+  ]);
+  return { incident: inc, events, transcripts, proposals, hospital_requests: requests, tracks, notifications, vitals };
 }
 
 export function labelChannel(c: string): string {

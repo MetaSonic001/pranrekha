@@ -1,0 +1,2122 @@
+[
+ {
+  "kind": "fuel",
+  "name": "",
+  "ref": null,
+  "lat": 19.180627,
+  "lng": 84.724785,
+  "osm_id": "node/2278485291"
+ },
+ {
+  "kind": "fuel",
+  "name": "Indian Oil",
+  "ref": null,
+  "lat": 19.311105,
+  "lng": 84.833383,
+  "osm_id": "node/2377126221"
+ },
+ {
+  "kind": "fuel",
+  "name": "",
+  "ref": null,
+  "lat": 19.311727,
+  "lng": 84.785702,
+  "osm_id": "node/2461230448"
+ },
+ {
+  "kind": "fuel",
+  "name": "HP",
+  "ref": null,
+  "lat": 19.749074,
+  "lng": 85.207165,
+  "osm_id": "node/2935194243"
+ },
+ {
+  "kind": "toll",
+  "name": "",
+  "ref": null,
+  "lat": 19.638174,
+  "lng": 85.140147,
+  "osm_id": "node/2954631017"
+ },
+ {
+  "kind": "toll",
+  "name": "",
+  "ref": null,
+  "lat": 19.638245,
+  "lng": 85.140034,
+  "osm_id": "node/2954631018"
+ },
+ {
+  "kind": "fuel",
+  "name": "BP",
+  "ref": null,
+  "lat": 19.749265,
+  "lng": 85.207591,
+  "osm_id": "node/3098385745"
+ },
+ {
+  "kind": "fuel",
+  "name": "",
+  "ref": null,
+  "lat": 19.311402,
+  "lng": 84.803579,
+  "osm_id": "node/3516795417"
+ },
+ {
+  "kind": "bus_station",
+  "name": "Chatrapur Main Bus stand",
+  "ref": null,
+  "lat": 19.355596,
+  "lng": 84.987184,
+  "osm_id": "node/3599998019"
+ },
+ {
+  "kind": "fuel",
+  "name": "Bharat Petroleum",
+  "ref": null,
+  "lat": 19.351963,
+  "lng": 84.985067,
+  "osm_id": "node/6241106373"
+ },
+ {
+  "kind": "bus_station",
+  "name": "CHATRAPUR BUS STATION",
+  "ref": null,
+  "lat": 19.351127,
+  "lng": 84.981614,
+  "osm_id": "node/6392883202"
+ },
+ {
+  "kind": "bus_station",
+  "name": "APSRTC Bus Station , Ichapuram",
+  "ref": null,
+  "lat": 19.108815,
+  "lng": 84.683828,
+  "osm_id": "node/10831852884"
+ },
+ {
+  "kind": "bus_station",
+  "name": "Ichapuram Private Bus Stand",
+  "ref": null,
+  "lat": 19.113072,
+  "lng": 84.68433,
+  "osm_id": "node/10834383660"
+ },
+ {
+  "kind": "bus_station",
+  "name": "Dandu Gedda Bus Stop",
+  "ref": null,
+  "lat": 19.073846,
+  "lng": 84.65966,
+  "osm_id": "node/10855892487"
+ },
+ {
+  "kind": "bus_station",
+  "name": "Dandu Gedda Bus Stop",
+  "ref": null,
+  "lat": 19.07393,
+  "lng": 84.660143,
+  "osm_id": "node/10855892489"
+ },
+ {
+  "kind": "toll",
+  "name": "",
+  "ref": null,
+  "lat": 19.056282,
+  "lng": 84.640608,
+  "osm_id": "node/11074993935"
+ },
+ {
+  "kind": "toll",
+  "name": "",
+  "ref": null,
+  "lat": 19.056121,
+  "lng": 84.640803,
+  "osm_id": "node/11074993936"
+ },
+ {
+  "kind": "bus_station",
+  "name": "Lodduputti Junction Bus Stop",
+  "ref": null,
+  "lat": 19.092336,
+  "lng": 84.675289,
+  "osm_id": "node/11074993969"
+ },
+ {
+  "kind": "bus_station",
+  "name": "Gopalpur Main Bus Terminal",
+  "ref": null,
+  "lat": 19.258581,
+  "lng": 84.900472,
+  "osm_id": "node/11390744712"
+ },
+ {
+  "kind": "bus_station",
+  "name": "Dolagovindapuram Bus Stop",
+  "ref": null,
+  "lat": 19.064917,
+  "lng": 84.574721,
+  "osm_id": "node/11470091151"
+ },
+ {
+  "kind": "fuel",
+  "name": "",
+  "ref": null,
+  "lat": 19.183278,
+  "lng": 84.727763,
+  "osm_id": "node/11828831780"
+ },
+ {
+  "kind": "fuel",
+  "name": "",
+  "ref": null,
+  "lat": 19.194981,
+  "lng": 84.734654,
+  "osm_id": "node/11828831793"
+ },
+ {
+  "kind": "fuel",
+  "name": "",
+  "ref": null,
+  "lat": 19.201174,
+  "lng": 84.74289,
+  "osm_id": "node/11828831794"
+ },
+ {
+  "kind": "fuel",
+  "name": "",
+  "ref": null,
+  "lat": 19.204327,
+  "lng": 84.74366,
+  "osm_id": "node/11828831795"
+ },
+ {
+  "kind": "fuel",
+  "name": "Indian Oil",
+  "ref": null,
+  "lat": 19.309334,
+  "lng": 84.847053,
+  "osm_id": "node/12048874911"
+ },
+ {
+  "kind": "fuel",
+  "name": "Bharat Petroleum",
+  "ref": null,
+  "lat": 19.473059,
+  "lng": 84.746891,
+  "osm_id": "node/13071253784"
+ },
+ {
+  "kind": "bus_station",
+  "name": "Purushottampur Bus Stand",
+  "ref": null,
+  "lat": 19.520042,
+  "lng": 84.887749,
+  "osm_id": "node/13335978121"
+ },
+ {
+  "kind": "fuel",
+  "name": "Nayara",
+  "ref": null,
+  "lat": 19.508004,
+  "lng": 84.868276,
+  "osm_id": "node/13339928956"
+ },
+ {
+  "kind": "fuel",
+  "name": "HP",
+  "ref": null,
+  "lat": 19.507711,
+  "lng": 84.867464,
+  "osm_id": "node/13339928957"
+ },
+ {
+  "kind": "fuel",
+  "name": "Indian Oil",
+  "ref": null,
+  "lat": 19.541022,
+  "lng": 84.853499,
+  "osm_id": "node/13339951840"
+ },
+ {
+  "kind": "fuel",
+  "name": "HP",
+  "ref": null,
+  "lat": 19.533707,
+  "lng": 84.86559,
+  "osm_id": "node/13339951841"
+ },
+ {
+  "kind": "fuel",
+  "name": "Indian Oil",
+  "ref": null,
+  "lat": 19.498074,
+  "lng": 84.872714,
+  "osm_id": "node/13340031944"
+ },
+ {
+  "kind": "fuel",
+  "name": "Bharat Petroleum",
+  "ref": null,
+  "lat": 19.489656,
+  "lng": 84.876061,
+  "osm_id": "node/13340031945"
+ },
+ {
+  "kind": "fuel",
+  "name": "Indian Oil",
+  "ref": null,
+  "lat": 19.466015,
+  "lng": 84.950124,
+  "osm_id": "node/13368599954"
+ },
+ {
+  "kind": "fuel",
+  "name": "Indian Oil",
+  "ref": null,
+  "lat": 19.571864,
+  "lng": 84.675357,
+  "osm_id": "node/13466571859"
+ },
+ {
+  "kind": "bus_station",
+  "name": "",
+  "ref": null,
+  "lat": 19.482654,
+  "lng": 84.745452,
+  "osm_id": "node/13466577131"
+ },
+ {
+  "kind": "fuel",
+  "name": "Indian Oil",
+  "ref": null,
+  "lat": 19.548896,
+  "lng": 84.700872,
+  "osm_id": "node/13466583973"
+ },
+ {
+  "kind": "fuel",
+  "name": "Nayara",
+  "ref": null,
+  "lat": 19.551295,
+  "lng": 84.698807,
+  "osm_id": "node/13466585226"
+ },
+ {
+  "kind": "fuel",
+  "name": "HP",
+  "ref": null,
+  "lat": 19.435345,
+  "lng": 84.751915,
+  "osm_id": "node/13466605736"
+ },
+ {
+  "kind": "fuel",
+  "name": "HP",
+  "ref": null,
+  "lat": 19.409032,
+  "lng": 84.752118,
+  "osm_id": "node/13466651929"
+ },
+ {
+  "kind": "fuel",
+  "name": "Bharat Petroleum",
+  "ref": null,
+  "lat": 19.334566,
+  "lng": 84.76872,
+  "osm_id": "node/13466796846"
+ },
+ {
+  "kind": "fuel",
+  "name": "JIO BP",
+  "ref": null,
+  "lat": 19.345774,
+  "lng": 84.768534,
+  "osm_id": "node/13466814925"
+ },
+ {
+  "kind": "fuel",
+  "name": "Nayara",
+  "ref": null,
+  "lat": 19.603391,
+  "lng": 84.707802,
+  "osm_id": "node/13519051216"
+ },
+ {
+  "kind": "fuel",
+  "name": "Indian Oil",
+  "ref": null,
+  "lat": 19.588249,
+  "lng": 84.743928,
+  "osm_id": "node/13519060659"
+ },
+ {
+  "kind": "fuel",
+  "name": "Bharat Petroleum",
+  "ref": null,
+  "lat": 19.180682,
+  "lng": 84.766046,
+  "osm_id": "node/14483093108"
+ },
+ {
+  "kind": "fuel",
+  "name": "Indian Oil",
+  "ref": null,
+  "lat": 19.414669,
+  "lng": 84.868944,
+  "osm_id": "node/14484077612"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16;NH516A",
+  "ref": "NH16;NH516A",
+  "lat": 19.382377,
+  "lng": 85.038557,
+  "osm_id": "way/45009643"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.506783,
+  "lng": 85.08561,
+  "osm_id": "way/168244378"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH157",
+  "ref": "NH157",
+  "lat": 19.603084,
+  "lng": 84.669673,
+  "osm_id": "way/177954804"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH30",
+  "ref": "SH30",
+  "lat": 19.606997,
+  "lng": 84.674236,
+  "osm_id": "way/177954805"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH7",
+  "ref": "SH7",
+  "lat": 19.925441,
+  "lng": 84.576692,
+  "osm_id": "way/218122270"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH59",
+  "ref": "NH59",
+  "lat": 19.750509,
+  "lng": 84.439528,
+  "osm_id": "way/218122273"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH59",
+  "ref": "NH59",
+  "lat": 19.491522,
+  "lng": 84.734022,
+  "osm_id": "way/218122274"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH57",
+  "ref": "NH57",
+  "lat": 20.151819,
+  "lng": 85.178449,
+  "osm_id": "way/218284666"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH57",
+  "ref": "NH57",
+  "lat": 20.165884,
+  "lng": 85.008329,
+  "osm_id": "way/218284673"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16;NH516A",
+  "ref": "NH16;NH516A",
+  "lat": 19.382667,
+  "lng": 85.038527,
+  "osm_id": "way/218595330"
+ },
+ {
+  "kind": "bridge",
+  "name": "Behrampur Bypass",
+  "ref": "NH16",
+  "lat": 19.307859,
+  "lng": 84.845365,
+  "osm_id": "way/218616295"
+ },
+ {
+  "kind": "bridge",
+  "name": "Behrampur Bypass",
+  "ref": "NH16",
+  "lat": 19.307741,
+  "lng": 84.845418,
+  "osm_id": "way/218616303"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.074274,
+  "lng": 84.660261,
+  "osm_id": "way/218626912"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.070966,
+  "lng": 84.65732,
+  "osm_id": "way/218626915"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.074342,
+  "lng": 84.660132,
+  "osm_id": "way/218626919"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.071054,
+  "lng": 84.657227,
+  "osm_id": "way/218626923"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.077179,
+  "lng": 84.663003,
+  "osm_id": "way/218626926"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.077262,
+  "lng": 84.662909,
+  "osm_id": "way/218626930"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH7A",
+  "ref": "SH7A",
+  "lat": 20.108123,
+  "lng": 84.104489,
+  "osm_id": "way/229249433"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH21",
+  "ref": "SH21",
+  "lat": 19.923296,
+  "lng": 84.719465,
+  "osm_id": "way/229283888"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH21",
+  "ref": "SH21",
+  "lat": 19.94695,
+  "lng": 84.742863,
+  "osm_id": "way/229283889"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH21",
+  "ref": "SH21",
+  "lat": 19.965524,
+  "lng": 84.779685,
+  "osm_id": "way/229283890"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH21",
+  "ref": "SH21",
+  "lat": 19.917447,
+  "lng": 84.6,
+  "osm_id": "way/229283891"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH21",
+  "ref": "SH21",
+  "lat": 19.908234,
+  "lng": 84.613429,
+  "osm_id": "way/229283892"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH37",
+  "ref": "SH37",
+  "lat": 20.018545,
+  "lng": 84.627202,
+  "osm_id": "way/229319291"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH37",
+  "ref": "SH37",
+  "lat": 20.175439,
+  "lng": 84.752145,
+  "osm_id": "way/229319293"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH37",
+  "ref": "SH37",
+  "lat": 20.142243,
+  "lng": 84.737934,
+  "osm_id": "way/229319294"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH37",
+  "ref": "SH37",
+  "lat": 20.120947,
+  "lng": 84.709568,
+  "osm_id": "way/229319295"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH37",
+  "ref": "SH37",
+  "lat": 20.135313,
+  "lng": 84.730977,
+  "osm_id": "way/229319297"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH37",
+  "ref": "SH37",
+  "lat": 20.123585,
+  "lng": 84.711705,
+  "osm_id": "way/229319301"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.603537,
+  "lng": 85.114232,
+  "osm_id": "way/229502650"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH30",
+  "ref": "SH30",
+  "lat": 19.619769,
+  "lng": 84.962947,
+  "osm_id": "way/229502654"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH30",
+  "ref": "SH30",
+  "lat": 19.601068,
+  "lng": 84.720793,
+  "osm_id": "way/229502655"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH30",
+  "ref": "SH30",
+  "lat": 19.588718,
+  "lng": 84.743848,
+  "osm_id": "way/229502656"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH33",
+  "ref": "SH33",
+  "lat": 19.920773,
+  "lng": 84.900716,
+  "osm_id": "way/229502663"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH33",
+  "ref": "SH33",
+  "lat": 19.876538,
+  "lng": 84.8447,
+  "osm_id": "way/229502665"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH21",
+  "ref": "SH21",
+  "lat": 19.940768,
+  "lng": 84.913525,
+  "osm_id": "way/229513573"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH326",
+  "ref": "NH326",
+  "lat": 19.40327,
+  "lng": 84.526643,
+  "osm_id": "way/232113654"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH326",
+  "ref": "NH326",
+  "lat": 19.469798,
+  "lng": 84.134434,
+  "osm_id": "way/232113656"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH326",
+  "ref": "NH326",
+  "lat": 19.383971,
+  "lng": 84.560367,
+  "osm_id": "way/232113658"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH326",
+  "ref": "NH326",
+  "lat": 19.488233,
+  "lng": 84.169741,
+  "osm_id": "way/232113659"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH17",
+  "ref": "SH17",
+  "lat": 19.369634,
+  "lng": 84.588506,
+  "osm_id": "way/232113660"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH326",
+  "ref": "NH326",
+  "lat": 19.444779,
+  "lng": 84.261314,
+  "osm_id": "way/232113661"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH17",
+  "ref": "SH17",
+  "lat": 19.353727,
+  "lng": 84.743353,
+  "osm_id": "way/232113662"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH326",
+  "ref": "NH326",
+  "lat": 19.484895,
+  "lng": 84.423168,
+  "osm_id": "way/232113663"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH326",
+  "ref": "NH326",
+  "lat": 19.563676,
+  "lng": 84.62492,
+  "osm_id": "way/232147218"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chikiti - Digapahandi - Aska Road",
+  "ref": "SH 29",
+  "lat": 19.289082,
+  "lng": 84.549521,
+  "osm_id": "way/232147220"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH326",
+  "ref": "NH326",
+  "lat": 19.441872,
+  "lng": 84.581473,
+  "osm_id": "way/232147222"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH326",
+  "ref": "NH326",
+  "lat": 19.509642,
+  "lng": 84.605528,
+  "osm_id": "way/232147224"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH326",
+  "ref": "NH326",
+  "lat": 19.525338,
+  "lng": 84.61398,
+  "osm_id": "way/232147226"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH59",
+  "ref": "NH59",
+  "lat": 19.828067,
+  "lng": 84.329323,
+  "osm_id": "way/232498081"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH32",
+  "ref": "SH32",
+  "lat": 19.35328,
+  "lng": 84.871882,
+  "osm_id": "way/232517553"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH32",
+  "ref": "SH32",
+  "lat": 19.47585,
+  "lng": 84.87816,
+  "osm_id": "way/232517554"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH32",
+  "ref": "SH32",
+  "lat": 19.384692,
+  "lng": 84.878976,
+  "osm_id": "way/232517556"
+ },
+ {
+  "kind": "bridge",
+  "name": "Ranajhali Bridge",
+  "ref": "SH32",
+  "lat": 19.504396,
+  "lng": 84.865868,
+  "osm_id": "way/232517557"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH157",
+  "ref": "NH157",
+  "lat": 19.787494,
+  "lng": 84.606369,
+  "osm_id": "way/232597468"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH157",
+  "ref": "NH157",
+  "lat": 19.832162,
+  "lng": 84.597188,
+  "osm_id": "way/232597470"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH157",
+  "ref": "NH157",
+  "lat": 19.936644,
+  "lng": 84.571759,
+  "osm_id": "way/232597471"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH157",
+  "ref": "NH157",
+  "lat": 20.084872,
+  "lng": 84.46913,
+  "osm_id": "way/232597472"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH157",
+  "ref": "NH157",
+  "lat": 19.719889,
+  "lng": 84.639607,
+  "osm_id": "way/232597473"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH36",
+  "ref": "SH36",
+  "lat": 19.728642,
+  "lng": 84.440557,
+  "osm_id": "way/237915056"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH36",
+  "ref": "SH36",
+  "lat": 19.514074,
+  "lng": 84.618564,
+  "osm_id": "way/237915057"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH36",
+  "ref": "SH36",
+  "lat": 19.504464,
+  "lng": 84.651679,
+  "osm_id": "way/237915058"
+ },
+ {
+  "kind": "bridge",
+  "name": "Berhampur - Tamana - Chikiti Road",
+  "ref": "SH 22",
+  "lat": 19.23733,
+  "lng": 84.691934,
+  "osm_id": "way/238031451"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chikiti - Surangi - Mandarada Road",
+  "ref": "SH 22",
+  "lat": 19.154231,
+  "lng": 84.510576,
+  "osm_id": "way/238031453"
+ },
+ {
+  "kind": "bridge",
+  "name": "Berhampur - Tamana - Chikiti Road",
+  "ref": "SH 22",
+  "lat": 19.300516,
+  "lng": 84.747712,
+  "osm_id": "way/238031454"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chikiti - Surangi - Mandarada Road",
+  "ref": "SH 22",
+  "lat": 19.1615,
+  "lng": 84.590819,
+  "osm_id": "way/238031455"
+ },
+ {
+  "kind": "bridge",
+  "name": "Berhampur - Tamana - Chikiti Road",
+  "ref": "SH 22",
+  "lat": 19.225562,
+  "lng": 84.663324,
+  "osm_id": "way/238031456"
+ },
+ {
+  "kind": "bridge",
+  "name": "Berhampur - Tamana - Chikiti Road",
+  "ref": "SH 22",
+  "lat": 19.230483,
+  "lng": 84.670789,
+  "osm_id": "way/238031457"
+ },
+ {
+  "kind": "bridge",
+  "name": "Berhampur - Tamana - Chikiti Road",
+  "ref": "SH 22",
+  "lat": 19.233555,
+  "lng": 84.682406,
+  "osm_id": "way/238031459"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chikiti - Surangi - Mandarada Road",
+  "ref": "SH 22",
+  "lat": 19.144793,
+  "lng": 84.437143,
+  "osm_id": "way/238031460"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.506636,
+  "lng": 85.08562,
+  "osm_id": "way/238744363"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.09494,
+  "lng": 84.682616,
+  "osm_id": "way/238744365"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH59",
+  "ref": "NH59",
+  "lat": 19.665473,
+  "lng": 84.569141,
+  "osm_id": "way/240697418"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH21",
+  "ref": "SH21",
+  "lat": 19.954029,
+  "lng": 84.924161,
+  "osm_id": "way/247020583"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH30",
+  "ref": "SH30",
+  "lat": 19.865973,
+  "lng": 84.645488,
+  "osm_id": "way/247054104"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH21",
+  "ref": "SH21",
+  "lat": 19.919739,
+  "lng": 84.596211,
+  "osm_id": "way/247586338"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH37",
+  "ref": "SH37",
+  "lat": 20.10905,
+  "lng": 84.695705,
+  "osm_id": "way/247586343"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH37",
+  "ref": "SH37",
+  "lat": 19.937069,
+  "lng": 84.592625,
+  "osm_id": "way/247586344"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH37",
+  "ref": "SH37",
+  "lat": 20.140408,
+  "lng": 84.736396,
+  "osm_id": "way/247586345"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH157",
+  "ref": "NH157",
+  "lat": 19.604941,
+  "lng": 84.671546,
+  "osm_id": "way/258626119"
+ },
+ {
+  "kind": "fuel",
+  "name": "Bhambra Highway Service Station",
+  "ref": null,
+  "lat": 19.323366,
+  "lng": 84.86937,
+  "osm_id": "way/292510723"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.604421,
+  "lng": 85.11711,
+  "osm_id": "way/292510724"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.605011,
+  "lng": 85.116663,
+  "osm_id": "way/292510725"
+ },
+ {
+  "kind": "fuel",
+  "name": "Indian Oil",
+  "ref": null,
+  "lat": 19.546836,
+  "lng": 85.089271,
+  "osm_id": "way/292510747"
+ },
+ {
+  "kind": "fuel",
+  "name": "Indian Oil",
+  "ref": null,
+  "lat": 19.680157,
+  "lng": 85.174055,
+  "osm_id": "way/292510748"
+ },
+ {
+  "kind": "fuel",
+  "name": "Bharat Petroleum",
+  "ref": null,
+  "lat": 19.347124,
+  "lng": 84.957944,
+  "osm_id": "way/292510749"
+ },
+ {
+  "kind": "fuel",
+  "name": "Hindustan Petroleum",
+  "ref": null,
+  "lat": 19.498464,
+  "lng": 85.088219,
+  "osm_id": "way/292510750"
+ },
+ {
+  "kind": "fuel",
+  "name": "Indian Oil",
+  "ref": null,
+  "lat": 19.623664,
+  "lng": 85.128659,
+  "osm_id": "way/292510751"
+ },
+ {
+  "kind": "fuel",
+  "name": "Indian Oil",
+  "ref": null,
+  "lat": 19.35089,
+  "lng": 84.973851,
+  "osm_id": "way/292510753"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH59",
+  "ref": "NH59",
+  "lat": 19.403418,
+  "lng": 84.75088,
+  "osm_id": "way/292827955"
+ },
+ {
+  "kind": "fuel",
+  "name": "Petrol pump",
+  "ref": null,
+  "lat": 19.749249,
+  "lng": 85.207614,
+  "osm_id": "way/305237610"
+ },
+ {
+  "kind": "bridge",
+  "name": "",
+  "ref": null,
+  "lat": 19.286416,
+  "lng": 84.786712,
+  "osm_id": "way/343206989"
+ },
+ {
+  "kind": "bus_station",
+  "name": "Brahmapur New Bus Stand",
+  "ref": null,
+  "lat": 19.312568,
+  "lng": 84.802496,
+  "osm_id": "way/343210200"
+ },
+ {
+  "kind": "bridge",
+  "name": "Behrampur Bypass",
+  "ref": "NH16",
+  "lat": 19.287309,
+  "lng": 84.800162,
+  "osm_id": "way/343211953"
+ },
+ {
+  "kind": "bridge",
+  "name": "Behrampur Bypass",
+  "ref": "NH16",
+  "lat": 19.287437,
+  "lng": 84.800068,
+  "osm_id": "way/343211954"
+ },
+ {
+  "kind": "bridge",
+  "name": "Behrampur Bypass",
+  "ref": "NH16",
+  "lat": 19.298231,
+  "lng": 84.828638,
+  "osm_id": "way/343263688"
+ },
+ {
+  "kind": "bridge",
+  "name": "Behrampur Bypass",
+  "ref": "NH16",
+  "lat": 19.298359,
+  "lng": 84.8286,
+  "osm_id": "way/343263689"
+ },
+ {
+  "kind": "bridge",
+  "name": "Berhampur - Tamana - Chikiti Road",
+  "ref": "SH 22",
+  "lat": 19.307343,
+  "lng": 84.768412,
+  "osm_id": "way/343679463"
+ },
+ {
+  "kind": "bridge",
+  "name": "Behrampur Bypass",
+  "ref": "NH16",
+  "lat": 19.277766,
+  "lng": 84.783456,
+  "osm_id": "way/343680668"
+ },
+ {
+  "kind": "bridge",
+  "name": "Behrampur Bypass",
+  "ref": "NH16",
+  "lat": 19.277838,
+  "lng": 84.783328,
+  "osm_id": "way/343680669"
+ },
+ {
+  "kind": "bridge",
+  "name": "",
+  "ref": null,
+  "lat": 19.297619,
+  "lng": 84.781144,
+  "osm_id": "way/344996737"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH36",
+  "ref": "SH36",
+  "lat": 19.630805,
+  "lng": 84.440817,
+  "osm_id": "way/373852193"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH36",
+  "ref": "SH36",
+  "lat": 19.643071,
+  "lng": 84.418054,
+  "osm_id": "way/373852194"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH326A",
+  "ref": "NH326A",
+  "lat": 19.223309,
+  "lng": 84.262302,
+  "osm_id": "way/374169328"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH516A",
+  "ref": "NH516A",
+  "lat": 19.272837,
+  "lng": 84.903974,
+  "osm_id": "way/395910166"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH516A",
+  "ref": "NH516A",
+  "lat": 19.46667,
+  "lng": 85.13982,
+  "osm_id": "way/397359089"
+ },
+ {
+  "kind": "bridge",
+  "name": "Behrampur Bypass",
+  "ref": "NH16",
+  "lat": 19.281907,
+  "lng": 84.790365,
+  "osm_id": "way/401431361"
+ },
+ {
+  "kind": "bridge",
+  "name": "Behrampur Bypass",
+  "ref": "NH16",
+  "lat": 19.281795,
+  "lng": 84.790469,
+  "osm_id": "way/401431362"
+ },
+ {
+  "kind": "bridge",
+  "name": "Khandapada - Nayagarh Road",
+  "ref": null,
+  "lat": 20.169832,
+  "lng": 85.111177,
+  "osm_id": "way/485105901"
+ },
+ {
+  "kind": "bridge",
+  "name": "Khandapada - Nayagarh Road",
+  "ref": null,
+  "lat": 20.15983,
+  "lng": 85.110151,
+  "osm_id": "way/485105902"
+ },
+ {
+  "kind": "fuel",
+  "name": "petrol pump",
+  "ref": null,
+  "lat": 19.312235,
+  "lng": 84.793941,
+  "osm_id": "way/517897066"
+ },
+ {
+  "kind": "fuel",
+  "name": "petrol Pump",
+  "ref": null,
+  "lat": 19.311893,
+  "lng": 84.793358,
+  "osm_id": "way/517924282"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.095179,
+  "lng": 84.682488,
+  "osm_id": "way/568703896"
+ },
+ {
+  "kind": "bridge",
+  "name": "Behrampur Bypass",
+  "ref": "NH16",
+  "lat": 19.30569,
+  "lng": 84.841985,
+  "osm_id": "way/636960079"
+ },
+ {
+  "kind": "bridge",
+  "name": "Behrampur Bypass",
+  "ref": "NH16",
+  "lat": 19.305545,
+  "lng": 84.842017,
+  "osm_id": "way/636960080"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.735699,
+  "lng": 85.18459,
+  "osm_id": "way/636960083"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.735729,
+  "lng": 85.184445,
+  "osm_id": "way/636960085"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.78492,
+  "lng": 85.216383,
+  "osm_id": "way/636960091"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.785032,
+  "lng": 85.216287,
+  "osm_id": "way/636960093"
+ },
+ {
+  "kind": "bridge",
+  "name": "Sompeta - Kaviti - Edupuram Road",
+  "ref": "SH82",
+  "lat": 19.076612,
+  "lng": 84.701242,
+  "osm_id": "way/640353114"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH21",
+  "ref": "SH21",
+  "lat": 20.026724,
+  "lng": 85.078328,
+  "osm_id": "way/660017455"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH30",
+  "ref": "SH30",
+  "lat": 19.743135,
+  "lng": 84.705125,
+  "osm_id": "way/660179757"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.534843,
+  "lng": 85.087266,
+  "osm_id": "way/664012534"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.534862,
+  "lng": 85.087131,
+  "osm_id": "way/664012536"
+ },
+ {
+  "kind": "bridge",
+  "name": "GopalPur Road",
+  "ref": "NH59",
+  "lat": 19.310906,
+  "lng": 84.841016,
+  "osm_id": "way/683474799"
+ },
+ {
+  "kind": "bridge",
+  "name": "Madhapur Road",
+  "ref": "36",
+  "lat": 19.385856,
+  "lng": 85.025716,
+  "osm_id": "way/683647804"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH516A",
+  "ref": "NH516A",
+  "lat": 19.340649,
+  "lng": 84.974465,
+  "osm_id": "way/684708323"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.328704,
+  "lng": 84.894495,
+  "osm_id": "way/684990722"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.328781,
+  "lng": 84.894479,
+  "osm_id": "way/684990723"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH31",
+  "ref": "SH31",
+  "lat": 19.501336,
+  "lng": 84.957367,
+  "osm_id": "way/685479069"
+ },
+ {
+  "kind": "bridge",
+  "name": "Tara tarini temple road",
+  "ref": "SH36",
+  "lat": 19.413612,
+  "lng": 85.009807,
+  "osm_id": "way/711304108"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH36",
+  "ref": "SH36",
+  "lat": 19.479633,
+  "lng": 84.772261,
+  "osm_id": "way/717142785"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH31",
+  "ref": "SH31",
+  "lat": 19.432998,
+  "lng": 85.066569,
+  "osm_id": "way/719465861"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH31",
+  "ref": "SH31",
+  "lat": 19.47695,
+  "lng": 85.009058,
+  "osm_id": "way/719471054"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH31",
+  "ref": "SH31",
+  "lat": 19.489855,
+  "lng": 84.995064,
+  "osm_id": "way/719471058"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH31",
+  "ref": "SH31",
+  "lat": 19.501177,
+  "lng": 84.953495,
+  "osm_id": "way/719471061"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH31",
+  "ref": "SH31",
+  "lat": 19.504867,
+  "lng": 84.930697,
+  "osm_id": "way/719471062"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH31",
+  "ref": "SH31",
+  "lat": 19.514211,
+  "lng": 84.899947,
+  "osm_id": "way/719471067"
+ },
+ {
+  "kind": "fuel",
+  "name": "Relaince Petrolpump",
+  "ref": null,
+  "lat": 19.327092,
+  "lng": 84.883174,
+  "osm_id": "way/720201017"
+ },
+ {
+  "kind": "fuel",
+  "name": "HP",
+  "ref": null,
+  "lat": 19.327128,
+  "lng": 84.884781,
+  "osm_id": "way/720201018"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH32",
+  "ref": "SH32",
+  "lat": 19.391971,
+  "lng": 84.876953,
+  "osm_id": "way/721120035"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH59",
+  "ref": "NH59",
+  "lat": 19.505967,
+  "lng": 84.720835,
+  "osm_id": "way/734184201"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH516A",
+  "ref": "NH516A",
+  "lat": 19.545738,
+  "lng": 85.240706,
+  "osm_id": "way/746292498"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chikiti - Surangi - Mandarada Road",
+  "ref": "SH 22",
+  "lat": 19.162914,
+  "lng": 84.57519,
+  "osm_id": "way/793276612"
+ },
+ {
+  "kind": "bridge",
+  "name": "Bellaguntha Road",
+  "ref": null,
+  "lat": 19.965167,
+  "lng": 84.676697,
+  "osm_id": "way/955947869"
+ },
+ {
+  "kind": "bridge",
+  "name": "Bellaguntha Road",
+  "ref": null,
+  "lat": 19.977164,
+  "lng": 84.68132,
+  "osm_id": "way/955947871"
+ },
+ {
+  "kind": "bridge",
+  "name": "Bellaguntha Road",
+  "ref": null,
+  "lat": 19.986615,
+  "lng": 84.685058,
+  "osm_id": "way/955947873"
+ },
+ {
+  "kind": "bridge",
+  "name": "Bellaguntha Road",
+  "ref": null,
+  "lat": 20.025202,
+  "lng": 84.690226,
+  "osm_id": "way/955947875"
+ },
+ {
+  "kind": "bridge",
+  "name": "Bellaguntha Road",
+  "ref": null,
+  "lat": 20.039621,
+  "lng": 84.673705,
+  "osm_id": "way/955947877"
+ },
+ {
+  "kind": "bridge",
+  "name": "Bellaguntha Road",
+  "ref": null,
+  "lat": 20.031434,
+  "lng": 84.68673,
+  "osm_id": "way/955947879"
+ },
+ {
+  "kind": "bridge",
+  "name": "",
+  "ref": null,
+  "lat": 19.281145,
+  "lng": 84.783614,
+  "osm_id": "way/1201679477"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH7A",
+  "ref": "SH7A",
+  "lat": 20.123432,
+  "lng": 84.367334,
+  "osm_id": "way/1220693494"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH7A",
+  "ref": "SH7A",
+  "lat": 20.132058,
+  "lng": 84.369092,
+  "osm_id": "way/1220693498"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.092055,
+  "lng": 84.676042,
+  "osm_id": "way/1273875857"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.091953,
+  "lng": 84.676093,
+  "osm_id": "way/1273875859"
+ },
+ {
+  "kind": "fuel",
+  "name": "",
+  "ref": null,
+  "lat": 19.166816,
+  "lng": 84.714298,
+  "osm_id": "way/1273875861"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.122333,
+  "lng": 84.702806,
+  "osm_id": "way/1285579618"
+ },
+ {
+  "kind": "bridge",
+  "name": "Naya Jagannath Sadak",
+  "ref": null,
+  "lat": 20.099201,
+  "lng": 85.168089,
+  "osm_id": "way/1301312903"
+ },
+ {
+  "kind": "bridge",
+  "name": "",
+  "ref": null,
+  "lat": 19.279795,
+  "lng": 84.784123,
+  "osm_id": "way/1356424112"
+ },
+ {
+  "kind": "bridge",
+  "name": "",
+  "ref": null,
+  "lat": 19.279938,
+  "lng": 84.784057,
+  "osm_id": "way/1356424113"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16;NH516A",
+  "ref": "NH16;NH516A",
+  "lat": 19.406013,
+  "lng": 85.06841,
+  "osm_id": "way/1356881929"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16;NH516A",
+  "ref": "NH16;NH516A",
+  "lat": 19.405963,
+  "lng": 85.068548,
+  "osm_id": "way/1356881931"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16;NH516A",
+  "ref": "NH16;NH516A",
+  "lat": 19.448959,
+  "lng": 85.07934,
+  "osm_id": "way/1356884501"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16;NH516A",
+  "ref": "NH16;NH516A",
+  "lat": 19.448945,
+  "lng": 85.079434,
+  "osm_id": "way/1356884503"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.483185,
+  "lng": 85.088249,
+  "osm_id": "way/1357221326"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.483184,
+  "lng": 85.0884,
+  "osm_id": "way/1357221328"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.501557,
+  "lng": 85.087891,
+  "osm_id": "way/1357222353"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.501554,
+  "lng": 85.088051,
+  "osm_id": "way/1357222355"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.552782,
+  "lng": 85.089899,
+  "osm_id": "way/1357526331"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.552748,
+  "lng": 85.09005,
+  "osm_id": "way/1357526333"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.53844,
+  "lng": 85.089764,
+  "osm_id": "way/1357526337"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.538494,
+  "lng": 85.089591,
+  "osm_id": "way/1357526340"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.648602,
+  "lng": 85.147766,
+  "osm_id": "way/1361401718"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.648648,
+  "lng": 85.147655,
+  "osm_id": "way/1361401719"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH31",
+  "ref": "SH31",
+  "lat": 19.521762,
+  "lng": 84.879397,
+  "osm_id": "way/1361608047"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH31",
+  "ref": "SH31",
+  "lat": 19.521683,
+  "lng": 84.879366,
+  "osm_id": "way/1361608049"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.619379,
+  "lng": 85.122651,
+  "osm_id": "way/1363066206"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.61925,
+  "lng": 85.12275,
+  "osm_id": "way/1363066208"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.656718,
+  "lng": 85.154364,
+  "osm_id": "way/1363067004"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.656651,
+  "lng": 85.154468,
+  "osm_id": "way/1363067006"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.663239,
+  "lng": 85.159019,
+  "osm_id": "way/1363069866"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.663162,
+  "lng": 85.159115,
+  "osm_id": "way/1363069868"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.690396,
+  "lng": 85.177813,
+  "osm_id": "way/1363069875"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.69038,
+  "lng": 85.177955,
+  "osm_id": "way/1363069877"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.702434,
+  "lng": 85.180194,
+  "osm_id": "way/1363070650"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.702448,
+  "lng": 85.180052,
+  "osm_id": "way/1363070652"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.461181,
+  "lng": 85.081914,
+  "osm_id": "way/1364930649"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.461213,
+  "lng": 85.081816,
+  "osm_id": "way/1364930651"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.726588,
+  "lng": 85.18385,
+  "osm_id": "way/1366200861"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.726667,
+  "lng": 85.184023,
+  "osm_id": "way/1366200863"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.731999,
+  "lng": 85.184713,
+  "osm_id": "way/1366201596"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.732,
+  "lng": 85.184845,
+  "osm_id": "way/1366201598"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.774556,
+  "lng": 85.209234,
+  "osm_id": "way/1366205717"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.774495,
+  "lng": 85.209351,
+  "osm_id": "way/1366205719"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.765884,
+  "lng": 85.198837,
+  "osm_id": "way/1370437973"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chilika Bypass",
+  "ref": "NH16",
+  "lat": 19.766003,
+  "lng": 85.198778,
+  "osm_id": "way/1370437975"
+ },
+ {
+  "kind": "bridge",
+  "name": "Chikiti - Digapahandi - Aska Road",
+  "ref": "SH 29",
+  "lat": 19.355821,
+  "lng": 84.565366,
+  "osm_id": "way/1416314159"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH326",
+  "ref": "NH326",
+  "lat": 19.410722,
+  "lng": 84.576617,
+  "osm_id": "way/1416314172"
+ },
+ {
+  "kind": "bridge",
+  "name": "GopalPur Road",
+  "ref": "NH59",
+  "lat": 19.312032,
+  "lng": 84.836998,
+  "osm_id": "way/1455968708"
+ },
+ {
+  "kind": "bridge",
+  "name": "Naya Jagannath Sadak",
+  "ref": null,
+  "lat": 20.106867,
+  "lng": 85.158541,
+  "osm_id": "way/1463604868"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH59",
+  "ref": "NH59",
+  "lat": 19.832392,
+  "lng": 84.328491,
+  "osm_id": "way/1467473159"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH59",
+  "ref": "NH59",
+  "lat": 19.848723,
+  "lng": 84.271738,
+  "osm_id": "way/1467473161"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH59",
+  "ref": "NH59",
+  "lat": 19.780873,
+  "lng": 84.384203,
+  "osm_id": "way/1467910909"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH326",
+  "ref": "NH326",
+  "lat": 19.431864,
+  "lng": 84.275745,
+  "osm_id": "way/1468148730"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH31",
+  "ref": "SH31",
+  "lat": 19.528652,
+  "lng": 84.871281,
+  "osm_id": "way/1479215834"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.061367,
+  "lng": 84.645518,
+  "osm_id": "way/1507824186"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.061269,
+  "lng": 84.645598,
+  "osm_id": "way/1507824188"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.085654,
+  "lng": 84.670447,
+  "osm_id": "way/1507824190"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.08574,
+  "lng": 84.670309,
+  "osm_id": "way/1507824192"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.122287,
+  "lng": 84.702665,
+  "osm_id": "way/1507824206"
+ },
+ {
+  "kind": "fuel",
+  "name": "",
+  "ref": null,
+  "lat": 19.132995,
+  "lng": 84.70538,
+  "osm_id": "way/1507824208"
+ },
+ {
+  "kind": "fuel",
+  "name": "",
+  "ref": null,
+  "lat": 19.128322,
+  "lng": 84.703892,
+  "osm_id": "way/1507824209"
+ },
+ {
+  "kind": "fuel",
+  "name": "",
+  "ref": null,
+  "lat": 19.126906,
+  "lng": 84.70482,
+  "osm_id": "way/1507824210"
+ },
+ {
+  "kind": "fuel",
+  "name": "",
+  "ref": null,
+  "lat": 19.131922,
+  "lng": 84.705002,
+  "osm_id": "way/1507824213"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.156713,
+  "lng": 84.709288,
+  "osm_id": "way/1507824215"
+ },
+ {
+  "kind": "bridge",
+  "name": "NH16",
+  "ref": "NH16",
+  "lat": 19.15664,
+  "lng": 84.709414,
+  "osm_id": "way/1507824216"
+ },
+ {
+  "kind": "bridge",
+  "name": "SH7A",
+  "ref": "SH7A",
+  "lat": 20.059249,
+  "lng": 84.193337,
+  "osm_id": "way/1574852393"
+ },
+ {
+  "kind": "bus_station",
+  "name": "Chatrapur Main Bus Stand",
+  "ref": null,
+  "lat": 19.351191,
+  "lng": 84.981525,
+  "osm_id": "relation/10840448"
+ }
+]

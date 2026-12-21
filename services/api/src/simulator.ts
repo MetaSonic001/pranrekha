@@ -64,12 +64,15 @@ export async function startLeg(incidentId: string, ambulanceId: string, leg: Leg
     `${amb.callsign} ${leg === "to_scene" ? "heading to scene" : "transporting patient to hospital"}: ${r.distance_km.toFixed(1)} km, real ETA ${r.duration_min.toFixed(0)} min (demo runs ${env.SIM_SPEEDUP}× faster)`,
     { route_source: r.source, eta_min: r.duration_min, distance_km: r.distance_km, coords: r.coords },
   );
-  emit("ambulance:track", { incident_id: incidentId, ambulance_id: ambulanceId, leg, coords: r.coords, duration_s: simDuration });
+  const track = { incident_id: incidentId, ambulance_id: ambulanceId, leg, coords: r.coords, duration_s: simDuration };
+  emit("ambulance:track", track);
+  emit("ambulance:track", track, `crew:${ambulanceId}`);
 }
 
 export async function maybeStartTransport(incidentId: string): Promise<void> {
   const inc = await getIncidentRow(incidentId);
   if (!inc || inc.status !== "on_scene" || !inc.destination_hospital_id || !inc.assigned_ambulance_id) return;
+  if (inc.crew_status) return; // a crew is using the crew app: they decide when to leave scene
   await startLeg(incidentId, inc.assigned_ambulance_id, "to_hospital");
 }
 
@@ -83,17 +86,23 @@ export async function tick(): Promise<void> {
     const frac = Math.min(1, elapsed / l.duration_s);
     const [lng, lat] = positionAt(l.coords, frac);
     await sql`UPDATE ambulances SET lat=${lat}, lng=${lng}, updated_at=now() WHERE id=${l.ambulance_id}`;
-    emit("ambulance:position", { ambulance_id: l.ambulance_id, incident_id: l.incident_id, lat, lng, leg: l.leg, progress: frac });
+    const pos = { ambulance_id: l.ambulance_id, incident_id: l.incident_id, lat, lng, leg: l.leg, progress: frac, remaining_s: Math.max(0, l.duration_s - elapsed) };
+    emit("ambulance:position", pos);
+    emit("ambulance:position", pos, `crew:${l.ambulance_id}`);
     if (frac >= 1) {
       if (l.leg === "to_scene") {
+        const [cur] = await sql`SELECT status FROM incidents WHERE id=${l.incident_id}`;
+        if (cur?.status !== "dispatched") continue;
         await patchIncident(l.incident_id, { status: "on_scene" });
-        await appendEvent(l.incident_id, "adapter", "ambulance.on_scene", "Ambulance crew reached the scene (SIM crew app)", {});
+        await appendEvent(l.incident_id, "adapter", "ambulance.on_scene", "Ambulance reached the scene (GPS geofence, SIM)", {});
         await notifyVoice(l.incident_id, "ambulance.on_scene");
         // Scene time ~ compressed; then transport if a hospital has accepted
         setTimeout(() => void maybeStartTransport(l.incident_id), 8000);
       } else {
+        const [cur] = await sql`SELECT status FROM incidents WHERE id=${l.incident_id}`;
+        if (cur?.status !== "transporting") continue;
         await patchIncident(l.incident_id, { status: "at_hospital" });
-        await appendEvent(l.incident_id, "adapter", "ambulance.at_hospital", "Ambulance arrived at receiving hospital — awaiting handover confirmation", {});
+        await appendEvent(l.incident_id, "adapter", "ambulance.at_hospital", "Ambulance arrived at receiving hospital (GPS geofence, SIM) — awaiting handover confirmation", {});
       }
     }
   }

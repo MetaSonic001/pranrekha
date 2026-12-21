@@ -22,8 +22,19 @@ afterAll(async () => {
   await sql.end();
 });
 
-const put = (id: string, body: object) => app.inject({ method: "PUT", url: `/incidents/${id}`, payload: body });
-const get = async (id: string) => (await app.inject({ url: `/incidents/${id}` })).json().data;
+const SVC = { authorization: "Bearer test-service-token-0123456789abcdef" };
+const tokens: Record<string, string> = {};
+async function login(userId: string): Promise<Record<string, string>> {
+  if (!tokens[userId]) {
+    const r = await app.inject({ method: "POST", url: "/auth/login", payload: { user_id: userId, pin: "2468" } });
+    expect(r.statusCode, r.body).toBe(200);
+    tokens[userId] = r.json().data.token;
+  }
+  return { authorization: `Bearer ${tokens[userId]}` };
+}
+// The voice bot / SOS clients are public for PUT; reads use the service token like the voice bot does.
+const put = (id: string, body: object) => app.inject({ method: "PUT", url: `/incidents/${id}`, payload: body, headers: SVC });
+const get = async (id: string) => (await app.inject({ url: `/incidents/${id}`, headers: SVC })).json().data;
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 describe("crash-to-care flow", () => {
@@ -60,9 +71,9 @@ describe("crash-to-care flow", () => {
     let d = await get(id);
     const p = d.proposals.find((x: { status: string }) => x.status === "proposed");
     expect(["ALS", "BLS", "NHAI_1033"]).toContain(p.ambulance_type);
-    const r = await app.inject({ method: "POST", url: `/dispatch/${p.id}/approve`, payload: { operator: "Priya Mohanty" } });
+    const r = await app.inject({ method: "POST", url: `/dispatch/${p.id}/approve`, payload: {}, headers: await login("u-priya") });
     expect(r.json().ok).toBe(true);
-    const again = await app.inject({ method: "POST", url: `/dispatch/${p.id}/approve`, payload: { operator: "Priya Mohanty" } });
+    const again = await app.inject({ method: "POST", url: `/dispatch/${p.id}/approve`, payload: {}, headers: await login("u-priya") });
     expect(again.statusCode).toBe(409); // idempotent: no double dispatch
     await wait(1600);
     d = await get(id);
@@ -74,9 +85,9 @@ describe("crash-to-care flow", () => {
     let d = await get(id);
     const bcms = d.hospital_requests.find((r: { hospital_id: string }) => r.hospital_id === "bcms");
     const mkcg = d.hospital_requests.find((r: { hospital_id: string }) => r.hospital_id === "mkcg");
-    await app.inject({ method: "POST", url: `/hospital-requests/${bcms.id}/respond`, payload: { decision: "declined", responder: "Dr. Swati Patnaik", note: "Neurosurgeon unavailable tonight" } });
+    await app.inject({ method: "POST", url: `/hospital-requests/${bcms.id}/respond`, payload: { decision: "declined", reason_code: "no_neurosurgeon", note: "on leave tonight" }, headers: await login("u-swati") });
     await runCoordinator(id); // escalation asks the next eligible one
-    const r = await app.inject({ method: "POST", url: `/hospital-requests/${mkcg.id}/respond`, payload: { decision: "accepted", responder: "Dr. Anil Behera" } });
+    const r = await app.inject({ method: "POST", url: `/hospital-requests/${mkcg.id}/respond`, payload: { decision: "accepted" }, headers: await login("u-anil") });
     expect(r.json().ok).toBe(true);
     d = await get(id);
     expect(d.incident.destination_hospital_id).toBe("mkcg");
@@ -100,7 +111,7 @@ describe("crash-to-care flow", () => {
       await wait(100);
     }
     expect((await get(id)).incident.status).toBe("at_hospital");
-    const h = await app.inject({ method: "POST", url: `/incidents/${id}/handover`, payload: { by: "Dr. Anil Behera" } });
+    const h = await app.inject({ method: "POST", url: `/incidents/${id}/handover`, payload: {}, headers: await login("u-anil") });
     expect(h.json().ok).toBe(true);
     const d = await get(id);
     expect(d.incident.status).toBe("handed_over");

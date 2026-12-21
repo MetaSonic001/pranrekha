@@ -30,7 +30,7 @@ const log = (who: string, m: string) => console.log(`${new Date().toLocaleTimeSt
 
 type Api<T = unknown> = { ok: boolean; data: T; error?: string };
 async function call<T = unknown>(method: string, path: string, body?: unknown): Promise<T> {
-  const r = await fetch(`${API}${path}`, { method, headers: body ? { "content-type": "application/json" } : {}, body: body ? JSON.stringify(body) : undefined });
+  const r = await fetch(`${API}${path}`, { method, headers: { ...(body ? { "content-type": "application/json" } : {}), ...(process.env.SERVICE_TOKEN ? { authorization: `Bearer ${process.env.SERVICE_TOKEN}` } : {}) }, body: body ? JSON.stringify(body) : undefined });
   const j = (await r.json()) as Api<T>;
   if (!j.ok) throw new Error(`${method} ${path}: ${j.error}`);
   return j.data;

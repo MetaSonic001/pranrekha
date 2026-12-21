@@ -20,7 +20,7 @@
     "demo": "tsx --env-file=.env scripts/demo.ts",
     "dev:mobile": "cd apps/mobile && npx expo start --web --port 8081",
     "eval:detector": "tsx scripts/eval-detector.ts",
-    "video:record": "tsx video/record.ts",
+    "video:record": "tsx --env-file=.env video/record.ts",
     "video:build": "cd services/voice && uv run python ../../video/build.py"
   },
   "allowScripts": {

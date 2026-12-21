@@ -27,7 +27,7 @@ export async function notifyVoice(incidentId: string, event: string, operatorTex
   try {
     const r = await fetch(`${env.VOICE_URL}/notify/${incidentId}`, {
       method: "POST",
-      headers: { "content-type": "application/json" },
+      headers: { "content-type": "application/json", ...(env.SERVICE_TOKEN ? { authorization: `Bearer ${env.SERVICE_TOKEN}` } : {}) },
       body: JSON.stringify(body),
       signal: AbortSignal.timeout(3000),
     });

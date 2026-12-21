@@ -1,0 +1,66 @@
+{
+  "_about": "Cited reference figures for the Ganjam pilot, used by the analytics/planning screens and the pitch. Every number has a source and a 'kind': real (published), derived (computed from real figures) or assumption. Researched 2026-12-20; see research_notes/RescueGrid build research and plan/04_odisha_corridor_data.md.",
+  "district": {
+    "name": "Ganjam, Odisha",
+    "population_2011": { "value": 3529031, "kind": "real", "source": "Census 2011 via Wikipedia: Ganjam district" },
+    "languages_first_2011": { "value": { "Odia": 91.29, "Telugu": 7.17, "Kui": 0.44, "Sora": 0.42 }, "kind": "real", "source": "Census 2011 via Wikipedia" },
+    "most_accident_prone_100": { "value": true, "kind": "real", "source": "OdishaBytes, Aug 2025 (MoRTH 100 most accident-prone districts)" }
+  },
+  "crashes": {
+    "series": [
+      { "year": 2023, "accidents": 740, "deaths": 405, "injuries": null, "kind": "real", "source": "OrissaPOST, 12 Feb 2025" },
+      { "year": 2024, "accidents": 818, "deaths": 391, "injuries": 546, "kind": "real", "source": "OrissaPOST, 12 Feb 2025 (a later report gives 820 / 392 / 710)" }
+    ],
+    "monthly": [
+      { "month": "2025-01", "accidents": 61, "deaths": 30, "note": "Ganjam police district 21 + Berhampur police district 9 deaths", "kind": "real", "source": "OrissaPOST, 12 Feb 2025" }
+    ],
+    "share_deaths_on_nh_pct": { "value": 46, "kind": "real", "source": "OrissaPOST, 12 Feb 2025 (171 of ~392 deaths on NH per OdishaBytes)" },
+    "share_deaths_on_sh_pct": { "value": 28, "kind": "derived", "source": "110 of 392 deaths on SH, OdishaBytes Aug 2025" },
+    "share_overspeeding_pct": { "value": 41, "kind": "real", "source": "OrissaPOST, 12 Feb 2025" },
+    "killed_without_helmet_pct": { "value": 60, "kind": "real", "source": "OdishaBytes, Aug 2025" },
+    "reported_zones": [
+      { "name": "NH-16 Girisola–Puintala", "kind": "real", "source": "OrissaPOST (black spots on NH, ~2021–22)" },
+      { "name": "Sorada toll gate, Karadabadi", "kind": "real", "source": "OrissaPOST" },
+      { "name": "Golanthara (NH-16 near Berhampur)", "kind": "real", "source": "OrissaPOST" },
+      { "name": "Haldiapadar (NH-16 near Berhampur)", "kind": "real", "source": "OrissaPOST" },
+      { "name": "Jilundi (near Bhanjanagar)", "kind": "real", "source": "OrissaPOST" }
+    ],
+    "odisha_state_deaths": [
+      { "year": 2023, "deaths": 5739 },
+      { "year": 2024, "deaths": 6142 },
+      { "year": 2025, "deaths": 6483, "kind": "real", "source": "OdishaBytes (Assembly reply, 18 deaths/day in 2025)" }
+    ]
+  },
+  "ems": {
+    "odisha_108_fleet": { "operational": 860, "als": 411, "bls": 449, "as_of": "2025-09-22", "kind": "real", "source": "Ommcom News (Health Minister)" },
+    "odisha_108_contract_response_min": { "value": 30, "kind": "real", "source": "NHM Odisha corrigendum 2023 (108: 30 min; 102: 35 min)" },
+    "balasore_fleet_template": { "total": 61, "als": 15, "bls": 46, "kind": "real", "source": "Ommcom News, Sept 2025" },
+    "ganjam_fleet_estimate": { "low": 60, "high": 75, "als_share_pct": 48, "kind": "derived", "source": "Population share 8.4% of Odisha × 860 operational" },
+    "rakshak_first_responders_trained": { "value": 12865, "kind": "real", "source": "Palladium, Jun 2024 (statewide, 30 districts)" },
+    "erss_112_ervs_ganjam_phase1": { "value": 3, "kind": "real", "source": "Hans India" },
+    "nas_2026_benchmarks": { "dispatch_min": 3, "reach_patient_min": 20, "goal_min": 10, "kind": "real", "source": "National Ambulance Services guidelines 2026" },
+    "nhai_on_nh_response_min": { "value": 10, "kind": "real", "source": "NHAI incident management norm" }
+  },
+  "policy": {
+    "odisha_108_first_hospital_is_last": { "value": "108 may carry crash victims to the nearest PM-JAY/Gopabandhu-empanelled hospital; it may not shift the patient after stabilisation.", "kind": "real", "source": "OdishaBytes, 10 Dec 2026" },
+    "pm_rahat": { "value": "Free treatment up to 7 days (cap ₹1.5 lakh nationally) if the victim reaches an empanelled hospital within 24 h.", "kind": "real", "source": "ThePrint / OrissaPOST" }
+  },
+  "corridors": {
+    "pilot": [
+      { "id": "A", "name": "Berhampur–Aska–Bhanjanagar", "refs": ["NH59", "NH157"], "osm_way_km": 141.8 },
+      { "id": "B", "name": "Berhampur–Digapahandi–Taptapani", "refs": ["SH17", "NH326"], "osm_way_km": 92.5 },
+      { "id": "C", "name": "NH-16 (Chennai–Kolkata) through Ganjam", "refs": ["NH16"], "osm_way_km": 143.9, "note": "dual carriageway; ~70 km centreline" }
+    ],
+    "nh16_chainage_anchors": [
+      { "km": 362.0, "label": "Sunakhala (Gurapalli toll section start)", "kind": "real", "source": "Goodreturns toll listing" },
+      { "km": 419.6, "label": "Puintola", "kind": "real", "source": "MoRTH reply PDF" },
+      { "km": 484.0, "label": "Ichchhapuram (AP border)", "kind": "real", "source": "MoRTH reply PDF" }
+    ],
+    "iems_echallan_2026": { "value": "AI cameras active on Berhampur–Bhanjanagar and Berhampur/Bhanjanagar–Taptapani; limits 2W 50 km/h, LMV/HMV 60 km/h", "kind": "real", "source": "OdishaBytes, 1 Aug 2026" }
+  },
+  "osm_snapshot": {
+    "date": "2026-12-21",
+    "license": "© OpenStreetMap contributors, ODbL",
+    "files": ["data/osm_facilities.json", "data/osm_places.json", "data/osm_landmarks.json", "data/corridors.geojson", "data/cache/ganjam_drive.graphml"]
+  }
+}
