@@ -228,6 +228,27 @@ describe("crew workflow, vitals, agencies, family tracking", () => {
   });
 });
 
+describe("hospital loop recovery", () => {
+  const id = ulid();
+  it("operator can re-ask timed-out hospitals; never while requests are open; crew cannot", async () => {
+    await req("PUT", `/incidents/${id}`, SVC, { channel: "web_sos", fields: { location: { ...ASKA, accuracy_m: 10 }, conscious: "no", breathing: "yes", victims: 1 } });
+    await runCoordinator(id);
+    const op = await login("u-priya");
+    const open = await req("POST", `/incidents/${id}/hospitals/retry`, op, {});
+    expect(open.statusCode).toBe(409); // still waiting on replies
+    expect((await req("POST", `/incidents/${id}/hospitals/retry`, await login("u-crew"), {})).statusCode).toBe(403);
+    await sql`UPDATE hospital_requests SET status='timed_out', responded_at=now() WHERE incident_id=${id}`;
+    const r = await req("POST", `/incidents/${id}/hospitals/retry`, op, {});
+    expect(r.statusCode, r.body).toBe(200);
+    expect(r.json().data.asked).toBeGreaterThan(0);
+    const reopened = await sql`SELECT status, deadline_at FROM hospital_requests WHERE incident_id=${id} AND status='sent'`;
+    expect(reopened.length).toBe(r.json().data.asked);
+    expect(new Date(reopened[0].deadline_at as string).getTime()).toBeGreaterThan(Date.now());
+    const [ev] = await sql`SELECT actor, data FROM incident_events WHERE incident_id=${id} AND type='hospital.request_resent' LIMIT 1`;
+    expect(ev.actor).toBe("human");
+  });
+});
+
 describe("abuse limits", () => {
   it("login is rate-limited per IP", async () => {
     let last = 0;

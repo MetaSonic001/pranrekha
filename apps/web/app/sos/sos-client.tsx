@@ -2,13 +2,26 @@
 
 import { encodeRg1, flagsFromFields, ulid } from "@pranrekha/shared";
 import { AnimatePresence, motion } from "motion/react";
-import { AlertTriangle, Ambulance, Building2, CheckCircle2, ChevronLeft, Hand, Headset, Loader2, MapPin, MessageSquare, Mic, MicOff, Phone, PhoneOff, ShieldCheck, WifiOff } from "lucide-react";
+import { AlertTriangle, CheckCircle2, ChevronLeft, Hand, Headset, Loader2, MapPin, MessageSquare, Mic, MicOff, Phone, PhoneOff, Share2, ShieldCheck, WifiOff, XCircle } from "lucide-react";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Logo } from "@/components/nav";
-import { Button, Card, Segmented } from "@/components/ui";
-import { api, getSocket, type Detail, type Fields, type Transcript } from "@/lib/api";
+import { toast } from "sonner";
+import { LifelineStepper, Wordmark } from "@/components/pr";
+import { Button } from "@/components/ui/button";
+import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
+import { api, trackSocket, type Fields, type Incident, type Transcript, type TrackView } from "@/lib/api";
+import { useAreaTheme } from "@/lib/theme";
 import { cn } from "@/lib/utils";
+
+function Card({ className, children }: { className?: string; children: React.ReactNode }) {
+  return <div className={cn("rounded-2xl border border-border bg-card shadow-sm", className)}>{children}</div>;
+}
+type PublicIncident = Pick<Incident, "id" | "status" | "priority" | "track_token" | "human_takeover" | "lat" | "lng">;
+interface SosView {
+  incident: PublicIncident;
+  track: TrackView | null;
+  transcripts: Transcript[];
+}
 import { T, type Lang } from "./strings";
 import { startCall, type CallHandle, type CallState } from "./voice";
 
@@ -19,6 +32,7 @@ type Mode = "home" | "choose" | "call" | "tap";
 const QUESTIONS = ["victims", "conscious", "breathing", "severe_bleeding", "trapped", "head_injury", "fire_hazard", "vehicle_type"] as const;
 
 export default function SosClient() {
+  useAreaTheme("public");
   const [lang, setLang] = useState<Lang>("hi");
   const t = T[lang];
   const [mode, setMode] = useState<Mode>("home");
@@ -26,7 +40,7 @@ export default function SosClient() {
   const [locState, setLocState] = useState<"idle" | "locating" | "ok" | "fail">("idle");
   const [role, setRole] = useState<"victim" | "bystander">("bystander");
   const [incidentId, setIncidentId] = useState<string | null>(null);
-  const [detail, setDetail] = useState<Detail | null>(null);
+  const [detail, setDetail] = useState<SosView | null>(null);
   const [transcripts, setTranscripts] = useState<Transcript[]>([]);
   const [fields, setFields] = useState<Fields>({});
   const [offline, setOffline] = useState(false);
@@ -35,7 +49,8 @@ export default function SosClient() {
   // URL flags (?demo=1, ?call=1, ?lang=en, ?id=…) read on the client
   useEffect(() => {
     const q = new URLSearchParams(window.location.search);
-    if (q.get("lang") === "en") setLang("en");
+    const ql = q.get("lang");
+    if (ql === "en" || ql === "or" || ql === "hi") setLang(ql);
     if (q.get("demo") === "1") {
       setLoc({ ...DEMO, demo: true });
       setLocState("ok");
@@ -71,11 +86,9 @@ export default function SosClient() {
 
   const refresh = useCallback(async (id: string) => {
     try {
-      const d = await api<Detail>(`/incidents/${id}`);
+      const d = await api<SosView>(`/sos/${id}`, { auth: false });
       setDetail(d);
       setTranscripts(d.transcripts);
-      setFields(d.incident.fields);
-      if (d.incident.lat != null && d.incident.lng != null) setLoc((l) => l ?? { lat: d.incident.lat!, lng: d.incident.lng! });
     } catch {
       /* offline — keep last state */
     }
@@ -84,16 +97,24 @@ export default function SosClient() {
   useEffect(() => {
     if (!incidentId) return;
     void refresh(incidentId);
-    const s = getSocket();
-    const onEv = (e: { incident_id: string }) => e.incident_id === incidentId && void refresh(incidentId);
-    const onTr = (tr: Transcript) => tr.incident_id === incidentId && setTranscripts((x) => (x.some((y) => y.id === tr.id) ? x : [...x, tr]));
-    s.on("incident:event", onEv);
-    s.on("incident:transcript", onTr);
-    return () => {
-      s.off("incident:event", onEv);
-      s.off("incident:transcript", onTr);
-    };
+    const poll = setInterval(() => void refresh(incidentId), 15000); // weak-network fallback
+    return () => clearInterval(poll);
   }, [incidentId, refresh]);
+
+  // live updates via a socket that can only see this one report's redacted status
+  const token = detail?.incident.track_token ?? null;
+  useEffect(() => {
+    if (!token || !incidentId) return;
+    const s = trackSocket(token);
+    let t: ReturnType<typeof setTimeout> | null = null;
+    s.on("track:changed", () => {
+      if (t) clearTimeout(t);
+      t = setTimeout(() => void refresh(incidentId), 300);
+    });
+    return () => {
+      s.disconnect();
+    };
+  }, [token, incidentId, refresh]);
 
   const triggerSos = async () => {
     const id = ulid();
@@ -107,9 +128,10 @@ export default function SosClient() {
     setIncidentId(id);
     setFields(f);
     setMode("choose");
-    history.replaceState(null, "", `/sos?id=${id}${l.demo ? "&demo=1" : ""}${lang === "en" ? "&lang=en" : ""}`);
+    history.replaceState(null, "", `/sos?id=${id}${l.demo ? "&demo=1" : ""}${lang !== "hi" ? `&lang=${lang}` : ""}`);
     try {
       await api(`/incidents/${id}`, { method: "PUT", body: { channel: "web_sos", fields: f, is_demo: !!l.demo } });
+      void refresh(id);
     } catch {
       setOffline(true); // fall back to SMS ladder; same ULID
     }
@@ -119,13 +141,28 @@ export default function SosClient() {
     if (autoCall && incidentId && mode === "choose") setMode("call");
   }, [autoCall, incidentId, mode]);
 
-  const claims = new Set(detail?.allowed_claims ?? []);
+  const cancelSos = async () => {
+    if (!incidentId) return;
+    try {
+      await api(`/incidents/${incidentId}/cancel`, { body: { reason: "False alarm (SOS sender)" }, auth: false });
+      toast.success(t.cancelled);
+      void refresh(incidentId);
+    } catch (e) {
+      toast.error((e as Error).message);
+    }
+  };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#fff7f3] to-[#fafaf9]">
-      <header className="mx-auto flex max-w-xl items-center justify-between px-4 py-3">
-        <Link href="/"><Logo /></Link>
-        <Segmented value={lang} onChange={setLang} options={[{ value: "hi", label: "हिंदी" }, { value: "en", label: "English" }]} />
+    <div className="min-h-screen bg-gradient-to-b from-[#fff4ee] to-background">
+      <header className="mx-auto flex max-w-xl items-center justify-between gap-2 px-4 py-3">
+        <Link href="/" aria-label="PranRekha home">
+          <Wordmark sub={false} />
+        </Link>
+        <ToggleGroup type="single" variant="outline" size="sm" value={lang} onValueChange={(v) => v && setLang(v as Lang)} aria-label="Language">
+          <ToggleGroupItem value="or" className="px-2.5 text-xs">ଓଡ଼ିଆ</ToggleGroupItem>
+          <ToggleGroupItem value="hi" className="px-2.5 text-xs">हिंदी</ToggleGroupItem>
+          <ToggleGroupItem value="en" className="px-2.5 text-xs">EN</ToggleGroupItem>
+        </ToggleGroup>
       </header>
 
       <main className="mx-auto flex max-w-xl flex-col gap-4 px-4 pb-16">
@@ -144,7 +181,19 @@ export default function SosClient() {
               )}
             </div>
 
-            <StatusPanel t={t} claims={claims} takeover={!!detail?.incident.human_takeover} />
+            <StatusPanel t={t} track={detail?.track ?? null} takeover={!!detail?.incident.human_takeover} />
+            {detail?.track?.cancelled ? (
+              <Card className="border-muted p-4 text-sm text-muted-foreground">{t.cancelled}</Card>
+            ) : (
+              <>
+                {token && <ShareCard t={t} token={token} />}
+                {detail && ["reported", "triaged"].includes(detail.incident.status) && (
+                  <button onClick={() => void cancelSos()} className="mx-auto flex items-center gap-1.5 text-sm text-muted-foreground underline underline-offset-4">
+                    <XCircle className="size-4" /> {t.cancel}
+                  </button>
+                )}
+              </>
+            )}
 
             {mode === "choose" && (
               <div className="grid grid-cols-2 gap-3">
@@ -161,7 +210,8 @@ export default function SosClient() {
               </div>
             )}
 
-            {mode === "call" && incidentId && <CallPanel t={t} lang={lang} incidentId={incidentId} transcripts={transcripts} onFallback={() => setMode("tap")} onEnd={() => setMode("choose")} />}
+            {mode === "call" && lang === "or" && <p className="text-center text-sm text-muted-foreground">{t.voiceLangNote}</p>}
+            {mode === "call" && incidentId && <CallPanel t={t} lang={lang === "en" ? "en" : "hi"} incidentId={incidentId} transcripts={transcripts} onFallback={() => setMode("tap")} onEnd={() => setMode("choose")} />}
             {mode === "tap" && incidentId && <TapFlow t={t} incidentId={incidentId} fields={fields} setFields={setFields} onDone={() => setMode("choose")} />}
 
             <FirstAid t={t} />
@@ -250,39 +300,52 @@ function HomeScreen({ t, loc, locState, role, setRole, onSos, useDemo }: { t: (t
   );
 }
 
-function StatusPanel({ t, claims, takeover }: { t: (typeof T)[Lang]; claims: Set<string>; takeover: boolean }) {
-  const rows = [
-    { k: "incident_logged", label: t.logged, icon: CheckCircle2 },
-    { k: "ambulance_assigned", label: t.ambAssigned, icon: Ambulance },
-    { k: "ambulance_on_scene", label: t.ambOnScene, icon: MapPin },
-    { k: "hospital_accepted", label: t.hospAccepted, icon: Building2 },
-  ].filter((r) => claims.has(r.k));
+function StatusPanel({ t, track, takeover }: { t: (typeof T)[Lang]; track: TrackView | null; takeover: boolean }) {
+  const labels: Record<string, string> = { received: t.logged, ambulance: t.ambAssigned, scene: t.ambOnScene, hospital_ready: t.hospAccepted };
+  const steps = (track?.steps ?? [{ key: "received", label: t.logged, at: null }]).filter((s) => s.key in labels || s.at).map((s) => ({ ...s, label: labels[s.key] ?? s.label }));
   return (
     <Card className="overflow-hidden">
       <div className="flex items-center gap-2 border-b border-border px-4 py-2 text-[11px] font-semibold tracking-wider text-muted-foreground uppercase">
         <ShieldCheck size={13} className="text-ok" /> {t.status}
+        {track?.eta_s != null && <span className="ml-auto font-normal normal-case tabular">ETA ~{Math.ceil(track.eta_s / 60)} min</span>}
       </div>
-      <ul className="divide-y divide-border">
-        <AnimatePresence initial={false}>
-          {rows.map((r) => (
-            <motion.li key={r.k} initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: "auto" }} className="flex items-center gap-3 px-4 py-2.5 text-sm">
-              <r.icon size={18} className="text-ok" />
-              {r.label}
-            </motion.li>
-          ))}
-          {takeover && (
-            <motion.li key="op" initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="flex items-center gap-3 px-4 py-2.5 text-sm">
-              <Headset size={18} className="text-teal" /> {t.operator}
-            </motion.li>
-          )}
-        </AnimatePresence>
-        {!claims.has("ambulance_assigned") && (
-          <li className="flex items-center gap-3 px-4 py-2.5 text-sm text-muted-foreground">
-            <Loader2 size={16} className="animate-spin" /> {t.arranging}
-          </li>
+      <div className="p-4">
+        <LifelineStepper steps={steps} cancelled={track?.cancelled} dense text={{ now: t.stepNow, wait: t.stepWait }} />
+        {takeover && (
+          <div className="mt-3 flex items-center gap-2 rounded-xl bg-teal/10 px-3 py-2 text-sm">
+            <Headset size={16} className="text-teal" /> {t.operator}
+          </div>
         )}
-      </ul>
+        {!track?.steps?.[1]?.at && !track?.cancelled && (
+          <div className="mt-3 flex items-center gap-2 text-sm text-muted-foreground">
+            <Loader2 size={14} className="animate-spin" /> {t.arranging}
+          </div>
+        )}
+      </div>
     </Card>
+  );
+}
+
+function ShareCard({ t, token }: { t: (typeof T)[Lang]; token: string }) {
+  const url = typeof window !== "undefined" ? `${window.location.origin}/track/${token}` : `/track/${token}`;
+  const share = async () => {
+    if (navigator.share) {
+      await navigator.share({ title: "PranRekha", text: t.share, url }).catch(() => {});
+    } else {
+      await navigator.clipboard.writeText(url);
+      toast.success(t.copied);
+    }
+  };
+  return (
+    <button onClick={() => void share()} className="flex w-full items-center gap-3 rounded-2xl border border-border bg-card p-3 text-left shadow-sm hover:bg-accent">
+      <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-info/10 text-info">
+        <Share2 className="size-5" />
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block text-sm font-medium">{t.share}</span>
+        <span className="block truncate text-xs text-muted-foreground">{t.shareSub}</span>
+      </span>
+    </button>
   );
 }
 
@@ -312,7 +375,7 @@ function Orb({ local, remote, state }: { local: number; remote: number; state: C
   );
 }
 
-function CallPanel({ t, lang, incidentId, transcripts, onFallback, onEnd }: { t: (typeof T)[Lang]; lang: Lang; incidentId: string; transcripts: Transcript[]; onFallback: () => void; onEnd: () => void }) {
+function CallPanel({ t, lang, incidentId, transcripts, onFallback, onEnd }: { t: (typeof T)[Lang]; lang: "hi" | "en"; incidentId: string; transcripts: Transcript[]; onFallback: () => void; onEnd: () => void }) {
   const [state, setState] = useState<CallState>("idle");
   const [local, setLocal] = useState(0);
   const [remote, setRemote] = useState(0);
@@ -360,11 +423,11 @@ function CallPanel({ t, lang, incidentId, transcripts, onFallback, onEnd }: { t:
         <Button variant="outline" size="lg" onClick={() => { call.current?.setMic(!mic); setMic(!mic); }}>
           {mic ? <Mic size={18} /> : <MicOff size={18} />}
         </Button>
-        <Button variant="danger" size="lg" onClick={async () => { await call.current?.end(); onEnd(); }}>
+        <Button variant="destructive" size="lg" onClick={async () => { await call.current?.end(); onEnd(); }}>
           <PhoneOff size={18} /> {t.endCall}
         </Button>
         {state === "failed" && (
-          <Button variant="teal" size="lg" onClick={onFallback}>
+          <Button variant="secondary" size="lg" onClick={onFallback}>
             <Hand size={18} /> {t.tap}
           </Button>
         )}
@@ -403,7 +466,7 @@ function TapFlow({ t, incidentId, fields, setFields, onDone }: { t: (typeof T)[L
         <div className="h-full bg-brand transition-all" style={{ width: `${((i + 1) / QUESTIONS.length) * 100}%` }} />
       </div>
       <AnimatePresence mode="wait">
-        <motion.div key={q} initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }}>
+        <motion.div key={String(q)} initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }}>
           <h2 className="mb-5 text-xl leading-snug font-semibold">{t.q[q]}</h2>
           {q === "victims" ? (
             <div className="grid grid-cols-4 gap-2">

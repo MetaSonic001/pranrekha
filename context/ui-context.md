@@ -7,8 +7,12 @@
 - **Mobile:** Expo, React Native core components plus Reanimated, styled with tokens that mirror the web tokens.
 
 ## Themes
-- **Dark** is the default for `/control` and `/planning` (command-centre style).
-- **Light** is used for `/sos` and `/hospital`.
+- Set per area by `lib/theme.ts`, which saves each choice in `pr.theme.<area>`:
+  - **ops** (`/control`, `/planning`, `/analytics`): dark by default.
+  - **field** (`/hospital`, `/crew`): light by default.
+  - **public** (`/`, `/sos`, `/track`): always light.
+- Dark-mode chart colours are their own validated steps (`--chart-1..5` in `.dark`). They are not the light hexes reused.
+- Layout: grid columns use `minmax(0,1fr)` and the shadcn ScrollArea viewport child is forced to block, so long text truncates instead of widening a pane.
 
 ## Tokens
 - **Brand line:** saffron-coral `#FF6B35` (the PranRekha "life line"). Teal `#14B8A6` means "help on the way".

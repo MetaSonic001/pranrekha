@@ -411,6 +411,31 @@ export async function hospitalRespond(
   return { ok: true };
 }
 
+/**
+ * Operator action when every eligible hospital has gone quiet: ask the best
+ * timed-out hospitals again (by original rank) with a fresh deadline.
+ * Declines are not re-asked; a hospital that said no keeps its reason.
+ */
+export async function retryHospitals(incidentId: string, operator: string): Promise<{ ok: boolean; error?: string; asked?: number }> {
+  const inc = await getIncidentRow(incidentId);
+  if (!inc) return { ok: false, error: "not found" };
+  if (inc.destination_hospital_id) return { ok: false, error: "A hospital has already accepted" };
+  if (["at_hospital", ...TERMINAL].includes(inc.status)) return { ok: false, error: "Incident is past hospital selection" };
+  const open = await sql`SELECT 1 FROM hospital_requests WHERE incident_id=${incidentId} AND status IN ('sent','acknowledged') LIMIT 1`;
+  if (open.length) return { ok: false, error: "Requests are still open; wait for replies or the deadline" };
+  const deadline = new Date(Date.now() + env.HOSPITAL_TIMEOUT_S * 1000);
+  const rows = await sql<{ id: string; hospital_id: string }[]>`
+    UPDATE hospital_requests SET status='sent', deadline_at=${deadline}, responded_at=NULL
+    WHERE id IN (SELECT id FROM hospital_requests WHERE incident_id=${incidentId} AND status='timed_out' ORDER BY rank LIMIT 2)
+    RETURNING id, hospital_id`;
+  if (!rows.length) return { ok: false, error: "No timed-out hospital to ask again" };
+  for (const r of rows) {
+    const [h] = await sql`SELECT name FROM hospitals WHERE id=${r.hospital_id}`;
+    await appendEvent(incidentId, "human", "hospital.request_resent", `${operator} asked ${h?.name} again. Reply due in ${env.HOSPITAL_TIMEOUT_S}s`, { request_id: r.id, hospital_id: r.hospital_id, operator }, "hospital");
+  }
+  return { ok: true, asked: rows.length };
+}
+
 /** Sweeper: closed-loop timeouts. */
 export async function sweepTimeouts(): Promise<void> {
   const expired = await sql<{ id: string; incident_id: string; hospital_id: string }[]>`

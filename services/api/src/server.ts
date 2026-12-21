@@ -18,6 +18,7 @@ import {
   hospitalCandidates,
   hospitalRespond,
   rejectDispatch,
+  retryHospitals,
   runCoordinator,
   scheduleCoordinator,
   sweepTimeouts,
@@ -272,6 +273,11 @@ export async function buildServer() {
         WHERE r.hospital_id = ${hid} ORDER BY r.sent_at DESC LIMIT 50`,
     );
   });
+  app.post("/incidents/:id/hospitals/retry", { preHandler: requireRole("operator") }, async (req, reply) => {
+    const r = await retryHospitals((req.params as { id: string }).id, who(req));
+    return r.ok ? ok({ asked: r.asked }) : fail(reply, 409, r.error ?? "cannot retry");
+  });
+
   app.post("/hospital-requests/:rid/respond", { preHandler: requireRole("hospital", "operator") }, async (req, reply) => {
     const { rid } = req.params as { rid: string };
     const b = z
@@ -297,8 +303,9 @@ export async function buildServer() {
       .object({
         accepting: z.boolean().optional(),
         icu_beds: z.number().int().min(0).max(500).optional(),
-        has_neuro: z.boolean().optional(),
-        has_ct: z.boolean().optional(),
+        neurosurgery: z.boolean().optional(),
+        ct_scan: z.boolean().optional(),
+        blood_bank: z.boolean().optional(),
       })
       .strict()
       .parse(req.body);
@@ -306,6 +313,9 @@ export async function buildServer() {
     const [h] = await sql`UPDATE hospitals SET ${sql(b as never)}, updated_at=now() WHERE id=${hid} RETURNING *`;
     if (!h) return fail(reply, 404, "not found");
     emit("hospital:update", h);
+    emit("hospital:update", h, `hosp:${hid}`);
+    const changes = Object.entries(b).map(([k, v]) => `${k.replace("_", " ")}=${v}`).join(", ");
+    await audit(req.principal?.sub ?? null, `hospital.capacity ${hid}: ${changes}`, true, req.ip);
     return ok(h);
   });
   app.post("/incidents/:id/handover", { preHandler: requireRole("hospital", "operator") }, async (req, reply) => {

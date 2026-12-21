@@ -7,6 +7,15 @@ export const VOICE_URL = process.env.NEXT_PUBLIC_VOICE_URL ?? "http://localhost:
 
 export type Tri = "yes" | "no" | "unknown";
 export type Priority = "P1" | "P2" | "P3" | "P4";
+export type Role = "operator" | "hospital" | "planner" | "ambulance_crew" | "admin";
+
+export interface Principal {
+  sub: string;
+  name: string;
+  role: Role;
+  hospital_id?: string | null;
+  ambulance_id?: string | null;
+}
 
 export interface Fields {
   caller_role?: "victim" | "bystander" | "unknown";
@@ -26,6 +35,16 @@ export interface Fields {
   injury_notes?: string;
 }
 
+export interface Triage {
+  priority: Priority;
+  rules: string[];
+  missing: string[];
+  needs_als: boolean;
+  needs_fire: boolean;
+  min_trauma_level: number;
+  needs_neurosurgery: boolean;
+}
+
 export interface Incident {
   id: string;
   status: string;
@@ -33,16 +52,19 @@ export interface Incident {
   channel: string;
   channels: string[];
   fields: Fields;
-  triage: { priority: Priority; rules: string[]; missing: string[]; needs_als: boolean; needs_fire: boolean; min_trauma_level: number; needs_neurosurgery: boolean } | null;
+  triage: Triage | null;
   lat: number | null;
   lng: number | null;
   location_confidence: string | null;
   location_label: string | null;
   summary: string | null;
+  rider_id: string | null;
   assigned_ambulance_id: string | null;
   destination_hospital_id: string | null;
   human_takeover: boolean;
   escalation: string[];
+  crew_status: string | null;
+  track_token: string | null;
   created_at: string;
   updated_at: string;
   is_demo: boolean;
@@ -60,8 +82,8 @@ export interface IncidentEvent {
 }
 
 export interface Transcript {
-  id: number | string;
-  incident_id: string;
+  id?: number | string;
+  incident_id?: string;
   at: string;
   speaker: "caller" | "agent" | "operator";
   text: string;
@@ -84,6 +106,20 @@ export interface Proposal {
   created_at: string;
 }
 
+export interface Vitals {
+  id?: number;
+  incident_id?: string;
+  at: string;
+  recorded_by: string;
+  gcs: number | null;
+  sbp: number | null;
+  dbp: number | null;
+  pulse: number | null;
+  spo2: number | null;
+  rr: number | null;
+  notes: string | null;
+}
+
 export interface HospitalRequest {
   id: string;
   incident_id: string;
@@ -103,8 +139,27 @@ export interface HospitalRequest {
   // joined (hospital view)
   priority?: Priority;
   fields?: Fields;
+  triage?: Triage | null;
   location_label?: string;
   incident_status?: string;
+  crew_status?: string | null;
+  destination_hospital_id?: string | null;
+  callsign?: string | null;
+  latest_vitals?: Vitals | null;
+  eta_s?: number | null;
+}
+
+export interface Notification {
+  id: string;
+  incident_id: string;
+  kind: "police" | "fire" | "family" | "nhai_1033";
+  target_id: string | null;
+  target_name: string;
+  eta_min: number | null;
+  channel: string;
+  status: "sent" | "acknowledged" | "failed";
+  sent_at: string;
+  acknowledged_at: string | null;
 }
 
 export interface Track {
@@ -123,6 +178,8 @@ export interface Detail {
   proposals: Proposal[];
   hospital_requests: HospitalRequest[];
   tracks: Track[];
+  notifications: Notification[];
+  vitals: Vitals[];
   allowed_claims: string[];
 }
 
@@ -158,34 +215,150 @@ export interface Hospital {
   accepting: boolean;
   is_simulated: boolean;
   capability_source: string;
+  phone?: string | null;
 }
 
-export interface User {
+export interface Station {
+  id: string;
+  osm_id: string;
+  kind: "police" | "fire";
+  name: string;
+  lat: number;
+  lng: number;
+}
+
+export interface TrackStep {
+  key: string;
+  label: string;
+  at: string | null;
+}
+export interface TrackView {
+  ref: string;
+  status: string;
+  cancelled: boolean;
+  steps: TrackStep[];
+  eta_s: number | null;
+  updated_at: string;
+}
+
+export interface Kpis {
+  active: number;
+  p1_active: number;
+  avg_dispatch_s: number | null;
+  avg_hospital_s: number | null;
+  total_24h: number;
+  ambulances_available: number;
+  ambulances_total: number;
+  hospital_pending: number;
+}
+
+export interface Sms {
+  id: number;
+  direction: "in" | "out";
+  phone: string | null;
+  body: string;
+  incident_id: string | null;
+  parsed: boolean | null;
+  at: string;
+}
+
+export interface DemoUser {
   id: string;
   name: string;
-  role: string;
-  phone: string | null;
+  role: Role;
   hospital_id: string | null;
-  language: string;
+  hospital_name: string | null;
+  ambulance_id: string | null;
+  callsign: string | null;
 }
 
-export class ApiError extends Error {}
+// ---------------------------------------------------------------- session
 
-export async function api<T = unknown>(path: string, init?: { method?: string; body?: unknown; timeoutMs?: number }): Promise<T> {
-  const r = await fetch(`${API_URL}${path}`, {
-    method: init?.method ?? (init?.body !== undefined ? "POST" : "GET"),
-    headers: init?.body !== undefined ? { "content-type": "application/json" } : undefined,
-    body: init?.body !== undefined ? JSON.stringify(init.body) : undefined,
-    signal: AbortSignal.timeout(init?.timeoutMs ?? 15000),
-    cache: "no-store",
-  });
+const TOKEN_KEY = "pr.token";
+const USER_KEY = "pr.user";
+// Per-tab session: lets one machine run several roles side by side (demo) and
+// signs out when a shared control-room browser closes the tab.
+
+export function getToken(): string | null {
+  if (typeof window === "undefined") return null;
+  return window.sessionStorage.getItem(TOKEN_KEY);
+}
+export function getStoredUser(): Principal | null {
+  if (typeof window === "undefined") return null;
+  try {
+    return JSON.parse(window.sessionStorage.getItem(USER_KEY) ?? "null") as Principal | null;
+  } catch {
+    return null;
+  }
+}
+export function storeSession(token: string, user: Principal) {
+  window.sessionStorage.setItem(TOKEN_KEY, token);
+  window.sessionStorage.setItem(USER_KEY, JSON.stringify(user));
+}
+export function clearSession() {
+  window.sessionStorage.removeItem(TOKEN_KEY);
+  window.sessionStorage.removeItem(USER_KEY);
+  socket?.disconnect();
+  socket = null;
+}
+
+export class ApiError extends Error {
+  constructor(
+    message: string,
+    public status: number,
+  ) {
+    super(message);
+  }
+}
+
+type Listener = () => void;
+const unauthorisedListeners = new Set<Listener>();
+export function onUnauthorised(l: Listener) {
+  unauthorisedListeners.add(l);
+  return () => {
+    unauthorisedListeners.delete(l);
+  };
+}
+
+export async function api<T = unknown>(path: string, init?: { method?: string; body?: unknown; timeoutMs?: number; auth?: boolean }): Promise<T> {
+  const token = init?.auth === false ? null : getToken();
+  const headers: Record<string, string> = {};
+  if (init?.body !== undefined) headers["content-type"] = "application/json";
+  if (token) headers.authorization = `Bearer ${token}`;
+  let r: Response;
+  try {
+    r = await fetch(`${API_URL}${path}`, {
+      method: init?.method ?? (init?.body !== undefined ? "POST" : "GET"),
+      headers,
+      body: init?.body !== undefined ? JSON.stringify(init.body) : undefined,
+      signal: AbortSignal.timeout(init?.timeoutMs ?? 15000),
+      cache: "no-store",
+    });
+  } catch (e) {
+    throw new ApiError((e as Error).name === "TimeoutError" ? "The server took too long to answer" : "Cannot reach the PranRekha server", 0);
+  }
   const j = (await r.json().catch(() => ({ ok: false, error: `HTTP ${r.status}` }))) as { ok: boolean; data?: T; error?: string };
-  if (!j.ok) throw new ApiError(j.error ?? `HTTP ${r.status}`);
+  if (r.status === 401 && token) unauthorisedListeners.forEach((l) => l());
+  if (!j.ok) throw new ApiError(j.error ?? `HTTP ${r.status}`, r.status);
   return j.data as T;
 }
 
+// ---------------------------------------------------------------- realtime
+
 let socket: Socket | null = null;
+let socketKey = "";
+
+/** Staff socket: rooms are assigned by the server from the JWT (ops / hosp:<id> / crew:<unit>). */
 export function getSocket(): Socket {
-  if (!socket) socket = io(API_URL, { transports: ["websocket", "polling"] });
+  const token = getToken() ?? "";
+  if (socket && socketKey === token) return socket;
+  socket?.disconnect();
+  socketKey = token;
+  socket = io(API_URL, { transports: ["websocket", "polling"], auth: { token } });
   return socket;
+}
+
+/** Public socket for a single track token (family / SOS sender). */
+export function trackSocket(track: string): Socket {
+  return io(API_URL, { transports: ["websocket", "polling"], auth: { track }, forceNew: true });
 }

@@ -1,147 +1,149 @@
+"use client";
+
+import { Activity, Ambulance, ArrowRight, BarChart3, Building2, Map, Mic, Radio, ShieldCheck, Siren, Smartphone, Users, WifiOff } from "lucide-react";
 import Link from "next/link";
-import { ArrowRight, Building2, Map, MessageSquareText, Mic, Radio, ShieldCheck, Siren, Smartphone, WifiOff } from "lucide-react";
-import { Logo } from "@/components/nav";
+import { Wordmark } from "@/components/pr";
+import { Button } from "@/components/ui/button";
+import { useAreaTheme } from "@/lib/theme";
 
 const STATS = [
-  { n: "1,84,769", l: "road deaths in India in 2025 — about 506 a day", s: "MoRTH, Road Accidents in India 2025" },
-  { n: "~1 in 4", l: "highway ambulance requests never reached the scene; those that did took 25–35 min", s: "Giribabu et al., JFMPC 2024 (n=225)" },
-  { n: "0", l: "transfers allowed after stabilisation by Odisha 108 — the first hospital is the last hospital", s: "Odisha 108 empanelled-hospital order (via OdishaBytes)" },
+  { n: "818", l: "road crashes in Ganjam district in 2024, with 391 deaths", s: "Ganjam police figures via OrissaPOST" },
+  { n: "~1 in 4", l: "highway ambulance requests never reached the scene in one Indian study; the rest took 25–35 min", s: "Giribabu et al., JFMPC 2024 (n=225)" },
+  { n: "0", l: "transfers after stabilisation under Odisha 108 rules, so the first hospital must be the right one", s: "Odisha 108 empanelment order" },
 ];
 
 const STEPS = [
-  { t: "Crash", d: "Phone detects it, or the rider / a bystander presses SOS — app, web, voice, SMS or 112.", icon: Smartphone },
-  { t: "Intake", d: "AI voice agent in Hindi/English asks one question at a time; tap-mode and SMS when the network is weak.", icon: Mic },
-  { t: "Triage", d: "Deterministic rules set P1–P4. The LLM never sets priority.", icon: ShieldCheck },
-  { t: "Dispatch", d: "Parallel agents rank ambulances by capability then ETA. A human approves.", icon: Radio },
-  { t: "Hospital", d: "Appropriate, not nearest: trauma-capable hospitals are asked in parallel and must confirm, by name, in time.", icon: Building2 },
-  { t: "Handover", d: "Every timestamp on one record; a PM-RAHAT / eDAR packet is ready at the door.", icon: MessageSquareText },
+  { t: "Report", d: "App, web, AI voice call, SMS or 112. All channels merge into one record.", icon: Smartphone },
+  { t: "Triage", d: "Fixed rules set P1–P4. The AI only asks questions; it never decides priority.", icon: ShieldCheck },
+  { t: "Dispatch", d: "Units ranked by capability, then road ETA. A human approves every unit.", icon: Radio },
+  { t: "Agencies", d: "Nearest police station, fire and rescue when needed, NHAI 1033 on national highways.", icon: Siren },
+  { t: "Hospital", d: "The right hospital, not just the nearest. It must confirm by name before the patient leaves.", icon: Building2 },
+  { t: "Handover", d: "The crew sends vitals on the way. Every timestamp is logged for audit and PM-RAHAT.", icon: Activity },
 ];
 
-const SURFACES = [
-  { href: "/sos?demo=1", t: "SOS / caller", d: "Hold-to-SOS, live AI voice call, tap answers, offline SMS + 112.", icon: Siren, tone: "from-[#FF6B35] to-[#ff9a6b]" },
-  { href: "/control", t: "Control room", d: "Live map, approvals, closed-loop hospital requests, takeover.", icon: Radio, tone: "from-[#0f172a] to-[#1e293b]" },
-  { href: "/hospital?h=mkcg", t: "Hospital portal", d: "Pre-arrival summary, accept / decline with countdown, handover.", icon: Building2, tone: "from-[#14B8A6] to-[#5eead4]" },
-  { href: "/planning", t: "Readiness planning", d: "Coverage by network minutes, MCLP base optimiser, what-ifs.", icon: Map, tone: "from-[#0b3b2e] to-[#009E73]" },
+const ROLES = [
+  { href: "/sos?demo=1", t: "Rider or bystander", d: "Hold-to-SOS, live AI voice in Hindi or English, tap answers in Odia, SMS when offline.", icon: Siren, sign: false },
+  { href: "/login?next=/control", t: "112 control room", d: "One queue, live map, approve units, closed-loop hospital requests, take over the call.", icon: Radio, sign: true },
+  { href: "/login?next=/crew", t: "Ambulance crew", d: "One large next-step button, route, receiving hospital, and a vitals pad sent ahead to the ED.", icon: Ambulance, sign: true },
+  { href: "/login?next=/hospital", t: "Hospital ED", d: "Accept or decline in time with a reason, see incoming patients and vitals, confirm handover.", icon: Building2, sign: true },
+  { href: "/login?next=/planning", t: "District planner", d: "Road-network coverage, crash clusters, and an optimiser that places new ambulance bases.", icon: Map, sign: true },
+  { href: "/login?next=/analytics", t: "Audit and analytics", d: "Crash-to-care intervals from the event log, compared with national benchmarks.", icon: BarChart3, sign: true },
 ];
 
 export default function Home() {
+  useAreaTheme("public");
   return (
-    <main className="min-h-screen bg-[#0b0d12] text-[#e7e9ee]">
-      <header className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
-        <Logo className="text-white" />
-        <nav className="flex gap-5 text-sm text-[#8b93a5]">
-          <Link href="/control" className="hover:text-white">Control room</Link>
-          <Link href="/hospital" className="hover:text-white">Hospital</Link>
-          <Link href="/planning" className="hover:text-white">Planning</Link>
-          <Link href="/sos" className="font-medium text-[#FF6B35] hover:brightness-110">SOS →</Link>
-        </nav>
+    <main className="min-h-screen bg-background">
+      <header className="sticky top-0 z-20 border-b border-border/60 bg-background/80 backdrop-blur">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
+          <Wordmark />
+          <div className="flex items-center gap-2">
+            <Button asChild variant="ghost" size="sm">
+              <Link href="/login">Staff sign in</Link>
+            </Button>
+            <Button asChild size="sm">
+              <Link href="/sos?demo=1">
+                <Siren className="size-4" /> Try SOS
+              </Link>
+            </Button>
+          </div>
+        </div>
       </header>
 
-      <section className="relative mx-auto max-w-6xl px-6 pt-10 pb-16">
-        <div className="pointer-events-none absolute inset-x-0 top-0 -z-0 h-[420px] bg-[radial-gradient(ellipse_at_top,rgba(255,107,53,0.18),transparent_60%)]" />
-        <div className="relative">
-          <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#252a36] px-3 py-1 text-xs text-[#8b93a5]">
-            CoERS Road Safety Hackathon 2027 · Theme 3: Emergency care · Pilot: Ganjam, Odisha
-          </p>
-          <h1 className="max-w-4xl text-5xl leading-[1.05] font-semibold tracking-tight md:text-6xl">
-            From crash to care, <span className="text-[#FF6B35]">one unbroken line.</span>
-          </h1>
-          <p className="mt-5 max-w-2xl text-lg text-[#a3abbd]">
-            PranRekha is a coordination layer on top of 112, 108, NHAI 1033, hospitals and PM-RAHAT. One incident record, many channels, every hand-off confirmed by a named human — and the first hospital chosen because it can actually treat the patient.
+      <section className="relative overflow-hidden">
+        <div className="pointer-events-none absolute inset-x-0 -top-40 h-[480px] bg-[radial-gradient(ellipse_at_top,oklch(0.68_0.19_42/0.18),transparent_60%)]" />
+        <div className="relative mx-auto max-w-6xl px-5 pt-16 pb-12 sm:pt-24">
+          <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1 text-xs text-muted-foreground">
+            <span className="size-1.5 rounded-full bg-primary" /> Pilot design: Ganjam, Odisha · NH-16, NH-59, SH-17
+          </div>
+          <h1 className="mt-5 max-w-3xl text-4xl leading-[1.08] font-semibold tracking-tight text-balance sm:text-6xl">From crash to care, one unbroken line.</h1>
+          <p className="mt-5 max-w-2xl text-lg text-pretty text-muted-foreground">
+            PranRekha connects the caller, 112, the 108 ambulance, police, fire and the hospital on one live record. It works on 2G and SMS, so no handoff is lost and no patient arrives at a hospital that cannot treat them.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/control" className="inline-flex h-12 items-center gap-2 rounded-xl bg-[#FF6B35] px-6 font-medium text-white hover:brightness-110">
-              Open the control room <ArrowRight size={18} />
-            </Link>
-            <Link href="/sos?demo=1" className="inline-flex h-12 items-center gap-2 rounded-xl border border-[#252a36] px-6 font-medium hover:bg-[#12151c]">
-              Report a crash (SOS)
-            </Link>
+            <Button asChild size="lg" className="h-12 px-6 text-base">
+              <Link href="/sos?demo=1">
+                <Siren className="size-5" /> Raise a demo SOS
+              </Link>
+            </Button>
+            <Button asChild size="lg" variant="outline" className="h-12 px-6 text-base">
+              <Link href="/login">
+                Open the dashboards <ArrowRight className="size-4" />
+              </Link>
+            </Button>
           </div>
-
-          <svg viewBox="0 0 1000 60" className="mt-12 h-14 w-full" aria-hidden>
-            <path d="M0 30 H330 L360 8 L390 52 L420 18 L440 30 H1000" stroke="#FF6B35" strokeWidth="3" fill="none" className="lifeline" />
-            <circle cx="0" cy="30" r="5" fill="#FF6B35" />
-            <circle cx="1000" cy="30" r="5" fill="#14B8A6" />
-          </svg>
+          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground">
+            <span className="flex items-center gap-1.5">
+              <Mic className="size-4" /> Voice AI with human takeover
+            </span>
+            <span className="flex items-center gap-1.5">
+              <WifiOff className="size-4" /> SMS fallback in 160 characters
+            </span>
+            <span className="flex items-center gap-1.5">
+              <Users className="size-4" /> Family tracking link, no medical data
+            </span>
+          </div>
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-4 px-6 md:grid-cols-3">
+      <section className="mx-auto grid max-w-6xl gap-4 px-5 pb-16 md:grid-cols-3">
         {STATS.map((s) => (
-          <div key={s.n} className="rounded-2xl border border-[#252a36] bg-[#12151c] p-6">
-            <div className="text-4xl font-semibold text-[#FF6B35] tabular">{s.n}</div>
-            <p className="mt-2 text-[15px] text-[#d4d8e1]">{s.l}</p>
-            <p className="mt-3 text-xs text-[#6b7385]">{s.s}</p>
+          <div key={s.l} className="rounded-2xl border border-border bg-card p-6">
+            <div className="text-4xl font-semibold tracking-tight tabular">{s.n}</div>
+            <p className="mt-2 text-sm">{s.l}</p>
+            <p className="mt-3 text-xs text-muted-foreground">{s.s}</p>
           </div>
         ))}
       </section>
 
-      <section className="mx-auto max-w-6xl px-6 py-16">
-        <h2 className="text-2xl font-semibold">The line, step by step</h2>
-        <div className="mt-6 grid gap-3 md:grid-cols-6">
-          {STEPS.map((s, i) => (
-            <div key={s.t} className="relative rounded-xl border border-[#252a36] bg-[#12151c] p-4">
-              <div className="flex items-center justify-between">
-                <s.icon size={18} className="text-[#14B8A6]" />
-                <span className="font-mono text-xs text-[#6b7385]">0{i + 1}</span>
-              </div>
-              <div className="mt-3 font-medium">{s.t}</div>
-              <p className="mt-1 text-xs leading-relaxed text-[#8b93a5]">{s.d}</p>
-            </div>
-          ))}
+      <section className="border-y border-border bg-muted/40">
+        <div className="mx-auto max-w-6xl px-5 py-16">
+          <h2 className="text-2xl font-semibold tracking-tight">How one incident flows</h2>
+          <p className="mt-1 text-muted-foreground">Every step is a timestamped event on the same record, so delays show up and can be measured.</p>
+          <ol className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {STEPS.map((s, i) => (
+              <li key={s.t} className="flex gap-4 rounded-2xl border border-border bg-card p-5">
+                <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                  <s.icon className="size-5" />
+                </span>
+                <div>
+                  <div className="text-xs font-medium text-muted-foreground tabular">Step {i + 1}</div>
+                  <div className="font-semibold">{s.t}</div>
+                  <p className="mt-1 text-sm text-muted-foreground">{s.d}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-6 pb-16">
-        <h2 className="text-2xl font-semibold">Four surfaces, one record</h2>
-        <div className="mt-6 grid gap-4 md:grid-cols-2">
-          {SURFACES.map((s) => (
-            <Link key={s.href} href={s.href} className="group overflow-hidden rounded-2xl border border-[#252a36] bg-[#12151c] transition hover:border-[#3a4152]">
-              <div className={`h-2 bg-gradient-to-r ${s.tone}`} />
-              <div className="flex items-start gap-4 p-6">
-                <div className="rounded-xl bg-[#1a1e27] p-3">
-                  <s.icon size={22} className="text-[#FF6B35]" />
-                </div>
-                <div className="flex-1">
-                  <div className="flex items-center justify-between text-lg font-medium">
-                    {s.t} <ArrowRight size={18} className="text-[#6b7385] transition group-hover:translate-x-1 group-hover:text-white" />
-                  </div>
-                  <p className="mt-1 text-sm text-[#8b93a5]">{s.d}</p>
-                </div>
+      <section className="mx-auto max-w-6xl px-5 py-16">
+        <h2 className="text-2xl font-semibold tracking-tight">One screen for each person in the chain</h2>
+        <p className="mt-1 text-muted-foreground">Staff screens need a sign-in and each role sees only its own work. Demo PIN for every account: 2468.</p>
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {ROLES.map((r) => (
+            <Link key={r.t} href={r.href} className="group rounded-2xl border border-border bg-card p-5 transition hover:border-primary/50 hover:shadow-md">
+              <div className="flex items-center justify-between">
+                <span className="flex size-10 items-center justify-center rounded-xl bg-secondary">
+                  <r.icon className="size-5" />
+                </span>
+                <span className="text-xs text-muted-foreground">{r.sign ? "Sign-in" : "Public"}</span>
               </div>
+              <div className="mt-4 flex items-center gap-1 font-semibold">
+                {r.t} <ArrowRight className="size-4 opacity-0 transition group-hover:translate-x-0.5 group-hover:opacity-100" />
+              </div>
+              <p className="mt-1 text-sm text-muted-foreground">{r.d}</p>
             </Link>
           ))}
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-4 px-6 pb-16 md:grid-cols-2">
-        <div className="rounded-2xl border border-[#252a36] bg-[#12151c] p-6">
-          <h3 className="flex items-center gap-2 font-medium"><WifiOff size={18} className="text-[#E69F00]" /> Works when the network doesn&apos;t</h3>
-          <p className="mt-2 text-sm text-[#8b93a5]">
-            Voice → tap answers → a 160-character RG1 SMS → tel:112. The phone makes the incident ID, so every channel merges into the same record instead of creating duplicates. 1,921 Odisha villages have no mobile coverage at all.
-          </p>
+      <footer className="border-t border-border">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-6 text-xs text-muted-foreground">
+          <span>PranRekha · Team Enigma Trio · Road Safety Hackathon 2027 (Theme 3: emergency care)</span>
+          <span>Prototype. Fleet, hospitals&apos; capacity and incidents are simulated; roads and facilities are from OpenStreetMap.</span>
         </div>
-        <div className="rounded-2xl border border-[#252a36] bg-[#12151c] p-6">
-          <h3 className="flex items-center gap-2 font-medium"><ShieldCheck size={18} className="text-[#009E73]" /> Never promises what isn&apos;t confirmed</h3>
-          <p className="mt-2 text-sm text-[#8b93a5]">
-            The voice agent and the caller&apos;s screen may only say &quot;ambulance on the way&quot; or &quot;hospital ready&quot; after the 108 adapter or a named doctor confirms it. A claim guard rewrites any unconfirmed promise before it is spoken.
-          </p>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-6 pb-20">
-        <div className="rounded-2xl border border-dashed border-[#3a4152] p-6">
-          <h3 className="font-medium">Run the demo (3 tabs)</h3>
-          <ol className="mt-3 grid gap-2 text-sm text-[#a3abbd] md:grid-cols-3">
-            <li><span className="font-mono text-[#FF6B35]">1</span> Open <Link className="underline" href="/control">/control</Link> and press <b>Reset demo</b>.</li>
-            <li><span className="font-mono text-[#FF6B35]">2</span> Open <Link className="underline" href="/sos?demo=1">/sos?demo=1</Link> on a phone or second tab, hold SOS, answer by voice or taps.</li>
-            <li><span className="font-mono text-[#FF6B35]">3</span> Approve dispatch (A), then accept in <Link className="underline" href="/hospital?h=mkcg">/hospital</Link> as Dr. Anil. Watch the ambulance move.</li>
-          </ol>
-          <p className="mt-4 text-xs text-[#6b7385]">
-            Real: OpenStreetMap roads and facility locations (ODbL). Simulated and labelled SIM: ambulance fleet, hospital capabilities, 108/112/eDAR/PM-RAHAT adapters, crash points. PranRekha complements 112/108 — it does not replace them.
-          </p>
-        </div>
-      </section>
+      </footer>
     </main>
   );
 }
